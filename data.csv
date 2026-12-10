@@ -1,0 +1,1943 @@
+SINo,District,State,Tehsil,Dissolved Oxygen (mg/L),Potential of Hydrogen (pH),Lead (µg/L),Mercury (µg/L),Chromium (µg/L),Iron (µg/L),Result
+1,Dhule,Maharashtra,SHINDKHEDE,6.8,7.6,6.844,0.074,39.802,53.87,Safe
+2,Akola,Maharashtra,Akot,,8.0,2.749,0.978,112.115,367.286,Unsafe
+3,Akola,Maharashtra,Akot,,7.9,2.073,0.917,103.709,289.615,Unsafe
+4,Palghar,Maharashtra,VASAI,3.7,7.8,0.54,0.162,9.642,264.704,Safe
+5,Palghar,Maharashtra,VASAI,3.7,8.0,4.362,0.494,54.376,279.799,Unsafe
+6,Palghar,Maharashtra,VASAI,3.5,7.9,6.554,0.874,21.139,205.791,Safe
+7,Palghar,Maharashtra,VASAI,3.4,7.9,27.412,0.955,31.42,42.108,Unsafe
+8,Palghar,Maharashtra,VASAI,3.5,7.8,12.297,0.29,5.563,394.554,Unsafe
+9,Palghar,Maharashtra,VASAI,4.6,7.7,7.626,0.275,41.682,260.524,Safe
+10,Palghar,Maharashtra,VASAI,3.9,8.4,17.036,0.207,76.53,274.346,Unsafe
+11,Palghar,Maharashtra,VASAI,4.6,8.4,3.795,1.263,17.038,19.632,Unsafe
+12,Palghar,Maharashtra,VASAI,4.6,7.7,6.07,2.305,77.479,287.975,Unsafe
+13,Palghar,Maharashtra,VASAI,5.0,7.8,0.678,2.218,39.313,76.24,Unsafe
+14,Palghar,Maharashtra,VASAI,5.1,7.5,5.805,2.379,28.58,605.816,Unsafe
+15,Palghar,Maharashtra,VASAI,4.6,7.8,7.219,0.594,78.243,401.551,Unsafe
+16,Thane,Maharashtra,THANE,3.5,7.5,1.836,0.147,14.234,885.014,Unsafe
+17,Thane,Maharashtra,THANE,3.8,7.9,8.557,0.915,15.628,104.23,Safe
+18,Thane,Maharashtra,THANE,4.0,7.6,0.325,0.22,36.199,93.08,Safe
+19,Thane,Maharashtra,THANE,3.6,7.7,14.1,0.649,127.915,72.3,Unsafe
+20,Thane,Maharashtra,THANE,3.4,7.4,0.366,0.581,9.784,87.136,Safe
+21,Thane,Maharashtra,THANE,4.4,7.6,9.053,0.571,13.778,194.431,Safe
+22,Thane,Maharashtra,THANE,3.9,7.7,13.386,0.421,7.863,246.87,Unsafe
+23,Thane,Maharashtra,THANE,3.7,7.3,27.933,0.577,105.257,20.848,Unsafe
+24,Thane,Maharashtra,THANE,4.2,7.7,1.55,0.247,143.121,481.342,Unsafe
+25,Thane,Maharashtra,THANE,4.6,7.7,7.896,0.503,39.865,288.613,Safe
+26,Thane,Maharashtra,THANE,5.2,7.2,5.222,0.449,34.697,4.817,Safe
+27,Thane,Maharashtra,THANE,5.0,7.8,9.601,0.337,130.603,802.893,Unsafe
+28,Thane,Maharashtra,BHIWANDI,7.4,6.7,9.481,0.304,14.603,269.184,Safe
+29,Thane,Maharashtra,BHIWANDI,7.2,8.1,8.508,0.55,29.149,91.874,Safe
+30,Thane,Maharashtra,BHIWANDI,7.4,8.0,9.489,0.041,26.547,39.115,Safe
+31,Thane,Maharashtra,BHIWANDI,6.7,7.8,8.446,0.736,11.126,137.297,Safe
+32,Thane,Maharashtra,BHIWANDI,7.3,8.3,18.807,1.943,7.532,114.459,Unsafe
+33,Thane,Maharashtra,BHIWANDI,7.4,7.4,8.861,0.898,5.622,129.697,Safe
+34,Thane,Maharashtra,BHIWANDI,7.3,7.4,9.38,0.689,13.947,263.925,Safe
+35,Thane,Maharashtra,BHIWANDI,7.2,7.3,0.591,0.919,19.432,259.741,Safe
+36,Thane,Maharashtra,BHIWANDI,7.5,7.7,2.271,2.763,44.448,755.193,Unsafe
+37,Thane,Maharashtra,BHIWANDI,7.0,8.1,1.716,0.508,24.199,869.516,Unsafe
+38,Thane,Maharashtra,BHIWANDI,7.2,7.6,4.203,0.416,4.993,119.208,Safe
+39,Thane,Maharashtra,BHIWANDI,6.8,7.7,9.649,0.41,31.19,131.115,Safe
+40,Thane,Maharashtra,SHAHAPUR,7.4,7.1,0.596,0.596,33.773,189.159,Safe
+41,Thane,Maharashtra,SHAHAPUR,7.2,7.6,3.015,0.632,29.802,20.303,Safe
+42,Thane,Maharashtra,SHAHAPUR,7.0,7.4,24.487,0.177,15.748,256.372,Unsafe
+43,Thane,Maharashtra,SHAHAPUR,7.3,7.8,4.937,0.165,30.614,188.209,Safe
+44,Thane,Maharashtra,SHAHAPUR,6.9,7.6,5.619,2.782,10.331,260.879,Unsafe
+45,Thane,Maharashtra,SHAHAPUR,7.6,7.3,2.413,1.828,27.488,803.34,Unsafe
+46,Thane,Maharashtra,SHAHAPUR,7.5,7.8,4.942,0.105,5.794,10.084,Safe
+47,Thane,Maharashtra,SHAHAPUR,7.0,7.6,7.145,0.172,29.226,242.426,Safe
+48,Thane,Maharashtra,SHAHAPUR,7.2,7.7,3.01,2.182,20.772,47.289,Unsafe
+49,Thane,Maharashtra,SHAHAPUR,5.8,7.7,8.418,0.057,12.618,19.666,Safe
+50,Thane,Maharashtra,SHAHAPUR,7.0,8.0,7.922,2.928,80.421,201.771,Unsafe
+51,Thane,Maharashtra,SHAHAPUR,7.0,7.8,4.26,1.705,29.047,704.675,Unsafe
+52,Thane,Maharashtra,SHAHAPUR,7.4,7.0,24.65,1.892,41.089,28.711,Unsafe
+53,Thane,Maharashtra,SHAHAPUR,7.3,7.7,4.054,0.035,71.352,61.844,Unsafe
+54,Thane,Maharashtra,SHAHAPUR,7.1,7.4,28.078,0.687,48.264,102.84,Unsafe
+55,Thane,Maharashtra,SHAHAPUR,7.4,7.9,6.738,0.37,12.603,809.546,Unsafe
+56,Thane,Maharashtra,SHAHAPUR,6.8,7.5,2.191,0.143,37.482,101.018,Safe
+57,Thane,Maharashtra,SHAHAPUR,7.4,7.3,8.805,0.227,30.01,275.692,Safe
+58,Thane,Maharashtra,SHAHAPUR,7.2,7.7,6.757,0.204,34.321,698.841,Unsafe
+59,Thane,Maharashtra,SHAHAPUR,7.0,7.6,8.07,0.697,13.337,255.165,Safe
+60,Thane,Maharashtra,SHAHAPUR,7.3,7.7,7.232,0.051,145.388,563.94,Unsafe
+61,Thane,Maharashtra,SHAHAPUR,7.3,7.6,18.118,1.138,40.309,245.977,Unsafe
+62,Thane,Maharashtra,SHAHAPUR,6.8,8.2,3.022,0.053,40.41,153.889,Safe
+63,Thane,Maharashtra,SHAHAPUR,6.9,7.9,0.178,0.407,1.007,239.708,Safe
+64,Thane,Maharashtra,THANE,3.4,7.6,7.943,0.262,34.268,147.883,Safe
+65,Thane,Maharashtra,THANE,4.0,7.5,5.615,0.607,23.327,270.004,Safe
+66,Thane,Maharashtra,THANE,4.0,7.8,5.036,0.169,18.146,422.325,Unsafe
+67,Thane,Maharashtra,THANE,3.4,7.7,3.245,0.475,9.643,79.012,Safe
+68,Thane,Maharashtra,THANE,3.6,7.6,8.434,0.853,124.299,6.848,Unsafe
+69,Thane,Maharashtra,THANE,4.4,7.7,26.203,0.237,126.778,254.217,Unsafe
+70,Thane,Maharashtra,THANE,3.7,7.7,8.2,1.815,1.471,554.153,Unsafe
+71,Thane,Maharashtra,THANE,4.0,7.6,5.79,2.707,38.024,481.691,Unsafe
+72,Thane,Maharashtra,THANE,4.2,7.5,4.714,0.153,32.494,154.65,Safe
+73,Thane,Maharashtra,THANE,5.3,7.5,8.806,0.954,12.587,59.064,Safe
+74,Thane,Maharashtra,THANE,5.2,7.4,8.621,0.488,59.12,218.472,Unsafe
+75,Thane,Maharashtra,THANE,5.0,7.8,17.174,0.08,42.051,325.878,Unsafe
+76,Pune,Maharashtra,DAUND,5.8,8.3,9.209,0.157,135.192,325.831,Unsafe
+77,Pune,Maharashtra,DAUND,5.3,8.0,1.672,0.139,42.838,123.777,Safe
+78,Pune,Maharashtra,DAUND,5.6,7.5,11.101,0.75,34.685,289.878,Unsafe
+79,Pune,Maharashtra,DAUND,5.3,8.1,0.75,0.231,2.284,123.614,Safe
+80,Pune,Maharashtra,DAUND,5.1,8.5,3.372,0.225,46.857,285.84,Safe
+81,Pune,Maharashtra,DAUND,5.7,8.0,7.802,0.539,20.563,743.595,Unsafe
+82,Pune,Maharashtra,DAUND,5.5,8.0,7.454,0.671,48.609,165.583,Safe
+83,Pune,Maharashtra,DAUND,5.3,7.73,3.569,0.817,35.112,181.931,Safe
+84,Pune,Maharashtra,DAUND,5.2,7.5,4.766,0.686,29.581,30.071,Safe
+85,Pune,Maharashtra,DAUND,6.0,7.8,8.328,0.313,13.308,198.279,Safe
+86,Pune,Maharashtra,DAUND,5.7,7.3,2.796,0.334,3.717,263.832,Safe
+87,Pune,Maharashtra,DAUND,5.7,7.7,0.349,0.016,30.991,27.877,Safe
+88,Pune,Maharashtra,INDAPUR,5.1,8.3,5.909,0.961,18.523,292.831,Safe
+89,Pune,Maharashtra,INDAPUR,5.2,8.2,3.685,2.825,37.775,490.17,Unsafe
+90,Pune,Maharashtra,INDAPUR,5.3,7.6,24.687,2.228,10.11,284.882,Unsafe
+91,Pune,Maharashtra,INDAPUR,5.1,7.9,13.714,0.762,19.783,126.709,Unsafe
+92,Pune,Maharashtra,INDAPUR,5.0,8.4,8.5,0.783,130.445,794.345,Unsafe
+93,Pune,Maharashtra,INDAPUR,5.6,8.4,4.718,0.715,3.186,179.365,Safe
+94,Pune,Maharashtra,INDAPUR,5.6,8.41,4.464,0.839,23.556,62.376,Safe
+95,Pune,Maharashtra,INDAPUR,5.3,8.01,6.931,0.861,65.197,18.255,Unsafe
+96,Pune,Maharashtra,INDAPUR,5.4,7.6,6.056,0.92,7.626,116.904,Safe
+97,Pune,Maharashtra,INDAPUR,6.3,8.2,1.046,0.063,46.913,42.496,Safe
+98,Pune,Maharashtra,INDAPUR,6.1,8.8,9.305,0.094,16.409,265.984,Safe
+99,Pune,Maharashtra,INDAPUR,5.4,8.0,7.308,0.423,42.918,145.135,Safe
+100,Pune,Maharashtra,DAUND,5.5,8.2,15.814,1.656,12.658,240.104,Unsafe
+101,Pune,Maharashtra,DAUND,5.8,7.9,4.797,0.434,21.143,866.371,Unsafe
+102,Pune,Maharashtra,DAUND,5.3,7.5,23.339,0.771,24.99,175.845,Unsafe
+103,Pune,Maharashtra,DAUND,5.5,7.8,9.637,0.295,15.964,61.711,Safe
+104,Pune,Maharashtra,DAUND,5.3,8.4,5.891,0.78,45.621,21.53,Safe
+105,Pune,Maharashtra,DAUND,5.9,8.0,19.812,0.29,44.067,655.388,Unsafe
+106,Pune,Maharashtra,DAUND,5.8,7.9,0.63,0.398,30.632,376.798,Unsafe
+107,Pune,Maharashtra,DAUND,5.9,7.67,8.377,0.74,26.877,256.206,Safe
+108,Pune,Maharashtra,DAUND,4.7,7.2,0.539,0.176,42.579,342.513,Unsafe
+109,Pune,Maharashtra,DAUND,6.1,7.7,3.767,0.351,12.736,158.59,Safe
+110,Pune,Maharashtra,DAUND,6.4,7.2,1.264,2.041,32.174,251.213,Unsafe
+111,Pune,Maharashtra,DAUND,5.2,7.6,3.099,0.83,5.512,862.907,Unsafe
+112,Pune,Maharashtra,PUNE CITY,4.9,8.1,7.85,0.813,35.004,147.207,Safe
+113,Pune,Maharashtra,PUNE CITY,5.1,7.8,3.206,0.489,5.51,630.909,Unsafe
+114,Pune,Maharashtra,PUNE CITY,4.6,7.2,1.359,0.287,18.868,244.09,Safe
+115,Pune,Maharashtra,PUNE CITY,4.8,7.0,9.187,0.336,10.662,428.815,Unsafe
+116,Pune,Maharashtra,PUNE CITY,4.5,8.0,3.948,0.388,22.826,575.423,Unsafe
+117,Pune,Maharashtra,PUNE CITY,4.8,7.7,3.278,0.413,31.639,117.086,Safe
+118,Pune,Maharashtra,PUNE CITY,4.3,7.6,1.368,0.366,40.564,244.369,Safe
+119,Pune,Maharashtra,PUNE CITY,4.9,7.72,7.494,0.847,102.133,64.852,Unsafe
+120,Pune,Maharashtra,PUNE CITY,4.5,7.1,4.358,0.64,24.692,276.2,Safe
+121,Pune,Maharashtra,PUNE CITY,4.7,7.5,0.159,0.903,34.52,264.206,Safe
+122,Pune,Maharashtra,PUNE CITY,6.1,7.3,6.358,1.233,46.158,320.327,Unsafe
+123,Pune,Maharashtra,PUNE CITY,4.1,7.4,0.274,0.056,22.345,243.339,Safe
+124,Pune,Maharashtra,HAVELI,5.3,8.4,1.404,0.331,41.241,119.383,Safe
+125,Pune,Maharashtra,HAVELI,5.8,7.8,6.859,0.807,21.871,42.967,Safe
+126,Pune,Maharashtra,HAVELI,5.1,7.0,7.787,0.877,69.639,153.685,Unsafe
+127,Pune,Maharashtra,HAVELI,5.2,7.1,1.839,0.538,90.386,269.322,Unsafe
+128,Pune,Maharashtra,HAVELI,5.0,7.9,8.443,0.805,38.541,721.106,Unsafe
+129,Pune,Maharashtra,HAVELI,4.9,7.6,3.239,0.959,43.279,238.933,Safe
+130,Pune,Maharashtra,HAVELI,4.5,7.46,0.598,0.546,11.359,131.959,Safe
+131,Pune,Maharashtra,HAVELI,5.2,7.38,8.262,0.564,14.252,291.1,Safe
+132,Pune,Maharashtra,HAVELI,5.0,7.1,2.711,0.262,44.502,757.261,Unsafe
+133,Pune,Maharashtra,HAVELI,5.5,7.5,29.403,0.966,19.168,334.826,Unsafe
+134,Pune,Maharashtra,HAVELI,5.9,7.2,15.258,0.339,25.996,233.483,Unsafe
+135,Pune,Maharashtra,HAVELI,5.3,7.7,2.487,2.418,45.389,163.866,Unsafe
+136,Solapur,Maharashtra,PANDHARPUR,5.2,8.4,4.155,0.844,37.761,161.432,Safe
+137,Solapur,Maharashtra,MOHOL,5.6,8.1,9.277,1.591,33.098,162.68,Unsafe
+138,Solapur,Maharashtra,MOHOL,5.3,8.2,3.292,0.178,48.434,116.221,Safe
+139,Solapur,Maharashtra,MOHOL,5.6,7.2,7.053,2.567,5.831,247.886,Unsafe
+140,Solapur,Maharashtra,MOHOL,5.4,7.9,20.174,0.369,8.118,166.381,Unsafe
+141,Solapur,Maharashtra,MOHOL,5.3,8.3,21.078,0.84,37.578,189.208,Unsafe
+142,Solapur,Maharashtra,MOHOL,5.3,8.1,6.936,0.166,25.427,236.743,Safe
+143,Solapur,Maharashtra,MOHOL,5.5,7.93,4.601,0.472,47.394,63.066,Safe
+144,Solapur,Maharashtra,MOHOL,5.6,8.09,8.787,0.406,99.206,245.057,Unsafe
+145,Solapur,Maharashtra,MOHOL,5.2,8.0,15.985,0.142,73.765,126.711,Unsafe
+146,Solapur,Maharashtra,MOHOL,6.1,8.2,7.185,0.621,9.895,248.441,Safe
+147,Solapur,Maharashtra,MOHOL,6.4,8.7,4.339,0.527,42.407,177.829,Safe
+148,Solapur,Maharashtra,MOHOL,6.8,8.3,2.707,0.695,18.307,111.193,Safe
+149,Pune,Maharashtra,HAVELI,5.5,8.3,6.669,0.936,8.335,190.215,Safe
+150,Pune,Maharashtra,HAVELI,5.2,8.1,7.085,0.078,12.692,92.193,Safe
+151,Pune,Maharashtra,HAVELI,5.1,7.6,3.83,0.138,40.355,813.874,Unsafe
+152,Pune,Maharashtra,HAVELI,5.1,8.1,3.373,2.597,46.824,403.607,Unsafe
+153,Pune,Maharashtra,HAVELI,5.7,8.2,7.09,0.377,39.748,570.627,Unsafe
+154,Pune,Maharashtra,HAVELI,5.4,8.2,27.955,2.651,18.673,25.739,Unsafe
+155,Pune,Maharashtra,HAVELI,5.8,8.1,4.636,2.058,11.689,211.774,Unsafe
+156,Pune,Maharashtra,HAVELI,6.1,7.71,6.096,0.552,69.701,115.064,Unsafe
+157,Pune,Maharashtra,HAVELI,5.8,7.8,25.055,0.908,31.712,655.709,Unsafe
+158,Pune,Maharashtra,HAVELI,6.0,8.0,18.213,2.753,43.016,208.926,Unsafe
+159,Pune,Maharashtra,HAVELI,6.3,8.0,5.222,2.958,28.097,447.976,Unsafe
+160,Pune,Maharashtra,HAVELI,5.7,7.7,1.85,0.012,30.546,575.698,Unsafe
+161,Pune,Maharashtra,INDAPUR,5.9,8.4,2.167,2.736,2.021,46.067,Unsafe
+162,Pune,Maharashtra,INDAPUR,6.0,8.0,9.559,0.185,20.577,18.415,Safe
+163,Pune,Maharashtra,INDAPUR,5.4,7.6,5.911,0.424,16.319,294.281,Safe
+164,Pune,Maharashtra,INDAPUR,28.0,7.9,4.052,1.506,41.585,517.569,Unsafe
+165,Pune,Maharashtra,INDAPUR,5.3,8.5,5.746,0.772,14.164,161.783,Safe
+166,Pune,Maharashtra,INDAPUR,5.6,8.0,11.444,0.873,136.584,29.61,Unsafe
+167,Pune,Maharashtra,INDAPUR,6.0,8.0,6.299,1.266,38.142,510.142,Unsafe
+168,Pune,Maharashtra,INDAPUR,5.6,7.54,9.425,0.761,37.202,31.932,Safe
+169,Pune,Maharashtra,INDAPUR,4.5,7.7,4.139,0.342,41.893,710.825,Unsafe
+170,Pune,Maharashtra,INDAPUR,,8.0,4.387,0.158,17.442,111.419,Safe
+171,Pune,Maharashtra,INDAPUR,6.1,8.1,4.601,0.653,1.174,63.853,Safe
+172,Pune,Maharashtra,INDAPUR,5.8,8.0,23.783,2.902,36.887,165.467,Unsafe
+173,Beed,Maharashtra,BEED,6.4,8.4,0.534,0.027,10.1,152.241,Safe
+174,Beed,Maharashtra,BEED,7.2,8.51,15.871,0.93,29.078,439.832,Unsafe
+175,Beed,Maharashtra,BEED,6.6,7.87,2.277,0.427,33.652,132.092,Safe
+176,Beed,Maharashtra,BEED,6.9,8.2,1.989,2.835,130.68,49.474,Unsafe
+177,Beed,Maharashtra,BEED,7.1,7.97,4.306,0.858,68.861,2.919,Unsafe
+178,Beed,Maharashtra,BEED,7.2,8.43,4.206,0.864,4.12,66.12,Safe
+179,Beed,Maharashtra,BEED,7.0,8.27,4.62,0.269,18.641,78.888,Safe
+180,Beed,Maharashtra,BEED,7.6,8.31,22.31,1.644,29.456,161.618,Unsafe
+181,Beed,Maharashtra,BEED,6.4,7.91,23.995,0.491,149.136,43.789,Unsafe
+182,Ahmadnagar,Maharashtra,Nagar,,7.3,7.295,0.04,18.092,159.143,Safe
+183,Ahmadnagar,Maharashtra,Nagar,,7.1,1.046,2.894,125.572,212.778,Unsafe
+184,Solapur,Maharashtra,SOLAPUR NORTH,,7.4,4.335,0.669,18.204,85.2,Safe
+185,Solapur,Maharashtra,SOLAPUR NORTH,,7.9,8.179,0.582,17.148,265.678,Safe
+186,Ahmadnagar,Maharashtra,Rahata,,7.38,6.066,0.014,36.859,260.218,Safe
+187,Ahmadnagar,Maharashtra,Rahata,,7.5,5.146,0.472,43.691,167.844,Safe
+188,Aurangabad,Maharashtra,PAITHAN,,7.3,7.167,0.409,67.779,107.333,Unsafe
+189,Kolhapur,Maharashtra,KARVIR,,8.0,5.276,0.873,24.692,150.756,Safe
+190,Kolhapur,Maharashtra,KARVIR,,7.4,16.2,1.091,36.647,197.626,Unsafe
+191,Kolhapur,Maharashtra,HATKANANGALE,,8.0,4.97,0.235,2.935,232.498,Safe
+192,Kolhapur,Maharashtra,HATKANANGALE,,7.5,5.192,0.245,41.684,134.106,Safe
+193,Nashik,Maharashtra,DINDORI,,7.12,6.4,0.507,145.844,573.761,Unsafe
+194,Solapur,Maharashtra,SOLAPUR NORTH,,7.6,5.626,0.596,110.048,513.163,Unsafe
+195,Solapur,Maharashtra,SOLAPUR NORTH,,7.9,1.884,0.878,46.144,241.621,Safe
+196,Aurangabad,Maharashtra,PAITHAN,,7.76,5.098,0.881,15.149,277.2,Safe
+197,Aurangabad,Maharashtra,PAITHAN,,7.3,0.414,1.954,37.716,638.944,Unsafe
+198,Solapur,Maharashtra,MOHOL,,7.6,1.439,0.965,12.73,394.654,Unsafe
+199,Solapur,Maharashtra,MOHOL,,7.8,11.703,0.045,28.314,443.579,Unsafe
+200,Jalgaon,Maharashtra,AMALNER,7.1,8.0,29.185,2.534,44.145,119.635,Unsafe
+201,Jalgaon,Maharashtra,AMALNER,5.9,7.5,3.337,2.784,117.034,197.438,Unsafe
+202,Jalgaon,Maharashtra,AMALNER,5.8,7.6,2.606,0.642,41.141,256.892,Safe
+203,Nandurbar,Maharashtra,NAWAPUR,,,9.338,0.025,47.455,274.398,Safe
+204,Nandurbar,Maharashtra,NAWAPUR,,,2.497,0.163,18.361,56.759,Safe
+205,Nandurbar,Maharashtra,NAWAPUR,,,7.668,0.205,3.588,76.567,Safe
+206,Nagpur,Maharashtra,KALAMESHWAR,,8.0,6.964,0.189,48.874,278.623,Safe
+207,Dhule,Maharashtra,SHINDKHEDE,7.4,8.1,22.606,0.787,121.828,243.735,Unsafe
+208,Dhule,Maharashtra,SHINDKHEDE,5.9,7.6,4.537,2.304,47.148,200.681,Unsafe
+209,Dhule,Maharashtra,SHINDKHEDE,5.9,7.4,0.622,0.422,103.121,442.328,Unsafe
+210,Solapur,Maharashtra,PANDHARPUR,5.8,8.3,9.719,2.68,1.989,42.612,Unsafe
+211,Solapur,Maharashtra,PANDHARPUR,5.8,8.2,6.477,1.676,48.038,784.169,Unsafe
+212,Solapur,Maharashtra,PANDHARPUR,5.1,7.7,0.535,2.125,37.043,180.434,Unsafe
+213,Solapur,Maharashtra,PANDHARPUR,4.8,7.9,7.691,2.584,4.582,68.223,Unsafe
+214,Solapur,Maharashtra,PANDHARPUR,4.6,8.4,4.746,0.377,15.682,108.492,Safe
+215,Solapur,Maharashtra,PANDHARPUR,4.8,8.3,14.056,0.751,138.694,90.247,Unsafe
+216,Solapur,Maharashtra,PANDHARPUR,4.2,8.14,4.498,0.214,46.123,220.067,Safe
+217,Solapur,Maharashtra,PANDHARPUR,5.3,8.14,4.885,0.933,32.598,372.273,Unsafe
+218,Solapur,Maharashtra,PANDHARPUR,4.5,8.3,13.91,0.736,142.569,194.98,Unsafe
+219,Solapur,Maharashtra,PANDHARPUR,5.0,8.0,4.115,1.578,26.021,523.391,Unsafe
+220,Solapur,Maharashtra,PANDHARPUR,4.9,8.8,17.2,0.76,16.204,31.957,Unsafe
+221,Solapur,Maharashtra,PANDHARPUR,5.3,8.3,0.395,0.79,31.287,220.83,Safe
+222,Solapur,Maharashtra,PANDHARPUR,5.0,8.3,4.347,0.604,15.132,816.823,Unsafe
+223,Solapur,Maharashtra,PANDHARPUR,6.1,8.1,2.86,0.255,45.793,616.253,Unsafe
+224,Solapur,Maharashtra,PANDHARPUR,4.9,7.5,2.728,0.606,45.911,84.491,Safe
+225,Solapur,Maharashtra,PANDHARPUR,5.2,7.9,6.924,0.823,0.661,103.757,Safe
+226,Solapur,Maharashtra,PANDHARPUR,5.0,8.3,28.148,2.97,10.955,265.07,Unsafe
+227,Solapur,Maharashtra,PANDHARPUR,5.3,8.2,6.718,0.911,21.253,40.871,Safe
+228,Solapur,Maharashtra,PANDHARPUR,4.5,8.18,8.47,0.028,16.078,164.354,Safe
+229,Solapur,Maharashtra,PANDHARPUR,5.5,8.08,7.985,1.148,19.76,748.794,Unsafe
+230,Solapur,Maharashtra,PANDHARPUR,5.4,8.3,9.375,0.058,17.568,10.634,Safe
+231,Solapur,Maharashtra,PANDHARPUR,6.2,8.0,5.879,0.341,35.727,22.589,Safe
+232,Solapur,Maharashtra,PANDHARPUR,6.2,8.8,17.636,0.245,34.988,159.227,Unsafe
+233,Solapur,Maharashtra,PANDHARPUR,4.9,8.3,1.356,0.771,24.409,43.741,Safe
+234,Gondia,Maharashtra,GONDIYA,,8.2,7.568,2.156,24.609,348.503,Unsafe
+235,Pune,Maharashtra,HAVELI,,,0.701,0.514,24.711,249.59,Safe
+236,Pune,Maharashtra,HAVELI,,,4.103,0.164,14.754,29.593,Safe
+237,Pune,Maharashtra,HAVELI,,,0.51,1.655,32.25,161.12,Unsafe
+238,Thane,Maharashtra,THANE,,,2.22,0.433,16.964,222.486,Safe
+239,Thane,Maharashtra,THANE,,,0.101,0.68,123.132,285.673,Unsafe
+240,Thane,Maharashtra,THANE,,,6.92,2.113,64.049,90.071,Unsafe
+241,Palghar,Maharashtra,DAHANU,3.3,8.1,2.635,0.759,31.176,34.049,Safe
+242,Palghar,Maharashtra,DAHANU,3.5,7.6,3.379,1.373,16.026,243.968,Unsafe
+243,Palghar,Maharashtra,DAHANU,3.6,7.1,6.357,0.42,26.529,8.54,Safe
+244,Palghar,Maharashtra,DAHANU,3.4,8.0,0.669,0.351,7.82,101.151,Safe
+245,Palghar,Maharashtra,DAHANU,3.7,7.6,18.032,0.971,102.596,21.293,Unsafe
+246,Palghar,Maharashtra,DAHANU,4.6,7.0,6.036,0.818,8.96,150.384,Safe
+247,Palghar,Maharashtra,DAHANU,3.9,8.0,7.058,2.878,58.772,11.966,Unsafe
+248,Palghar,Maharashtra,DAHANU,4.6,7.7,25.819,0.956,84.5,117.737,Unsafe
+249,Palghar,Maharashtra,DAHANU,4.0,8.0,2.2,0.46,33.543,245.189,Safe
+250,Palghar,Maharashtra,DAHANU,5.7,7.9,1.43,0.729,40.18,74.356,Safe
+251,Palghar,Maharashtra,DAHANU,5.8,7.8,0.145,0.409,20.526,110.007,Safe
+252,Palghar,Maharashtra,DAHANU,5.4,8.1,5.524,0.494,22.594,64.923,Safe
+253,Palghar,Maharashtra,PALGHAR,3.8,7.4,1.827,0.892,48.201,285.441,Safe
+254,Palghar,Maharashtra,PALGHAR,3.8,7.6,0.812,0.846,31.929,423.745,Unsafe
+255,Palghar,Maharashtra,PALGHAR,3.4,8.4,8.708,0.675,15.458,176.341,Safe
+256,Palghar,Maharashtra,PALGHAR,3.6,7.8,6.279,0.423,32.867,173.597,Safe
+257,Palghar,Maharashtra,PALGHAR,3.6,7.9,7.846,0.617,107.41,33.905,Unsafe
+258,Palghar,Maharashtra,PALGHAR,3.7,7.7,3.353,0.78,19.434,33.091,Safe
+259,Palghar,Maharashtra,PALGHAR,3.7,7.8,4.705,0.179,6.107,145.729,Safe
+260,Palghar,Maharashtra,PALGHAR,3.7,7.7,0.732,0.37,22.669,67.499,Safe
+261,Palghar,Maharashtra,PALGHAR,4.4,7.5,6.809,1.268,35.174,453.903,Unsafe
+262,Palghar,Maharashtra,PALGHAR,4.1,7.5,21.09,0.298,137.528,79.175,Unsafe
+263,Palghar,Maharashtra,PALGHAR,4.0,7.9,22.971,0.821,32.537,246.417,Unsafe
+264,Palghar,Maharashtra,PALGHAR,5.8,8.3,25.691,0.011,25.458,139.818,Unsafe
+265,Nashik,Maharashtra,IGATPURI,6.0,7.96,8.239,0.249,84.011,270.072,Unsafe
+266,Nashik,Maharashtra,IGATPURI,6.0,7.63,6.388,0.391,45.786,100.72,Safe
+267,Nashik,Maharashtra,IGATPURI,5.9,7.36,8.401,0.529,18.01,202.735,Safe
+268,Nashik,Maharashtra,IGATPURI,6.8,7.06,0.261,0.043,8.716,272.019,Safe
+269,Nashik,Maharashtra,IGATPURI,6.8,7.42,28.429,0.905,3.96,656.001,Unsafe
+270,Nashik,Maharashtra,IGATPURI,6.2,7.42,9.764,2.064,29.745,55.994,Unsafe
+271,Nashik,Maharashtra,IGATPURI,6.0,7.14,9.52,0.139,40.551,137.239,Safe
+272,Nashik,Maharashtra,IGATPURI,6.2,7.3,4.491,2.803,13.626,744.245,Unsafe
+273,Nashik,Maharashtra,IGATPURI,7.2,7.9,3.284,0.924,39.746,264.58,Safe
+274,Nashik,Maharashtra,IGATPURI,6.4,7.5,15.601,0.813,134.415,11.497,Unsafe
+275,Nashik,Maharashtra,IGATPURI,6.0,7.4,17.623,0.786,17.172,234.044,Unsafe
+276,Nashik,Maharashtra,IGATPURI,6.2,7.9,9.279,0.061,14.326,117.796,Safe
+277,Nashik,Maharashtra,NASHIK,5.2,7.89,3.307,0.266,34.069,79.158,Safe
+278,Nashik,Maharashtra,NASHIK,5.5,7.4,1.295,0.735,62.756,185.05,Unsafe
+279,Nashik,Maharashtra,NASHIK,5.4,7.1,5.987,0.529,147.193,128.28,Unsafe
+280,Nashik,Maharashtra,NASHIK,6.5,7.25,7.215,0.249,28.84,96.116,Safe
+281,Nashik,Maharashtra,NASHIK,6.5,7.4,22.176,0.939,95.615,108.881,Unsafe
+282,Nashik,Maharashtra,NASHIK,5.9,7.62,6.356,0.361,5.422,188.59,Safe
+283,Nashik,Maharashtra,NASHIK,6.0,7.2,11.819,0.794,26.099,242.097,Unsafe
+284,Nashik,Maharashtra,NASHIK,5.6,7.29,11.51,1.948,46.482,12.562,Unsafe
+285,Nashik,Maharashtra,NASHIK,6.2,7.9,8.741,0.427,6.088,11.318,Safe
+286,Nashik,Maharashtra,NASHIK,6.4,7.5,8.129,0.492,18.899,241.689,Safe
+287,Nashik,Maharashtra,NASHIK,6.2,7.6,6.453,0.026,28.905,55.819,Safe
+288,Nashik,Maharashtra,NASHIK,6.1,7.8,4.305,0.43,10.646,230.965,Safe
+289,Nashik,Maharashtra,NASHIK,5.7,7.9,8.147,1.123,79.319,149.571,Unsafe
+290,Nashik,Maharashtra,NASHIK,6.1,7.4,6.403,2.821,10.406,607.315,Unsafe
+291,Nashik,Maharashtra,NASHIK,5.4,7.6,0.38,0.032,42.091,75.79,Safe
+292,Nashik,Maharashtra,NASHIK,6.2,7.12,7.33,0.721,104.051,287.193,Unsafe
+293,Nashik,Maharashtra,NASHIK,5.8,7.42,2.629,0.11,17.314,201.512,Safe
+294,Nashik,Maharashtra,NASHIK,5.9,7.3,7.175,0.243,21.841,78.963,Safe
+295,Nashik,Maharashtra,NASHIK,5.7,7.19,3.235,0.199,31.659,114.962,Safe
+296,Nashik,Maharashtra,NASHIK,6.1,7.19,7.319,2.529,86.775,16.789,Unsafe
+297,Nashik,Maharashtra,NASHIK,7.4,7.5,3.794,0.13,42.433,255.189,Safe
+298,Nashik,Maharashtra,NASHIK,5.8,7.5,3.231,0.525,18.8,189.207,Safe
+299,Nashik,Maharashtra,NASHIK,5.7,7.7,1.176,1.099,103.329,221.816,Unsafe
+300,Nashik,Maharashtra,NASHIK,5.9,7.5,3.438,2.908,92.763,84.417,Unsafe
+301,Nashik,Maharashtra,NASHIK,5.5,7.92,4.469,2.733,35.847,108.761,Unsafe
+302,Nashik,Maharashtra,NASHIK,5.8,7.3,4.7,0.868,10.286,165.133,Safe
+303,Nashik,Maharashtra,NASHIK,5.1,7.2,2.058,0.466,34.427,126.23,Safe
+304,Nashik,Maharashtra,NASHIK,6.7,7.29,2.998,2.188,74.092,130.875,Unsafe
+305,Nashik,Maharashtra,NASHIK,6.2,7.32,0.626,0.162,47.704,171.309,Safe
+306,Nashik,Maharashtra,NASHIK,6.5,7.49,1.155,0.188,110.753,254.33,Unsafe
+307,Nashik,Maharashtra,NASHIK,5.9,7.11,2.32,0.431,43.285,14.248,Safe
+308,Nashik,Maharashtra,NASHIK,5.8,7.24,0.607,0.592,16.883,251.083,Safe
+309,Nashik,Maharashtra,NASHIK,6.0,8.2,8.479,0.818,17.007,94.31,Safe
+310,Nashik,Maharashtra,NASHIK,6.2,7.6,8.368,0.347,60.662,197.47,Unsafe
+311,Nashik,Maharashtra,NASHIK,5.9,7.7,2.756,0.727,2.204,127.959,Safe
+312,Nashik,Maharashtra,NASHIK,6.0,7.6,1.905,0.595,17.731,149.326,Safe
+313,Nashik,Maharashtra,NASHIK,5.2,7.93,20.305,0.599,141.866,289.323,Unsafe
+314,Nashik,Maharashtra,NASHIK,6.1,7.5,6.601,0.591,34.053,228.077,Safe
+315,Nashik,Maharashtra,NASHIK,5.0,7.84,8.731,0.199,25.49,92.018,Safe
+316,Nashik,Maharashtra,NASHIK,6.6,7.32,9.775,0.601,83.963,852.644,Unsafe
+317,Nashik,Maharashtra,NASHIK,5.9,7.51,4.758,0.168,16.625,260.615,Safe
+318,Nashik,Maharashtra,NASHIK,5.8,7.21,1.536,1.226,6.385,828.032,Unsafe
+319,Nashik,Maharashtra,NASHIK,6.1,7.16,5.018,0.598,16.38,165.432,Safe
+320,Nashik,Maharashtra,NASHIK,5.6,7.25,17.929,1.066,48.347,230.392,Unsafe
+321,Nashik,Maharashtra,NASHIK,5.8,7.6,8.72,0.928,13.868,144.97,Safe
+322,Nashik,Maharashtra,NASHIK,5.7,7.5,4.171,0.703,47.4,151.972,Safe
+323,Nashik,Maharashtra,NASHIK,6.6,7.8,4.239,0.457,148.669,114.634,Unsafe
+324,Nashik,Maharashtra,NASHIK,6.2,7.8,25.294,0.577,133.282,130.567,Unsafe
+325,Ahmadnagar,Maharashtra,Sangamner,,7.12,29.301,1.819,19.148,64.805,Unsafe
+326,Ahmadnagar,Maharashtra,Sangamner,,7.6,1.637,0.556,127.22,252.474,Unsafe
+327,Pune,Maharashtra,SHIRUR,,7.94,9.673,0.357,9.483,29.295,Safe
+328,Sangli,Maharashtra,WALWA,,7.4,5.978,1.162,21.44,793.332,Unsafe
+329,Chandrapur,Maharashtra,Ballarpur,,8.7,12.488,0.888,94.922,120.725,Unsafe
+330,Chandrapur,Maharashtra,Ballarpur,,7.6,7.376,0.711,30.013,70.777,Safe
+331,Wardha,Maharashtra,WARDHA,,8.0,22.409,0.597,15.116,141.245,Unsafe
+332,Wardha,Maharashtra,WARDHA,,7.8,5.307,0.566,112.913,382.013,Unsafe
+333,Ratnagiri,Maharashtra,GUHAGAR,,7.6,9.587,2.962,29.444,459.807,Unsafe
+334,Ratnagiri,Maharashtra,GUHAGAR,,6.1,11.815,0.043,64.2,204.604,Unsafe
+335,Ratnagiri,Maharashtra,RATNAGIRI,,7.2,3.515,0.684,13.069,284.706,Safe
+336,Ratnagiri,Maharashtra,RATNAGIRI,,6.2,4.04,0.24,41.823,183.305,Safe
+337,Ratnagiri,Maharashtra,KHED,,7.5,0.217,2.852,33.006,187.727,Unsafe
+338,Ratnagiri,Maharashtra,KHED,,6.0,4.795,0.039,27.529,75.165,Safe
+339,Ratnagiri,Maharashtra,GUHAGAR,,7.2,7.204,0.066,48.972,221.676,Safe
+340,Ratnagiri,Maharashtra,GUHAGAR,,6.0,1.714,0.775,47.404,134.445,Safe
+341,Nashik,Maharashtra,NASHIK,,7.32,3.356,0.416,34.502,147.121,Safe
+342,Nashik,Maharashtra,MALEGAON,,7.5,3.911,0.184,34.234,7.949,Safe
+343,Nashik,Maharashtra,MALEGAON,,7.8,1.736,0.962,18.167,36.577,Safe
+344,Pune,Maharashtra,SHIRUR,,7.8,17.196,0.495,14.381,678.605,Unsafe
+345,Pune,Maharashtra,SHIRUR,,8.1,7.946,0.907,112.0,586.776,Unsafe
+346,Pune,Maharashtra,SHIRUR,5.6,8.3,7.414,1.948,40.567,293.306,Unsafe
+347,Pune,Maharashtra,SHIRUR,6.0,8.2,0.97,0.545,26.593,36.304,Safe
+348,Pune,Maharashtra,SHIRUR,5.5,7.7,5.195,0.539,19.9,7.485,Safe
+349,Pune,Maharashtra,SHIRUR,5.1,7.5,3.417,1.184,23.172,183.839,Unsafe
+350,Pune,Maharashtra,SHIRUR,5.8,8.22,5.522,0.821,25.03,95.354,Safe
+351,Pune,Maharashtra,SHIRUR,6.2,8.2,20.441,2.812,24.448,65.596,Unsafe
+352,Pune,Maharashtra,SHIRUR,4.2,8.2,2.985,0.093,45.248,233.239,Safe
+353,Pune,Maharashtra,SHIRUR,5.6,7.9,0.777,0.295,25.106,100.073,Safe
+354,Jalgaon,Maharashtra,BHADGAON,7.5,7.5,1.421,0.603,14.753,40.973,Safe
+355,Jalgaon,Maharashtra,BHADGAON,6.1,7.7,1.236,0.486,26.089,187.904,Safe
+356,Jalgaon,Maharashtra,BHADGAON,6.2,7.6,1.784,0.709,45.16,113.349,Safe
+357,Jalgaon,Maharashtra,BHADGAON,6.0,7.8,24.384,0.897,8.113,675.758,Unsafe
+358,Nashik,Maharashtra,MALEGAON,4.9,7.92,0.377,0.139,11.715,287.037,Safe
+359,Nashik,Maharashtra,MALEGAON,4.9,8.0,5.442,0.902,33.094,65.513,Safe
+360,Nashik,Maharashtra,MALEGAON,5.6,7.6,24.354,0.657,29.919,860.018,Unsafe
+361,Nashik,Maharashtra,MALEGAON,5.6,7.5,18.589,0.422,16.716,20.432,Unsafe
+362,Nashik,Maharashtra,MALEGAON,6.0,7.7,9.543,0.307,27.068,275.095,Safe
+363,Parbhani,Maharashtra,PATHRI,4.2,9.0,26.831,0.535,56.247,36.285,Unsafe
+364,Parbhani,Maharashtra,PATHRI,7.0,8.38,0.184,0.556,130.029,214.528,Unsafe
+365,Parbhani,Maharashtra,PATHRI,6.9,8.14,22.462,2.543,19.831,168.457,Unsafe
+366,Parbhani,Maharashtra,PATHRI,6.9,8.3,4.794,0.901,17.115,147.051,Safe
+367,Parbhani,Maharashtra,PATHRI,6.9,7.79,22.585,1.642,16.329,25.863,Unsafe
+368,Parbhani,Maharashtra,PATHRI,6.8,8.01,5.65,0.399,92.05,632.363,Unsafe
+369,Parbhani,Maharashtra,PATHRI,6.8,8.0,6.692,0.912,35.635,116.387,Safe
+370,Parbhani,Maharashtra,PATHRI,7.4,8.3,2.725,0.707,47.493,20.113,Safe
+371,Parbhani,Maharashtra,PATHRI,7.6,8.1,8.754,0.207,30.764,36.104,Safe
+372,Parbhani,Maharashtra,PATHRI,7.1,8.04,5.48,0.639,18.372,92.682,Safe
+373,Parbhani,Maharashtra,PATHRI,6.9,8.13,1.557,0.909,21.775,895.211,Unsafe
+374,Parbhani,Maharashtra,PATHRI,6.8,8.23,4.338,0.746,33.466,249.294,Safe
+375,Aurangabad,Maharashtra,PAITHAN,6.2,8.8,17.117,0.821,8.559,349.066,Unsafe
+376,Aurangabad,Maharashtra,PAITHAN,7.2,7.9,3.22,0.3,35.164,216.408,Safe
+377,Aurangabad,Maharashtra,PAITHAN,6.7,8.2,1.779,0.399,112.331,128.107,Unsafe
+378,Aurangabad,Maharashtra,PAITHAN,6.6,8.93,5.501,2.438,46.609,145.95,Unsafe
+379,Aurangabad,Maharashtra,PAITHAN,6.9,8.07,19.994,0.125,17.91,2.039,Unsafe
+380,Aurangabad,Maharashtra,PAITHAN,6.6,8.07,0.978,0.134,25.235,213.972,Safe
+381,Aurangabad,Maharashtra,PAITHAN,7.0,8.02,4.233,0.298,39.635,54.15,Safe
+382,Aurangabad,Maharashtra,PAITHAN,7.0,7.86,3.845,0.799,48.592,91.309,Safe
+383,Aurangabad,Maharashtra,PAITHAN,7.6,8.32,1.024,0.963,33.822,58.524,Safe
+384,Aurangabad,Maharashtra,PAITHAN,7.0,8.11,16.789,0.684,87.642,163.357,Unsafe
+385,Aurangabad,Maharashtra,PAITHAN,7.1,8.27,23.475,0.52,12.7,485.704,Unsafe
+386,Aurangabad,Maharashtra,PAITHAN,6.9,8.49,1.595,1.972,74.608,283.117,Unsafe
+387,Nashik,Maharashtra,NASHIK,5.4,7.88,0.846,0.099,35.619,72.818,Safe
+388,Nashik,Maharashtra,NASHIK,6.4,7.2,8.15,0.68,43.33,112.448,Safe
+389,Nashik,Maharashtra,NASHIK,5.8,7.58,4.971,1.349,98.581,51.213,Unsafe
+390,Nashik,Maharashtra,NASHIK,6.0,7.56,4.649,0.043,2.516,190.014,Safe
+391,Nashik,Maharashtra,NASHIK,5.0,7.4,0.654,0.265,18.18,273.372,Safe
+392,Nashik,Maharashtra,NASHIK,5.7,7.58,6.946,0.537,12.117,37.114,Safe
+393,Nashik,Maharashtra,NASHIK,5.2,7.36,27.3,0.301,10.26,601.104,Unsafe
+394,Nashik,Maharashtra,NASHIK,5.4,7.24,2.685,0.215,46.883,207.242,Safe
+395,Nashik,Maharashtra,NASHIK,6.0,7.7,5.814,0.024,33.195,87.428,Safe
+396,Nashik,Maharashtra,NASHIK,5.9,7.5,1.018,0.579,22.234,282.841,Safe
+397,Nashik,Maharashtra,NASHIK,5.8,7.6,4.22,0.298,22.585,123.097,Safe
+398,Nashik,Maharashtra,NASHIK,5.8,7.8,1.855,0.128,15.075,279.958,Safe
+399,Nashik,Maharashtra,NASHIK,5.5,7.16,2.835,0.317,24.017,22.177,Safe
+400,Nashik,Maharashtra,NASHIK,5.8,7.74,17.453,0.681,44.331,11.053,Unsafe
+401,Nashik,Maharashtra,NASHIK,5.5,7.52,2.258,0.38,20.989,146.987,Safe
+402,Nashik,Maharashtra,NASHIK,6.5,7.49,4.691,1.321,126.488,225.298,Unsafe
+403,Nashik,Maharashtra,NASHIK,5.7,7.45,0.917,0.943,24.224,195.392,Safe
+404,Nashik,Maharashtra,NASHIK,5.9,7.32,5.469,0.736,34.205,89.344,Safe
+405,Nashik,Maharashtra,NASHIK,5.8,7.42,20.113,0.41,17.091,147.343,Unsafe
+406,Nashik,Maharashtra,NASHIK,5.8,7.12,24.406,0.19,3.476,17.019,Unsafe
+407,Nashik,Maharashtra,NASHIK,6.2,7.75,1.833,0.035,9.682,215.676,Safe
+408,Nashik,Maharashtra,NASHIK,6.8,7.6,21.266,0.282,149.091,92.634,Unsafe
+409,Nashik,Maharashtra,NASHIK,5.9,7.6,5.292,0.785,45.472,259.597,Safe
+410,Nashik,Maharashtra,NASHIK,6.2,7.7,9.002,0.506,34.485,87.254,Safe
+411,Nanded,Maharashtra,NAIGAON,6.3,8.81,20.603,0.073,53.313,55.232,Unsafe
+412,Nanded,Maharashtra,NAIGAON,7.0,8.41,5.546,0.351,48.259,214.091,Safe
+413,Nanded,Maharashtra,NAIGAON,6.8,8.17,6.113,0.963,19.504,186.016,Safe
+414,Nanded,Maharashtra,NAIGAON,7.0,8.26,3.314,0.968,30.517,35.398,Safe
+415,Nanded,Maharashtra,NAIGAON,6.9,7.95,13.682,0.604,24.774,583.236,Unsafe
+416,Nanded,Maharashtra,NAIGAON,6.9,7.98,3.98,1.874,12.094,466.05,Unsafe
+417,Nanded,Maharashtra,NAIGAON,7.1,7.8,3.403,2.621,43.277,583.964,Unsafe
+418,Nanded,Maharashtra,NAIGAON,7.2,7.98,5.083,1.631,34.891,857.639,Unsafe
+419,Nanded,Maharashtra,NAIGAON,7.1,8.15,5.342,0.347,18.904,476.569,Unsafe
+420,Nanded,Maharashtra,NAIGAON,7.0,8.19,5.278,0.039,48.98,203.438,Safe
+421,Nanded,Maharashtra,NAIGAON,7.4,8.2,13.617,0.891,10.54,256.119,Unsafe
+422,Nanded,Maharashtra,NAIGAON,6.9,8.15,7.151,0.391,0.949,22.411,Safe
+423,Nashik,Maharashtra,NASHIK,6.0,7.32,4.291,0.618,33.631,67.302,Safe
+424,Nashik,Maharashtra,NASHIK,6.1,7.51,14.999,0.966,22.145,529.482,Unsafe
+425,Nashik,Maharashtra,NASHIK,6.0,7.1,9.166,0.915,27.162,321.16,Unsafe
+426,Nashik,Maharashtra,NASHIK,6.6,7.02,1.708,0.034,42.875,136.282,Safe
+427,Nashik,Maharashtra,NASHIK,6.0,7.32,9.03,0.769,29.173,496.349,Unsafe
+428,Nashik,Maharashtra,NASHIK,6.2,7.19,13.349,0.075,115.125,162.881,Unsafe
+429,Nashik,Maharashtra,NASHIK,6.3,7.11,3.104,0.343,32.671,18.298,Safe
+430,Nashik,Maharashtra,NASHIK,6.0,7.11,1.272,0.451,33.405,228.229,Safe
+431,Nashik,Maharashtra,NASHIK,7.4,7.72,5.86,0.372,48.346,21.249,Safe
+432,Nashik,Maharashtra,NASHIK,6.9,7.5,15.332,0.73,12.326,170.978,Unsafe
+433,Nashik,Maharashtra,NASHIK,5.9,7.5,6.688,2.883,104.718,246.264,Unsafe
+434,Nashik,Maharashtra,NASHIK,6.4,7.6,8.372,0.668,48.118,25.751,Safe
+435,Nanded,Maharashtra,NANDED,6.2,8.9,4.547,0.499,64.023,899.524,Unsafe
+436,Nanded,Maharashtra,NANDED,7.1,8.47,8.582,0.955,4.376,218.922,Safe
+437,Nanded,Maharashtra,NANDED,6.7,8.43,6.71,0.25,48.238,32.898,Safe
+438,Nanded,Maharashtra,NANDED,6.7,8.3,2.386,0.842,29.604,242.49,Safe
+439,Nanded,Maharashtra,NANDED,6.9,8.0,23.316,0.055,25.416,362.439,Unsafe
+440,Nanded,Maharashtra,NANDED,7.1,8.16,4.283,1.822,114.215,108.591,Unsafe
+441,Nanded,Maharashtra,NANDED,7.2,7.93,2.616,0.195,43.005,88.323,Safe
+442,Nanded,Maharashtra,NANDED,7.2,8.0,11.503,2.834,26.753,225.967,Unsafe
+443,Nanded,Maharashtra,NANDED,7.2,8.16,6.262,2.972,19.454,702.01,Unsafe
+444,Nanded,Maharashtra,NANDED,7.0,8.18,21.346,2.585,46.18,131.993,Unsafe
+445,Nanded,Maharashtra,NANDED,7.1,8.05,9.467,2.356,20.291,453.138,Unsafe
+446,Nanded,Maharashtra,NANDED,7.0,8.02,4.779,0.932,83.13,200.118,Unsafe
+447,Aurangabad,Maharashtra,PAITHAN,6.5,8.86,9.65,0.356,39.143,117.183,Safe
+448,Aurangabad,Maharashtra,PAITHAN,7.3,8.08,9.535,0.469,15.559,26.588,Safe
+449,Aurangabad,Maharashtra,PAITHAN,6.6,7.96,7.311,1.542,93.008,160.01,Unsafe
+450,Aurangabad,Maharashtra,PAITHAN,7.1,8.34,7.303,0.297,43.531,41.194,Safe
+451,Aurangabad,Maharashtra,PAITHAN,7.0,8.18,11.408,2.2,3.631,6.599,Unsafe
+452,Aurangabad,Maharashtra,PAITHAN,6.8,8.16,24.22,0.319,92.126,293.464,Unsafe
+453,Aurangabad,Maharashtra,PAITHAN,7.1,7.99,17.568,0.876,8.142,18.488,Unsafe
+454,Aurangabad,Maharashtra,PAITHAN,7.0,8.11,26.27,0.351,2.384,128.008,Unsafe
+455,Aurangabad,Maharashtra,PAITHAN,7.4,8.32,2.447,0.26,9.143,138.014,Safe
+456,Aurangabad,Maharashtra,PAITHAN,7.0,8.3,9.106,0.023,20.39,197.586,Safe
+457,Aurangabad,Maharashtra,PAITHAN,7.2,8.24,1.251,0.96,26.773,125.112,Safe
+458,Aurangabad,Maharashtra,PAITHAN,6.6,8.53,0.614,0.423,31.433,294.832,Safe
+459,Nashik,Maharashtra,NASHIK,5.2,7.96,27.386,0.215,42.939,10.308,Unsafe
+460,Nashik,Maharashtra,NASHIK,5.3,7.34,4.53,0.122,27.898,387.744,Unsafe
+461,Nashik,Maharashtra,NASHIK,6.0,7.39,9.114,0.527,12.449,173.5,Safe
+462,Nashik,Maharashtra,NASHIK,5.6,7.54,8.327,2.885,23.205,412.721,Unsafe
+463,Nashik,Maharashtra,NASHIK,5.6,7.72,22.052,1.578,17.633,90.291,Unsafe
+464,Nashik,Maharashtra,NASHIK,6.6,7.5,5.374,0.095,25.301,188.146,Safe
+465,Nashik,Maharashtra,NASHIK,6.0,7.6,0.965,0.699,144.941,563.055,Unsafe
+466,Nashik,Maharashtra,NASHIK,6.1,7.5,12.454,0.594,48.035,283.354,Unsafe
+467,Jalna,Maharashtra,AMBAD,6.3,8.57,2.998,0.849,30.21,230.382,Safe
+468,Jalna,Maharashtra,AMBAD,7.5,8.55,2.529,0.381,32.114,83.296,Safe
+469,Jalna,Maharashtra,AMBAD,6.5,8.09,21.723,0.481,40.11,137.466,Unsafe
+470,Jalna,Maharashtra,AMBAD,6.9,8.32,12.092,0.664,18.629,840.621,Unsafe
+471,Jalna,Maharashtra,AMBAD,7.1,8.0,25.529,2.023,7.717,208.976,Unsafe
+472,Jalna,Maharashtra,AMBAD,7.4,7.85,8.377,0.275,37.775,267.5,Safe
+473,Jalna,Maharashtra,AMBAD,7.1,8.27,7.032,0.959,32.997,185.578,Safe
+474,Jalna,Maharashtra,AMBAD,7.5,8.39,3.7,0.803,17.982,263.827,Safe
+475,Jalna,Maharashtra,AMBAD,6.1,7.74,2.463,0.261,128.41,260.192,Unsafe
+476,Nashik,Maharashtra,NASHIK,3.1,7.8,23.341,0.208,47.611,64.683,Unsafe
+477,Nashik,Maharashtra,NASHIK,4.1,7.9,11.89,0.293,14.027,48.374,Unsafe
+478,Nashik,Maharashtra,NASHIK,3.8,7.64,9.343,0.451,3.208,55.488,Safe
+479,Nashik,Maharashtra,NASHIK,6.0,7.26,24.269,0.252,73.567,197.095,Unsafe
+480,Nashik,Maharashtra,NASHIK,5.0,7.19,4.738,0.599,13.377,179.746,Safe
+481,Nashik,Maharashtra,NASHIK,4.9,8.04,17.294,0.249,83.151,11.761,Unsafe
+482,Nashik,Maharashtra,NASHIK,4.4,7.16,3.676,2.396,67.063,140.969,Unsafe
+483,Nashik,Maharashtra,NASHIK,5.0,7.6,3.239,0.035,27.184,162.875,Safe
+484,Nashik,Maharashtra,NASHIK,5.6,7.5,6.263,2.169,88.289,95.27,Unsafe
+485,Nashik,Maharashtra,NASHIK,5.8,7.6,8.722,0.647,4.417,160.593,Safe
+486,Nashik,Maharashtra,NASHIK,5.8,7.6,9.265,0.628,24.774,147.568,Safe
+487,Amravati,Maharashtra,DHAMANGAON RAILWAY,6.5,8.2,2.929,1.711,26.7,104.25,Unsafe
+488,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.3,7.8,5.647,0.722,71.61,263.685,Unsafe
+489,Amravati,Maharashtra,DHAMANGAON RAILWAY,6.9,7.81,22.476,0.799,18.792,187.539,Unsafe
+490,Amravati,Maharashtra,DHAMANGAON RAILWAY,6.8,8.1,1.721,0.738,39.575,206.621,Safe
+491,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.1,8.24,8.896,0.414,48.778,136.967,Safe
+492,Amravati,Maharashtra,DHAMANGAON RAILWAY,6.9,8.0,5.732,0.763,33.513,110.844,Safe
+493,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.1,7.72,1.345,0.959,128.697,162.267,Unsafe
+494,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.2,7.9,9.739,2.577,37.368,10.322,Unsafe
+495,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.4,8.0,2.77,0.886,48.353,171.576,Safe
+496,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.2,7.9,3.923,0.445,99.995,168.593,Unsafe
+497,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.0,8.0,2.55,0.132,1.86,4.911,Safe
+498,Amravati,Maharashtra,DHAMANGAON RAILWAY,7.6,8.1,4.749,0.551,45.119,263.524,Safe
+499,Nashik,Maharashtra,NIPHAD,5.6,7.6,4.714,0.911,63.262,226.091,Unsafe
+500,Nashik,Maharashtra,NIPHAD,6.4,7.33,3.083,0.64,13.934,222.358,Safe
+501,Nashik,Maharashtra,NIPHAD,5.9,7.0,1.332,0.156,65.75,857.089,Unsafe
+502,Nashik,Maharashtra,NIPHAD,6.8,7.46,2.454,0.293,7.263,209.501,Safe
+503,Nashik,Maharashtra,NIPHAD,6.9,7.12,5.518,0.788,22.975,293.755,Safe
+504,Nashik,Maharashtra,NIPHAD,6.2,7.12,8.9,0.044,19.363,149.392,Safe
+505,Nashik,Maharashtra,NIPHAD,6.2,7.34,7.507,0.735,6.473,42.73,Safe
+506,Nashik,Maharashtra,NIPHAD,6.2,7.31,2.384,0.297,6.009,112.849,Safe
+507,Nashik,Maharashtra,NIPHAD,7.2,7.2,2.01,0.737,9.685,134.187,Safe
+508,Nashik,Maharashtra,NIPHAD,6.8,7.5,22.604,0.394,10.684,399.123,Unsafe
+509,Nashik,Maharashtra,NIPHAD,6.2,7.4,25.719,0.734,4.541,63.411,Unsafe
+510,Nashik,Maharashtra,NIPHAD,6.3,7.6,2.536,0.287,34.404,204.747,Safe
+511,Nashik,Maharashtra,NIPHAD,5.4,7.7,2.471,0.648,7.957,225.69,Safe
+512,Nashik,Maharashtra,NIPHAD,5.0,7.0,8.37,1.995,31.965,122.469,Unsafe
+513,Nashik,Maharashtra,NIPHAD,5.2,7.28,23.059,0.189,23.441,861.549,Unsafe
+514,Nashik,Maharashtra,NIPHAD,6.7,7.42,26.276,0.454,21.454,7.154,Unsafe
+515,Nashik,Maharashtra,NIPHAD,6.0,7.36,18.826,1.399,38.668,233.924,Unsafe
+516,Nashik,Maharashtra,NIPHAD,6.0,7.61,15.103,0.74,114.978,142.514,Unsafe
+517,Nashik,Maharashtra,NIPHAD,5.8,7.19,0.319,0.45,46.533,229.551,Safe
+518,Nashik,Maharashtra,NIPHAD,6.0,7.15,2.873,0.803,40.278,687.938,Unsafe
+519,Nashik,Maharashtra,NIPHAD,6.6,7.6,9.746,1.277,111.671,25.976,Unsafe
+520,Nashik,Maharashtra,NIPHAD,6.2,7.6,25.649,0.226,16.465,66.251,Unsafe
+521,Nashik,Maharashtra,NIPHAD,6.0,7.7,14.698,2.455,9.893,2.839,Unsafe
+522,Nashik,Maharashtra,NIPHAD,6.2,7.6,25.107,0.182,18.02,85.523,Unsafe
+523,Nashik,Maharashtra,NASHIK,3.8,7.94,4.875,0.75,40.478,57.807,Safe
+524,Nashik,Maharashtra,NASHIK,4.6,7.15,5.299,0.08,42.523,245.076,Safe
+525,Nashik,Maharashtra,NASHIK,4.2,7.6,6.873,2.755,104.626,236.231,Unsafe
+526,Nashik,Maharashtra,NASHIK,5.0,7.42,17.671,0.129,25.78,204.069,Unsafe
+527,Nashik,Maharashtra,NASHIK,5.2,7.38,21.616,0.368,18.479,172.931,Unsafe
+528,Nashik,Maharashtra,NASHIK,3.9,8.03,0.7,0.47,8.581,278.711,Safe
+529,Nashik,Maharashtra,NASHIK,4.8,8.01,21.266,1.6,19.13,45.077,Unsafe
+530,Nashik,Maharashtra,NASHIK,5.2,7.3,0.792,0.391,9.805,103.961,Safe
+531,Nashik,Maharashtra,NASHIK,5.8,7.6,3.182,0.504,27.426,185.53,Safe
+532,Nashik,Maharashtra,NASHIK,5.9,7.5,12.353,0.345,5.859,827.16,Unsafe
+533,Nashik,Maharashtra,NASHIK,5.9,7.6,9.511,0.188,45.309,56.699,Safe
+534,Nashik,Maharashtra,NASHIK,5.9,7.4,26.473,0.752,58.1,169.249,Unsafe
+535,Aurangabad,Maharashtra,GANAGAPUR,6.2,8.91,27.837,0.451,24.733,862.124,Unsafe
+536,Aurangabad,Maharashtra,GANAGAPUR,7.5,8.2,1.15,0.477,42.481,228.063,Safe
+537,Aurangabad,Maharashtra,GANAGAPUR,6.8,7.96,8.534,0.594,24.422,236.907,Safe
+538,Aurangabad,Maharashtra,GANAGAPUR,6.7,8.16,0.106,0.44,34.41,94.056,Safe
+539,Aurangabad,Maharashtra,GANAGAPUR,6.9,8.22,6.476,0.175,22.03,61.095,Safe
+540,Aurangabad,Maharashtra,GANAGAPUR,6.7,8.13,9.14,2.022,2.466,426.849,Unsafe
+541,Aurangabad,Maharashtra,GANAGAPUR,7.1,8.08,1.449,1.248,20.616,720.667,Unsafe
+542,Aurangabad,Maharashtra,GANAGAPUR,7.0,8.17,19.244,0.876,68.909,7.153,Unsafe
+543,Aurangabad,Maharashtra,GANAGAPUR,7.3,8.22,4.572,1.34,124.033,80.362,Unsafe
+544,Aurangabad,Maharashtra,GANAGAPUR,7.0,8.05,6.273,0.593,8.699,233.519,Safe
+545,Aurangabad,Maharashtra,GANAGAPUR,7.4,8.31,3.984,0.941,125.742,196.952,Unsafe
+546,Aurangabad,Maharashtra,GANAGAPUR,6.8,8.52,20.918,0.755,8.95,212.376,Unsafe
+547,Aurangabad,Maharashtra,PAITHAN,5.3,8.72,7.297,0.173,41.671,230.694,Safe
+548,Aurangabad,Maharashtra,PAITHAN,7.4,8.07,1.992,0.937,91.686,370.356,Unsafe
+549,Aurangabad,Maharashtra,PAITHAN,6.6,8.32,8.59,0.957,8.478,287.927,Safe
+550,Aurangabad,Maharashtra,PAITHAN,6.8,8.31,25.687,0.216,46.031,845.203,Unsafe
+551,Aurangabad,Maharashtra,PAITHAN,7.0,8.1,5.928,2.812,128.455,181.154,Unsafe
+552,Aurangabad,Maharashtra,PAITHAN,6.7,8.15,6.101,0.318,9.251,99.986,Safe
+553,Aurangabad,Maharashtra,PAITHAN,7.0,7.99,2.805,0.381,29.717,277.038,Safe
+554,Aurangabad,Maharashtra,PAITHAN,7.1,7.76,18.209,2.814,16.242,198.05,Unsafe
+555,Aurangabad,Maharashtra,PAITHAN,7.4,8.32,5.606,0.255,3.38,97.866,Safe
+556,Aurangabad,Maharashtra,PAITHAN,7.8,8.3,4.603,0.653,14.674,163.623,Safe
+557,Aurangabad,Maharashtra,PAITHAN,7.3,8.29,0.992,0.692,24.597,203.793,Safe
+558,Aurangabad,Maharashtra,PAITHAN,7.4,8.48,7.705,0.394,36.116,55.963,Safe
+559,Nashik,Maharashtra,NASHIK,5.2,7.94,1.143,1.7,38.169,256.409,Unsafe
+560,Nashik,Maharashtra,NASHIK,6.5,7.8,2.57,0.085,15.783,209.381,Safe
+561,Nashik,Maharashtra,NASHIK,5.8,7.6,0.493,0.908,9.606,203.957,Safe
+562,Nashik,Maharashtra,NASHIK,6.2,7.6,2.923,0.124,114.999,832.097,Unsafe
+563,Nashik,Maharashtra,NASHIK,6.0,7.32,3.554,1.687,101.418,222.415,Unsafe
+564,Nashik,Maharashtra,NASHIK,5.9,7.72,22.891,1.421,43.283,147.313,Unsafe
+565,Nashik,Maharashtra,NASHIK,5.9,7.3,16.49,0.238,126.153,220.525,Unsafe
+566,Nashik,Maharashtra,NASHIK,5.9,7.59,3.04,2.217,38.574,285.525,Unsafe
+567,Nashik,Maharashtra,NASHIK,7.2,7.2,6.851,0.523,33.313,228.231,Safe
+568,Nashik,Maharashtra,NASHIK,6.8,7.5,14.979,0.706,4.203,274.519,Unsafe
+569,Nashik,Maharashtra,NASHIK,6.0,7.7,0.753,0.715,8.48,318.697,Unsafe
+570,Nashik,Maharashtra,NASHIK,6.3,7.5,11.303,0.677,133.563,31.614,Unsafe
+571,Palghar,Maharashtra,VASAI,,7.7,8.1,2.716,62.75,196.803,Unsafe
+572,Palghar,Maharashtra,VASAI,,7.1,7.398,0.806,44.397,210.54,Safe
+573,Nandurbar,Maharashtra,SHAHADE,7.6,7.8,3.984,0.601,10.882,279.961,Safe
+574,Nandurbar,Maharashtra,SHAHADE,6.7,7.7,8.538,2.888,72.113,181.709,Unsafe
+575,Nandurbar,Maharashtra,SHAHADE,5.7,7.5,4.557,0.315,2.455,282.014,Safe
+576,Wardha,Maharashtra,WARDHA,,8.0,6.817,0.224,39.88,814.796,Unsafe
+577,Wardha,Maharashtra,WARDHA,,7.6,8.826,0.633,32.108,99.833,Safe
+578,Jalgaon,Maharashtra,PACHORA,5.9,7.8,6.54,1.293,58.042,177.13,Unsafe
+579,Jalgaon,Maharashtra,PACHORA,6.3,7.7,3.128,2.295,36.658,672.049,Unsafe
+580,Jalgaon,Maharashtra,PACHORA,6.0,7.7,3.017,0.959,31.754,98.334,Safe
+581,Jalgaon,Maharashtra,PACHORA,5.8,7.8,0.713,0.383,26.59,241.225,Safe
+582,Pune,Maharashtra,KHED,5.4,8.2,16.658,2.278,42.395,114.578,Unsafe
+583,Pune,Maharashtra,KHED,5.7,7.8,3.314,0.214,23.763,244.271,Safe
+584,Pune,Maharashtra,KHED,4.9,7.2,28.31,0.497,119.458,31.11,Unsafe
+585,Pune,Maharashtra,KHED,4.5,7.4,2.821,0.532,16.829,75.133,Safe
+586,Pune,Maharashtra,KHED,5.1,7.9,2.279,0.96,19.79,167.381,Safe
+587,Pune,Maharashtra,KHED,4.4,7.7,6.156,0.492,20.278,181.969,Safe
+588,Pune,Maharashtra,KHED,4.6,7.9,3.011,1.09,26.3,527.066,Unsafe
+589,Pune,Maharashtra,KHED,5.5,7.81,9.288,0.425,30.114,60.418,Safe
+590,Pune,Maharashtra,KHED,5.0,7.4,13.768,0.358,124.543,132.769,Unsafe
+591,Pune,Maharashtra,KHED,4.9,7.8,4.303,0.546,56.264,502.203,Unsafe
+592,Pune,Maharashtra,KHED,5.1,7.1,4.82,0.484,43.511,200.604,Safe
+593,Pune,Maharashtra,KHED,5.4,7.2,1.264,0.629,34.963,283.176,Safe
+594,Pune,Maharashtra,HAVELI,5.2,8.1,9.0,2.094,114.322,207.732,Unsafe
+595,Pune,Maharashtra,HAVELI,5.2,7.8,23.167,0.628,29.462,779.417,Unsafe
+596,Pune,Maharashtra,HAVELI,4.8,7.2,9.261,0.234,78.793,711.868,Unsafe
+597,Pune,Maharashtra,HAVELI,5.0,7.3,22.86,0.649,111.725,50.114,Unsafe
+598,Pune,Maharashtra,HAVELI,4.7,8.1,9.42,0.608,24.034,71.37,Safe
+599,Pune,Maharashtra,HAVELI,4.4,7.7,3.98,0.197,17.081,861.957,Unsafe
+600,Pune,Maharashtra,HAVELI,4.5,7.9,22.734,1.816,36.349,164.425,Unsafe
+601,Pune,Maharashtra,HAVELI,5.6,7.87,6.313,2.653,26.549,136.304,Unsafe
+602,Pune,Maharashtra,HAVELI,4.3,7.3,23.286,0.248,11.757,248.399,Unsafe
+603,Pune,Maharashtra,HAVELI,5.4,7.8,9.261,0.261,40.37,128.606,Safe
+604,Pune,Maharashtra,HAVELI,4.6,7.2,8.025,2.421,15.022,842.846,Unsafe
+605,Pune,Maharashtra,HAVELI,5.1,7.3,9.353,0.97,15.72,583.054,Unsafe
+606,Pune,Maharashtra,HAVELI,5.6,8.0,2.174,2.208,26.699,263.875,Unsafe
+607,Pune,Maharashtra,HAVELI,5.3,7.8,3.283,0.158,5.095,696.285,Unsafe
+608,Pune,Maharashtra,HAVELI,5.2,7.3,4.534,0.069,9.147,289.527,Safe
+609,Pune,Maharashtra,HAVELI,5.5,6.9,21.686,0.05,45.505,229.58,Unsafe
+610,Pune,Maharashtra,HAVELI,5.1,8.1,8.994,0.797,3.794,11.225,Safe
+611,Pune,Maharashtra,HAVELI,4.9,7.6,0.33,0.508,47.912,137.256,Safe
+612,Pune,Maharashtra,HAVELI,5.8,7.9,7.223,2.461,97.561,293.76,Unsafe
+613,Pune,Maharashtra,HAVELI,5.4,7.86,6.485,0.953,40.349,200.99,Safe
+614,Pune,Maharashtra,HAVELI,5.5,7.4,4.186,0.696,2.33,573.418,Unsafe
+615,Pune,Maharashtra,HAVELI,6.2,7.6,0.983,0.489,6.711,283.495,Safe
+616,Pune,Maharashtra,HAVELI,4.7,7.2,20.482,0.41,18.479,260.675,Unsafe
+617,Pune,Maharashtra,HAVELI,5.5,7.2,1.123,0.901,58.255,138.396,Unsafe
+618,Thane,Maharashtra,KALYAN,6.8,7.5,7.658,0.778,35.888,672.995,Unsafe
+619,Thane,Maharashtra,KALYAN,6.9,7.8,26.52,2.084,11.357,203.408,Unsafe
+620,Thane,Maharashtra,KALYAN,7.1,7.2,2.866,0.31,38.783,17.199,Safe
+621,Thane,Maharashtra,KALYAN,7.0,7.6,2.897,0.463,9.316,449.637,Unsafe
+622,Thane,Maharashtra,KALYAN,7.3,8.0,6.132,0.023,35.707,16.315,Safe
+623,Thane,Maharashtra,KALYAN,6.9,7.7,6.192,0.931,48.608,154.464,Safe
+624,Thane,Maharashtra,KALYAN,7.5,7.5,23.802,0.181,18.805,2.981,Unsafe
+625,Thane,Maharashtra,KALYAN,4.2,7.1,4.107,0.843,42.443,67.761,Safe
+626,Thane,Maharashtra,KALYAN,7.4,7.6,20.957,0.058,40.926,360.989,Unsafe
+627,Thane,Maharashtra,KALYAN,7.2,7.8,2.814,0.949,10.228,704.062,Unsafe
+628,Thane,Maharashtra,KALYAN,7.0,7.6,24.943,1.23,9.278,136.125,Unsafe
+629,Thane,Maharashtra,KALYAN,7.0,7.7,8.701,0.969,52.807,196.996,Unsafe
+630,Nagpur,Maharashtra,KUHI,6.6,8.4,3.75,0.317,135.416,108.308,Unsafe
+631,Nagpur,Maharashtra,KUHI,3.7,8.2,8.021,0.044,5.431,161.917,Safe
+632,Nagpur,Maharashtra,KUHI,5.6,7.5,21.929,0.384,35.447,271.271,Unsafe
+633,Nagpur,Maharashtra,KUHI,4.2,8.0,3.032,1.19,5.714,279.852,Unsafe
+634,Nagpur,Maharashtra,KUHI,4.8,7.6,1.839,0.615,41.843,174.993,Safe
+635,Nagpur,Maharashtra,KUHI,4.4,8.6,5.43,0.852,140.407,58.644,Unsafe
+636,Nagpur,Maharashtra,KUHI,4.5,7.4,6.072,0.794,4.16,485.49,Unsafe
+637,Nagpur,Maharashtra,KUHI,6.6,7.7,4.569,1.287,46.856,210.791,Unsafe
+638,Nagpur,Maharashtra,KUHI,6.6,7.5,4.467,0.404,27.739,285.194,Safe
+639,Nagpur,Maharashtra,KUHI,,7.2,4.648,0.495,29.219,268.113,Safe
+640,Nagpur,Maharashtra,KAMPTEE,7.2,8.2,8.856,0.643,19.388,164.879,Safe
+641,Nagpur,Maharashtra,KAMPTEE,7.4,8.1,3.279,0.811,16.593,262.253,Safe
+642,Nagpur,Maharashtra,KAMPTEE,7.0,8.3,8.105,0.225,58.95,186.985,Unsafe
+643,Nagpur,Maharashtra,KAMPTEE,6.8,8.7,6.59,0.235,29.93,53.031,Safe
+644,Nagpur,Maharashtra,KAMPTEE,6.6,8.3,1.399,1.979,139.437,28.333,Unsafe
+645,Nagpur,Maharashtra,KAMPTEE,7.2,8.5,2.906,0.203,43.228,756.465,Unsafe
+646,Nagpur,Maharashtra,KAMPTEE,6.7,8.3,3.711,0.902,15.213,128.531,Safe
+647,Nagpur,Maharashtra,KAMPTEE,6.8,8.5,5.751,0.448,22.614,130.191,Safe
+648,Nagpur,Maharashtra,KAMPTEE,6.8,8.5,2.165,0.746,122.26,425.466,Unsafe
+649,Nagpur,Maharashtra,KAMPTEE,5.1,8.1,6.498,2.457,40.96,193.401,Unsafe
+650,Nagpur,Maharashtra,KAMPTEE,6.0,8.5,9.209,0.487,4.135,150.297,Safe
+651,Nagpur,Maharashtra,KAMPTEE,6.0,8.0,3.214,0.568,40.622,245.023,Safe
+652,Nagpur,Maharashtra,PARSEONI,7.6,8.3,19.083,2.535,34.899,110.704,Unsafe
+653,Nagpur,Maharashtra,PARSEONI,7.8,8.4,9.199,0.322,17.637,611.725,Unsafe
+654,Nagpur,Maharashtra,PARSEONI,7.6,8.3,0.232,0.498,4.624,126.55,Safe
+655,Nagpur,Maharashtra,PARSEONI,7.3,8.7,20.978,0.894,14.708,627.914,Unsafe
+656,Nagpur,Maharashtra,PARSEONI,7.2,8.0,5.528,0.611,37.587,232.235,Safe
+657,Nagpur,Maharashtra,PARSEONI,7.8,8.4,6.457,0.557,2.666,77.136,Safe
+658,Nagpur,Maharashtra,PARSEONI,7.0,8.4,1.616,0.231,117.956,316.562,Unsafe
+659,Nagpur,Maharashtra,PARSEONI,7.2,8.48,3.874,2.34,16.067,660.608,Unsafe
+660,Nagpur,Maharashtra,PARSEONI,7.2,8.48,17.533,0.839,83.994,39.262,Unsafe
+661,Nagpur,Maharashtra,PARSEONI,5.2,8.1,7.03,0.567,30.127,22.648,Safe
+662,Nagpur,Maharashtra,PARSEONI,6.3,8.4,17.085,1.447,17.384,2.39,Unsafe
+663,Nagpur,Maharashtra,PARSEONI,6.2,8.0,13.795,0.569,59.209,22.785,Unsafe
+664,Dhule,Maharashtra,SAKRI,6.3,7.6,6.577,0.113,7.593,81.714,Safe
+665,Dhule,Maharashtra,SAKRI,6.6,7.7,5.04,0.52,6.689,101.272,Safe
+666,Dhule,Maharashtra,SAKRI,6.0,7.7,5.603,0.736,25.318,254.068,Safe
+667,Dhule,Maharashtra,SAKRI,6.3,7.9,5.856,0.22,142.543,87.978,Unsafe
+668,Ratnagiri,Maharashtra,CHIPLUN,7.2,7.2,6.309,0.156,21.038,78.257,Safe
+669,Ratnagiri,Maharashtra,CHIPLUN,6.4,7.0,9.416,0.98,32.246,227.355,Safe
+670,Ratnagiri,Maharashtra,CHIPLUN,5.9,7.5,8.57,0.672,38.008,120.475,Safe
+671,Ratnagiri,Maharashtra,CHIPLUN,6.2,7.4,7.399,0.344,14.701,843.088,Unsafe
+672,Ratnagiri,Maharashtra,CHIPLUN,5.8,7.2,7.302,0.623,53.316,211.739,Unsafe
+673,Ratnagiri,Maharashtra,CHIPLUN,6.2,6.9,3.929,0.068,61.872,100.279,Unsafe
+674,Ratnagiri,Maharashtra,CHIPLUN,6.1,7.6,9.332,0.89,27.325,139.663,Safe
+675,Ratnagiri,Maharashtra,CHIPLUN,7.0,7.1,7.246,0.951,12.88,208.245,Safe
+676,Ratnagiri,Maharashtra,CHIPLUN,6.3,7.0,24.549,0.023,35.563,38.321,Unsafe
+677,Ratnagiri,Maharashtra,CHIPLUN,5.8,6.6,1.106,2.878,16.558,363.458,Unsafe
+678,Ratnagiri,Maharashtra,CHIPLUN,6.4,7.0,3.137,1.292,30.784,547.585,Unsafe
+679,Ratnagiri,Maharashtra,CHIPLUN,5.9,6.9,1.292,0.62,42.315,283.381,Safe
+680,Thane,Maharashtra,THANE,,7.9,5.513,1.239,33.497,431.968,Unsafe
+681,Thane,Maharashtra,THANE,,7.6,0.519,0.854,9.707,43.144,Safe
+682,Kolhapur,Maharashtra,HATKANANGALE,,8.2,2.186,0.922,20.744,240.876,Safe
+683,Kolhapur,Maharashtra,HATKANANGALE,,7.4,8.341,0.478,32.724,248.343,Safe
+684,Nagpur,Maharashtra,SAVNER,,8.0,3.198,0.138,35.424,161.015,Safe
+685,Nagpur,Maharashtra,SAVNER,,8.1,9.695,0.327,38.053,74.149,Safe
+686,Palghar,Maharashtra,PALGHAR,3.8,7.7,5.954,0.664,14.134,174.1,Safe
+687,Palghar,Maharashtra,PALGHAR,3.3,7.8,7.845,0.709,36.845,101.499,Safe
+688,Palghar,Maharashtra,PALGHAR,4.1,8.3,4.344,0.745,42.733,83.56,Safe
+689,Palghar,Maharashtra,PALGHAR,3.4,7.9,8.214,0.628,45.932,166.916,Safe
+690,Palghar,Maharashtra,PALGHAR,3.9,7.9,5.609,0.673,10.391,109.164,Safe
+691,Palghar,Maharashtra,PALGHAR,4.0,7.5,1.432,0.073,13.536,116.37,Safe
+692,Palghar,Maharashtra,PALGHAR,3.7,7.8,3.592,0.563,19.755,274.762,Safe
+693,Palghar,Maharashtra,PALGHAR,3.9,7.9,11.666,0.563,98.016,83.288,Unsafe
+694,Palghar,Maharashtra,PALGHAR,4.0,7.8,0.385,0.696,30.957,153.392,Safe
+695,Palghar,Maharashtra,PALGHAR,5.7,8.0,2.294,1.777,45.711,186.94,Unsafe
+696,Palghar,Maharashtra,PALGHAR,4.8,7.8,3.048,0.424,38.031,141.027,Safe
+697,Palghar,Maharashtra,PALGHAR,5.5,8.2,19.188,0.422,46.107,169.447,Unsafe
+698,Nagpur,Maharashtra,KAMPTEE,7.5,8.5,18.636,0.524,107.025,118.319,Unsafe
+699,Nagpur,Maharashtra,KAMPTEE,7.4,8.7,0.126,0.79,41.498,187.338,Safe
+700,Nagpur,Maharashtra,KAMPTEE,7.3,8.2,2.949,0.323,38.303,409.169,Unsafe
+701,Nagpur,Maharashtra,KAMPTEE,7.4,8.8,8.512,0.201,6.741,266.972,Safe
+702,Nagpur,Maharashtra,KAMPTEE,7.0,8.4,4.378,0.2,15.288,140.575,Safe
+703,Nagpur,Maharashtra,KAMPTEE,7.1,8.6,29.091,0.317,32.233,130.192,Unsafe
+704,Nagpur,Maharashtra,KAMPTEE,7.2,8.3,8.177,0.935,35.528,66.219,Safe
+705,Nagpur,Maharashtra,KAMPTEE,7.1,8.53,8.179,0.779,7.885,52.67,Safe
+706,Nagpur,Maharashtra,KAMPTEE,6.8,7.9,7.998,0.695,36.736,864.576,Unsafe
+707,Nagpur,Maharashtra,KAMPTEE,6.1,8.1,1.294,0.197,11.743,154.36,Safe
+708,Nagpur,Maharashtra,KAMPTEE,6.4,8.4,7.119,1.958,6.878,398.595,Unsafe
+709,Nagpur,Maharashtra,KAMPTEE,6.3,8.2,17.402,1.571,27.588,233.164,Unsafe
+710,Nagpur,Maharashtra,KAMPTEE,,8.0,1.675,0.928,22.025,226.875,Safe
+711,Satara,Maharashtra,KARAD,5.7,8.4,7.746,0.266,16.293,36.568,Safe
+712,Satara,Maharashtra,KARAD,6.0,7.9,5.614,1.457,6.897,120.018,Unsafe
+713,Satara,Maharashtra,KARAD,5.3,7.5,7.529,0.401,2.38,330.0,Unsafe
+714,Satara,Maharashtra,KARAD,5.4,7.8,7.81,1.166,32.152,42.863,Unsafe
+715,Satara,Maharashtra,KARAD,5.9,8.2,6.133,0.5,25.049,107.719,Safe
+716,Satara,Maharashtra,KARAD,5.3,8.0,7.568,0.979,5.389,261.692,Safe
+717,Satara,Maharashtra,KARAD,6.1,8.0,0.908,0.211,21.897,4.034,Safe
+718,Satara,Maharashtra,KARAD,5.7,7.62,5.659,0.014,14.749,280.467,Safe
+719,Satara,Maharashtra,KARAD,5.2,7.9,2.923,0.078,57.688,27.394,Unsafe
+720,Satara,Maharashtra,KARAD,6.5,7.2,6.709,0.928,11.36,325.897,Unsafe
+721,Satara,Maharashtra,KARAD,5.9,8.2,7.786,0.129,70.43,284.222,Unsafe
+722,Satara,Maharashtra,KARAD,6.3,8.2,15.494,0.799,24.306,399.609,Unsafe
+723,Sangli,Maharashtra,MIRAJ,6.3,7.8,26.32,0.357,10.301,798.293,Unsafe
+724,Sangli,Maharashtra,MIRAJ,7.3,7.9,2.522,0.178,2.002,171.665,Safe
+725,Sangli,Maharashtra,MIRAJ,6.4,8.2,3.064,0.627,6.315,1.706,Safe
+726,Sangli,Maharashtra,MIRAJ,6.4,6.9,3.995,2.974,43.701,700.586,Unsafe
+727,Sangli,Maharashtra,MIRAJ,5.8,7.6,2.794,0.28,38.264,196.608,Safe
+728,Sangli,Maharashtra,MIRAJ,7.0,7.4,7.965,0.411,5.474,227.101,Safe
+729,Sangli,Maharashtra,MIRAJ,6.9,7.9,4.21,0.716,45.295,282.679,Safe
+730,Sangli,Maharashtra,MIRAJ,7.1,7.5,0.975,0.533,16.487,111.666,Safe
+731,Sangli,Maharashtra,MIRAJ,6.6,7.9,28.092,1.127,2.632,276.589,Unsafe
+732,Sangli,Maharashtra,MIRAJ,5.8,7.4,2.804,2.463,136.99,18.895,Unsafe
+733,Sangli,Maharashtra,MIRAJ,6.4,8.2,7.56,0.428,11.781,246.532,Safe
+734,Sangli,Maharashtra,MIRAJ,7.3,8.1,0.408,0.975,18.354,249.049,Safe
+735,Satara,Maharashtra,KARAD,5.8,8.3,6.68,0.627,23.445,260.899,Safe
+736,Satara,Maharashtra,KARAD,6.2,7.7,0.689,0.135,32.293,35.534,Safe
+737,Satara,Maharashtra,KARAD,5.3,7.2,26.782,0.692,41.098,13.028,Unsafe
+738,Satara,Maharashtra,KARAD,5.2,7.7,13.436,0.937,91.87,110.953,Unsafe
+739,Satara,Maharashtra,KARAD,5.8,8.0,7.561,0.896,30.56,56.087,Safe
+740,Satara,Maharashtra,KARAD,5.6,7.7,4.308,0.52,36.87,47.447,Safe
+741,Satara,Maharashtra,KARAD,5.8,7.9,8.538,0.435,45.677,60.17,Safe
+742,Satara,Maharashtra,KARAD,5.5,7.87,19.473,0.556,75.453,220.096,Unsafe
+743,Satara,Maharashtra,KARAD,5.3,7.8,7.831,0.858,35.354,41.374,Safe
+744,Satara,Maharashtra,KARAD,6.6,8.2,9.543,2.115,130.861,131.087,Unsafe
+745,Satara,Maharashtra,KARAD,6.0,8.1,9.624,0.104,2.738,68.555,Safe
+746,Satara,Maharashtra,KARAD,5.1,8.0,9.502,0.341,39.482,246.355,Safe
+747,Kolhapur,Maharashtra,SHIROL,5.5,7.4,4.465,0.421,34.457,1.956,Safe
+748,Kolhapur,Maharashtra,SHIROL,6.5,7.6,1.743,0.533,38.643,68.612,Safe
+749,Kolhapur,Maharashtra,SHIROL,6.8,7.7,27.55,1.194,42.765,287.633,Unsafe
+750,Kolhapur,Maharashtra,SHIROL,6.4,8.2,4.949,0.685,36.783,109.432,Safe
+751,Kolhapur,Maharashtra,SHIROL,6.5,7.9,14.865,0.416,87.222,278.269,Unsafe
+752,Kolhapur,Maharashtra,SHIROL,6.8,7.8,4.647,0.12,67.87,78.61,Unsafe
+753,Kolhapur,Maharashtra,SHIROL,7.1,7.4,24.889,0.633,6.694,82.637,Unsafe
+754,Kolhapur,Maharashtra,SHIROL,7.2,7.1,25.846,0.808,31.787,143.826,Unsafe
+755,Kolhapur,Maharashtra,SHIROL,7.1,6.9,8.059,0.338,0.515,454.04,Unsafe
+756,Kolhapur,Maharashtra,SHIROL,6.8,7.4,16.045,0.097,13.289,534.306,Unsafe
+757,Kolhapur,Maharashtra,SHIROL,6.7,7.2,7.696,0.101,38.068,185.317,Safe
+758,Kolhapur,Maharashtra,SHIROL,6.6,8.1,6.95,0.77,19.284,236.933,Safe
+759,Kolhapur,Maharashtra,SHIROL,6.2,7.3,0.149,0.741,132.738,233.588,Unsafe
+760,Satara,Maharashtra,WAI,6.2,8.1,16.196,0.491,139.645,57.187,Unsafe
+761,Satara,Maharashtra,WAI,6.1,7.6,12.823,2.979,21.352,243.126,Unsafe
+762,Satara,Maharashtra,WAI,5.5,7.5,9.729,0.695,109.916,189.896,Unsafe
+763,Satara,Maharashtra,WAI,5.6,7.7,3.812,0.518,21.329,205.508,Safe
+764,Satara,Maharashtra,WAI,6.4,8.3,4.193,1.552,144.115,238.125,Unsafe
+765,Satara,Maharashtra,WAI,6.1,7.7,1.086,0.197,17.202,26.23,Safe
+766,Satara,Maharashtra,WAI,6.4,7.81,7.961,1.261,24.407,190.556,Unsafe
+767,Satara,Maharashtra,WAI,5.5,7.61,9.341,0.585,143.137,230.886,Unsafe
+768,Satara,Maharashtra,WAI,6.3,7.9,2.241,0.27,38.145,128.159,Safe
+769,Satara,Maharashtra,WAI,6.9,7.8,5.71,0.266,17.676,141.806,Safe
+770,Satara,Maharashtra,WAI,6.5,8.0,4.192,0.843,37.85,188.604,Safe
+771,Satara,Maharashtra,WAI,6.2,7.9,6.118,0.769,7.884,209.563,Safe
+772,Ratnagiri,Maharashtra,RAJAPUR,6.6,7.6,22.331,0.044,38.153,293.155,Unsafe
+773,Ratnagiri,Maharashtra,RAJAPUR,7.2,7.7,7.756,0.6,4.058,224.402,Safe
+774,Ratnagiri,Maharashtra,RAJAPUR,6.5,8.2,6.421,0.274,26.814,159.932,Safe
+775,Ratnagiri,Maharashtra,RAJAPUR,6.6,7.8,3.717,2.45,9.935,881.638,Unsafe
+776,Ratnagiri,Maharashtra,RAJAPUR,6.7,7.8,3.808,2.376,71.392,232.029,Unsafe
+777,Ratnagiri,Maharashtra,RAJAPUR,7.0,7.6,6.16,2.287,70.36,196.664,Unsafe
+778,Ratnagiri,Maharashtra,RAJAPUR,7.1,7.3,5.512,0.907,15.718,452.006,Unsafe
+779,Ratnagiri,Maharashtra,RAJAPUR,7.2,7.0,18.925,0.936,73.802,246.115,Unsafe
+780,Ratnagiri,Maharashtra,RAJAPUR,6.5,7.2,12.117,2.231,3.693,25.318,Unsafe
+781,Ratnagiri,Maharashtra,RAJAPUR,6.8,6.9,6.951,0.18,39.95,100.627,Safe
+782,Ratnagiri,Maharashtra,RAJAPUR,6.5,8.2,2.383,0.374,13.665,205.394,Safe
+783,Ratnagiri,Maharashtra,RAJAPUR,5.8,7.3,2.191,0.551,24.562,287.873,Safe
+784,Sangli,Maharashtra,WALWA,6.7,7.9,28.147,2.968,26.733,257.013,Unsafe
+785,Sangli,Maharashtra,WALWA,7.0,7.9,3.585,0.247,27.215,294.702,Safe
+786,Sangli,Maharashtra,WALWA,7.0,8.2,4.42,0.169,3.778,106.979,Safe
+787,Sangli,Maharashtra,WALWA,7.0,8.0,6.322,0.061,40.824,762.876,Unsafe
+788,Sangli,Maharashtra,WALWA,7.1,7.8,22.453,0.804,65.502,274.868,Unsafe
+789,Sangli,Maharashtra,WALWA,6.9,7.5,3.986,0.872,15.467,223.913,Safe
+790,Sangli,Maharashtra,WALWA,7.0,7.7,6.405,0.506,60.266,720.551,Unsafe
+791,Sangli,Maharashtra,WALWA,6.9,7.6,7.186,0.15,16.902,15.598,Safe
+792,Sangli,Maharashtra,WALWA,6.2,8.0,4.353,0.508,42.545,209.914,Safe
+793,Sangli,Maharashtra,WALWA,4.3,7.6,5.055,2.818,35.476,668.851,Unsafe
+794,Sangli,Maharashtra,WALWA,6.3,8.2,7.753,0.725,35.287,293.343,Safe
+795,Sangli,Maharashtra,WALWA,6.9,8.2,25.57,2.615,38.866,116.409,Unsafe
+796,Satara,Maharashtra,SATARA,5.4,8.4,3.591,0.353,36.138,239.237,Safe
+797,Satara,Maharashtra,SATARA,6.1,8.1,7.57,0.892,21.563,178.15,Safe
+798,Satara,Maharashtra,SATARA,5.5,7.2,7.367,0.152,19.312,251.959,Safe
+799,Satara,Maharashtra,SATARA,5.4,7.9,5.504,1.913,20.684,576.536,Unsafe
+800,Satara,Maharashtra,SATARA,5.2,8.1,1.805,0.195,120.775,657.769,Unsafe
+801,Satara,Maharashtra,SATARA,5.4,7.8,6.072,0.868,7.091,251.199,Safe
+802,Satara,Maharashtra,SATARA,6.2,7.9,9.336,0.388,16.422,82.758,Safe
+803,Satara,Maharashtra,SATARA,5.8,8.16,4.599,1.574,6.365,14.165,Unsafe
+804,Satara,Maharashtra,SATARA,5.4,7.9,5.916,0.239,27.593,87.012,Safe
+805,Satara,Maharashtra,SATARA,6.8,8.1,1.393,0.353,44.262,100.05,Safe
+806,Satara,Maharashtra,SATARA,5.2,8.0,8.264,0.066,24.906,35.666,Safe
+807,Satara,Maharashtra,SATARA,5.4,8.0,4.542,0.505,31.5,159.353,Safe
+808,Satara,Maharashtra,SATARA,5.9,8.3,0.699,0.375,3.4,193.157,Safe
+809,Satara,Maharashtra,SATARA,6.0,8.1,4.968,2.049,107.927,264.307,Unsafe
+810,Satara,Maharashtra,SATARA,5.2,7.7,4.102,0.817,55.639,208.703,Unsafe
+811,Satara,Maharashtra,SATARA,6.1,8.0,13.024,0.758,86.524,186.261,Unsafe
+812,Satara,Maharashtra,SATARA,5.7,8.2,5.808,0.843,132.605,74.414,Unsafe
+813,Satara,Maharashtra,SATARA,5.5,7.9,4.418,2.149,44.399,214.872,Unsafe
+814,Satara,Maharashtra,SATARA,5.5,8.12,0.38,0.171,18.565,267.782,Safe
+815,Satara,Maharashtra,SATARA,5.5,8.13,7.462,0.113,11.389,154.807,Safe
+816,Satara,Maharashtra,SATARA,5.4,8.3,8.932,2.882,8.124,37.645,Unsafe
+817,Satara,Maharashtra,SATARA,6.4,8.2,10.86,2.074,37.426,78.71,Unsafe
+818,Satara,Maharashtra,SATARA,6.4,8.3,3.38,0.101,8.196,161.535,Safe
+819,Satara,Maharashtra,SATARA,6.1,8.3,3.879,0.422,20.164,87.129,Safe
+820,Satara,Maharashtra,WAI,5.5,8.3,6.5,0.083,11.335,223.364,Safe
+821,Satara,Maharashtra,WAI,6.1,8.0,1.807,0.152,31.165,130.704,Safe
+822,Satara,Maharashtra,WAI,5.3,7.4,7.074,0.253,29.237,699.269,Unsafe
+823,Satara,Maharashtra,WAI,5.2,8.1,6.804,0.271,19.089,266.315,Safe
+824,Satara,Maharashtra,WAI,5.0,8.5,11.699,0.303,3.385,185.567,Unsafe
+825,Satara,Maharashtra,WAI,5.3,7.9,0.642,1.283,130.708,85.403,Unsafe
+826,Satara,Maharashtra,WAI,5.6,8.02,8.878,0.04,44.154,166.522,Safe
+827,Satara,Maharashtra,WAI,5.9,7.93,1.816,0.267,6.72,134.375,Safe
+828,Satara,Maharashtra,WAI,6.0,7.6,0.237,1.887,41.547,46.028,Unsafe
+829,Satara,Maharashtra,WAI,5.8,7.9,3.552,0.679,10.77,121.266,Safe
+830,Satara,Maharashtra,WAI,5.9,7.6,0.613,0.139,42.359,49.308,Safe
+831,Satara,Maharashtra,WAI,6.2,7.8,8.907,0.889,21.44,230.073,Safe
+832,Ratnagiri,Maharashtra,RATNAGIRI,5.6,7.6,8.215,2.526,44.156,109.449,Unsafe
+833,Ratnagiri,Maharashtra,RATNAGIRI,6.4,8.0,1.026,0.579,5.986,150.237,Safe
+834,Ratnagiri,Maharashtra,RATNAGIRI,5.8,8.3,8.817,0.938,45.258,235.925,Safe
+835,Ratnagiri,Maharashtra,RATNAGIRI,6.8,8.0,21.712,0.307,45.643,134.834,Unsafe
+836,Ratnagiri,Maharashtra,RATNAGIRI,5.8,8.0,9.452,2.906,12.637,161.99,Unsafe
+837,Ratnagiri,Maharashtra,RATNAGIRI,6.0,7.4,5.846,0.777,29.687,751.894,Unsafe
+838,Ratnagiri,Maharashtra,RATNAGIRI,6.0,6.9,4.918,1.16,46.13,191.36,Unsafe
+839,Ratnagiri,Maharashtra,RATNAGIRI,7.1,7.9,20.275,0.451,33.208,36.277,Unsafe
+840,Ratnagiri,Maharashtra,RATNAGIRI,6.5,8.0,5.584,0.894,28.888,281.913,Safe
+841,Ratnagiri,Maharashtra,RATNAGIRI,5.8,8.0,13.36,0.097,149.034,138.959,Unsafe
+842,Ratnagiri,Maharashtra,RATNAGIRI,6.2,7.7,2.345,0.153,58.797,238.435,Unsafe
+843,Ratnagiri,Maharashtra,RATNAGIRI,5.5,7.9,5.17,0.103,28.177,255.237,Safe
+844,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.6,7.8,6.455,0.32,15.628,289.271,Safe
+845,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.0,7.3,9.24,0.214,41.313,70.151,Safe
+846,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.7,7.4,0.226,0.096,91.343,659.55,Unsafe
+847,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.1,7.4,1.948,0.809,142.048,656.799,Unsafe
+848,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.4,7.7,21.692,0.461,34.437,177.477,Unsafe
+849,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.5,7.7,3.004,0.309,37.6,175.018,Safe
+850,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.7,7.4,7.548,2.943,46.364,178.724,Unsafe
+851,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.7,7.5,19.719,1.984,9.139,109.451,Unsafe
+852,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.7,8.2,8.222,0.893,17.036,868.883,Unsafe
+853,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.7,7.8,2.196,0.555,100.293,212.741,Unsafe
+854,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.0,7.5,17.439,1.761,29.758,241.789,Unsafe
+855,Latur,Maharashtra,LATUR,6.2,8.3,27.592,0.087,20.689,620.263,Unsafe
+856,Latur,Maharashtra,LATUR,7.0,7.42,7.953,0.286,17.065,55.989,Safe
+857,Latur,Maharashtra,LATUR,7.4,7.8,7.491,0.191,21.075,201.282,Safe
+858,Latur,Maharashtra,LATUR,6.9,7.9,5.405,0.231,42.508,254.157,Safe
+859,Latur,Maharashtra,LATUR,7.3,8.01,23.599,0.277,27.936,367.863,Unsafe
+860,Latur,Maharashtra,LATUR,6.3,7.8,8.63,0.533,29.172,133.088,Safe
+861,Kolhapur,Maharashtra,CHANDGAD,,8.1,8.432,0.229,0.818,276.195,Safe
+862,Kolhapur,Maharashtra,CHANDGAD,,7.3,28.159,2.95,36.41,91.982,Unsafe
+863,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),2.5,7.2,7.436,0.678,35.593,446.979,Unsafe
+864,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),1.7,7.0,14.279,0.087,2.48,109.602,Unsafe
+865,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.0,7.2,5.172,0.283,118.052,163.252,Unsafe
+866,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),2.6,7.2,2.669,0.197,39.38,185.617,Safe
+867,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.6,7.2,0.577,2.796,35.253,345.413,Unsafe
+868,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),1.3,7.1,21.984,0.632,63.912,155.308,Unsafe
+869,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.8,2.158,0.834,26.774,81.46,Safe
+870,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.6,7.2,18.731,2.955,28.371,135.38,Unsafe
+871,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),1.0,7.1,2.481,0.878,133.313,885.985,Unsafe
+872,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),2.4,6.9,18.833,0.848,45.136,494.099,Unsafe
+873,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),6.8,7.0,1.966,0.426,24.996,85.542,Safe
+874,Akola,Maharashtra,AKOLA,4.0,7.5,6.201,0.494,16.735,122.231,Safe
+875,Akola,Maharashtra,AKOLA,5.6,8.0,7.829,2.312,36.868,700.573,Unsafe
+876,Akola,Maharashtra,AKOLA,5.7,8.0,3.628,0.277,27.542,14.724,Safe
+877,Akola,Maharashtra,AKOLA,6.4,8.3,3.879,0.449,18.472,184.244,Safe
+878,Jalgaon,Maharashtra,YAWAL,7.1,7.5,9.358,0.184,16.876,276.805,Safe
+879,Jalgaon,Maharashtra,YAWAL,6.8,7.6,29.865,0.488,7.454,333.578,Unsafe
+880,Pune,Maharashtra,HAVELI,,7.3,4.761,0.161,4.786,149.229,Safe
+881,Pune,Maharashtra,HAVELI,,7.7,5.134,0.241,40.418,172.962,Safe
+882,Nashik,Maharashtra,NASHIK,,6.89,8.347,1.628,47.12,211.335,Unsafe
+883,Ratnagiri,Maharashtra,LANJA,7.4,8.0,8.305,0.857,43.703,25.345,Safe
+884,Ratnagiri,Maharashtra,LANJA,6.8,7.4,0.37,0.328,123.542,13.41,Unsafe
+885,Ratnagiri,Maharashtra,LANJA,6.7,8.0,5.68,0.385,1.698,256.854,Safe
+886,Ratnagiri,Maharashtra,LANJA,7.0,7.6,3.797,0.22,127.558,634.509,Unsafe
+887,Ratnagiri,Maharashtra,LANJA,6.8,7.8,6.906,0.392,25.562,228.712,Safe
+888,Ratnagiri,Maharashtra,LANJA,6.1,7.2,3.074,0.832,32.048,140.225,Safe
+889,Ratnagiri,Maharashtra,LANJA,7.0,7.3,21.377,1.325,23.331,185.815,Unsafe
+890,Ratnagiri,Maharashtra,LANJA,7.3,7.7,2.556,0.747,21.634,223.42,Safe
+891,Ratnagiri,Maharashtra,LANJA,7.2,7.5,1.692,1.071,78.472,238.647,Unsafe
+892,Ratnagiri,Maharashtra,LANJA,6.9,7.4,9.655,1.762,13.095,152.037,Unsafe
+893,Ratnagiri,Maharashtra,LANJA,7.2,7.8,8.685,0.647,39.586,64.167,Safe
+894,Ratnagiri,Maharashtra,LANJA,7.3,7.5,9.191,0.629,20.679,266.584,Safe
+895,Pune,Maharashtra,HAVELI,5.8,8.3,4.466,2.478,17.568,171.854,Unsafe
+896,Pune,Maharashtra,HAVELI,5.4,7.8,12.671,0.298,45.067,25.672,Unsafe
+897,Pune,Maharashtra,HAVELI,5.3,7.2,0.984,0.82,20.206,141.292,Safe
+898,Pune,Maharashtra,HAVELI,5.4,7.4,8.977,0.547,6.768,95.766,Safe
+899,Pune,Maharashtra,HAVELI,4.9,7.9,10.972,0.285,47.971,331.044,Unsafe
+900,Pune,Maharashtra,HAVELI,5.2,7.9,3.667,1.803,97.113,203.789,Unsafe
+901,Pune,Maharashtra,HAVELI,5.9,7.6,8.3,0.379,47.917,238.725,Safe
+902,Pune,Maharashtra,HAVELI,5.6,7.46,8.171,0.178,18.037,263.685,Safe
+903,Pune,Maharashtra,HAVELI,5.8,7.3,8.626,0.592,38.351,467.329,Unsafe
+904,Pune,Maharashtra,HAVELI,5.7,7.4,8.67,0.403,12.465,221.643,Safe
+905,Pune,Maharashtra,HAVELI,6.1,7.2,5.758,0.338,16.645,612.768,Unsafe
+906,Pune,Maharashtra,HAVELI,5.3,7.2,6.262,0.785,19.828,27.257,Safe
+907,Pune,Maharashtra,PUNE CITY,5.3,8.1,25.531,0.82,41.269,168.156,Unsafe
+908,Pune,Maharashtra,PUNE CITY,4.9,7.9,4.94,0.024,46.263,160.446,Safe
+909,Pune,Maharashtra,PUNE CITY,4.4,7.1,0.133,0.487,91.411,184.513,Unsafe
+910,Pune,Maharashtra,PUNE CITY,4.5,6.9,3.721,0.303,22.484,256.886,Safe
+911,Pune,Maharashtra,PUNE CITY,4.7,7.8,4.411,0.256,28.901,91.543,Safe
+912,Pune,Maharashtra,PUNE CITY,4.6,7.9,1.04,0.588,28.715,153.474,Safe
+913,Pune,Maharashtra,PUNE CITY,4.5,7.8,5.628,0.086,47.927,104.007,Safe
+914,Pune,Maharashtra,PUNE CITY,4.7,7.62,22.437,0.516,19.941,194.413,Unsafe
+915,Pune,Maharashtra,PUNE CITY,5.2,7.0,2.116,0.847,48.486,283.986,Safe
+916,Pune,Maharashtra,PUNE CITY,5.5,7.5,5.121,0.501,34.595,436.95,Unsafe
+917,Pune,Maharashtra,PUNE CITY,6.3,7.2,4.121,0.214,0.993,19.276,Safe
+918,Pune,Maharashtra,PUNE CITY,4.1,7.4,7.826,0.29,13.916,96.037,Safe
+919,Pune,Maharashtra,PUNE CITY,5.1,8.2,6.855,2.78,5.533,275.402,Unsafe
+920,Pune,Maharashtra,PUNE CITY,4.9,7.8,28.331,0.621,11.475,434.206,Unsafe
+921,Pune,Maharashtra,PUNE CITY,4.5,6.9,21.416,0.259,46.699,565.281,Unsafe
+922,Pune,Maharashtra,PUNE CITY,4.6,7.1,7.123,0.435,8.107,31.388,Safe
+923,Pune,Maharashtra,PUNE CITY,4.4,8.0,4.616,2.439,45.554,659.956,Unsafe
+924,Pune,Maharashtra,PUNE CITY,4.8,7.9,23.953,0.966,4.607,171.435,Unsafe
+925,Pune,Maharashtra,PUNE CITY,4.3,7.7,3.491,0.593,14.988,165.844,Safe
+926,Pune,Maharashtra,PUNE CITY,5.1,7.71,17.668,0.131,30.101,630.262,Unsafe
+927,Pune,Maharashtra,PUNE CITY,4.2,7.2,3.099,0.1,14.394,98.429,Safe
+928,Pune,Maharashtra,PUNE CITY,5.2,7.6,1.753,0.847,22.986,175.743,Safe
+929,Pune,Maharashtra,PUNE CITY,6.2,7.3,2.636,2.996,32.272,90.548,Unsafe
+930,Pune,Maharashtra,PUNE CITY,4.7,7.6,2.687,0.597,4.759,175.732,Safe
+931,Pune,Maharashtra,PUNE CITY,5.2,8.1,8.026,0.183,1.438,189.237,Safe
+932,Pune,Maharashtra,PUNE CITY,5.7,7.3,8.21,0.438,29.182,27.308,Safe
+933,Pune,Maharashtra,PUNE CITY,5.2,7.0,11.617,0.613,17.976,253.745,Unsafe
+934,Pune,Maharashtra,PUNE CITY,4.5,7.1,3.906,0.262,4.17,107.804,Safe
+935,Pune,Maharashtra,PUNE CITY,4.4,8.0,8.469,0.837,2.149,591.191,Unsafe
+936,Pune,Maharashtra,PUNE CITY,4.9,7.8,6.038,0.821,85.627,28.303,Unsafe
+937,Pune,Maharashtra,PUNE CITY,4.1,7.7,7.134,0.974,5.342,276.784,Safe
+938,Pune,Maharashtra,PUNE CITY,5.3,7.7,4.778,0.332,63.663,224.527,Unsafe
+939,Pune,Maharashtra,PUNE CITY,4.3,7.1,6.974,0.693,8.762,78.649,Safe
+940,Pune,Maharashtra,PUNE CITY,4.8,7.7,2.497,0.534,39.811,56.916,Safe
+941,Pune,Maharashtra,PUNE CITY,5.4,7.0,3.433,0.758,48.623,107.31,Safe
+942,Pune,Maharashtra,PUNE CITY,4.3,7.4,3.802,0.547,32.975,86.902,Safe
+943,Pune,Maharashtra,PUNE CITY,4.8,7.9,29.45,0.647,22.444,28.519,Unsafe
+944,Pune,Maharashtra,PUNE CITY,4.8,7.7,6.28,0.306,145.757,236.844,Unsafe
+945,Pune,Maharashtra,PUNE CITY,4.7,7.3,7.238,0.07,43.26,167.2,Safe
+946,Pune,Maharashtra,PUNE CITY,4.5,6.8,1.734,0.025,103.176,264.332,Unsafe
+947,Pune,Maharashtra,PUNE CITY,4.6,7.6,2.18,0.212,41.707,186.215,Safe
+948,Pune,Maharashtra,PUNE CITY,4.9,7.6,11.665,0.757,4.5,64.965,Unsafe
+949,Pune,Maharashtra,PUNE CITY,4.1,7.42,17.909,2.794,42.113,155.435,Unsafe
+950,Pune,Maharashtra,PUNE CITY,5.0,7.34,3.006,1.427,147.871,32.916,Unsafe
+951,Pune,Maharashtra,PUNE CITY,4.2,7.2,9.298,0.135,99.63,217.436,Unsafe
+952,Pune,Maharashtra,PUNE CITY,4.5,7.9,1.274,1.65,143.912,66.944,Unsafe
+953,Pune,Maharashtra,PUNE CITY,4.9,7.1,5.901,0.096,37.938,46.091,Safe
+954,Pune,Maharashtra,PUNE CITY,4.8,7.3,6.557,0.405,98.54,765.742,Unsafe
+955,Pune,Maharashtra,HAVELI,6.2,8.1,27.303,0.424,91.338,197.6,Unsafe
+956,Pune,Maharashtra,HAVELI,6.1,7.9,4.194,0.039,43.298,144.208,Safe
+957,Pune,Maharashtra,HAVELI,5.5,7.5,6.835,1.32,37.238,110.074,Unsafe
+958,Pune,Maharashtra,HAVELI,6.2,7.1,7.4,0.391,141.737,39.562,Unsafe
+959,Pune,Maharashtra,HAVELI,6.4,8.2,0.447,0.108,28.733,82.189,Safe
+960,Pune,Maharashtra,HAVELI,6.1,7.9,4.955,2.555,15.165,118.291,Unsafe
+961,Pune,Maharashtra,HAVELI,6.6,8.3,5.054,0.769,15.622,218.903,Safe
+962,Pune,Maharashtra,HAVELI,6.3,7.89,5.324,0.151,13.422,29.146,Safe
+963,Pune,Maharashtra,HAVELI,6.3,7.2,0.568,0.487,35.846,7.948,Safe
+964,Pune,Maharashtra,HAVELI,6.5,7.7,28.225,1.907,42.428,169.867,Unsafe
+965,Pune,Maharashtra,HAVELI,6.5,7.6,6.57,0.933,21.293,162.241,Safe
+966,Pune,Maharashtra,HAVELI,5.2,7.7,2.233,0.173,0.908,30.085,Safe
+967,Pune,Maharashtra,PUNE CITY,5.3,8.0,5.19,0.957,15.596,218.953,Safe
+968,Pune,Maharashtra,PUNE CITY,5.0,7.8,16.369,0.379,31.144,226.385,Unsafe
+969,Pune,Maharashtra,PUNE CITY,5.1,7.3,17.938,1.246,45.913,142.743,Unsafe
+970,Pune,Maharashtra,PUNE CITY,4.8,6.9,25.541,2.359,23.31,74.439,Unsafe
+971,Pune,Maharashtra,PUNE CITY,4.5,7.5,11.366,0.79,69.699,103.951,Unsafe
+972,Pune,Maharashtra,PUNE CITY,4.6,7.8,11.961,0.816,5.733,675.461,Unsafe
+973,Pune,Maharashtra,PUNE CITY,4.8,7.74,22.294,0.905,11.935,695.778,Unsafe
+974,Pune,Maharashtra,PUNE CITY,4.8,7.47,3.304,0.569,135.104,74.412,Unsafe
+975,Pune,Maharashtra,PUNE CITY,4.3,7.1,26.128,2.639,31.031,137.802,Unsafe
+976,Pune,Maharashtra,PUNE CITY,6.2,7.6,4.612,0.747,6.787,48.428,Safe
+977,Pune,Maharashtra,PUNE CITY,4.2,7.2,7.753,0.902,34.934,375.262,Unsafe
+978,Pune,Maharashtra,PUNE CITY,4.7,7.5,4.491,0.024,47.543,113.455,Safe
+979,Pune,Maharashtra,PUNE CITY,5.2,7.9,21.904,0.276,38.8,254.9,Unsafe
+980,Pune,Maharashtra,PUNE CITY,5.1,7.8,14.233,0.93,38.479,99.002,Unsafe
+981,Pune,Maharashtra,PUNE CITY,4.8,7.2,2.153,0.565,17.665,282.612,Safe
+982,Pune,Maharashtra,PUNE CITY,4.6,6.8,9.427,0.604,119.959,108.525,Unsafe
+983,Pune,Maharashtra,PUNE CITY,4.5,7.6,1.625,2.996,13.986,18.06,Unsafe
+984,Pune,Maharashtra,PUNE CITY,4.7,7.6,6.788,1.807,2.037,821.809,Unsafe
+985,Pune,Maharashtra,PUNE CITY,4.2,7.47,5.291,0.141,26.529,52.916,Safe
+986,Pune,Maharashtra,PUNE CITY,4.9,7.69,2.328,0.625,11.415,198.162,Safe
+987,Pune,Maharashtra,PUNE CITY,4.1,7.1,0.591,0.284,2.649,131.686,Safe
+988,Pune,Maharashtra,PUNE CITY,4.6,7.6,2.371,2.752,71.469,193.118,Unsafe
+989,Pune,Maharashtra,PUNE CITY,5.2,7.2,5.74,0.4,34.224,525.135,Unsafe
+990,Pune,Maharashtra,PUNE CITY,4.9,7.3,3.931,0.147,39.844,87.958,Safe
+991,Solapur,Maharashtra,SOLAPUR NORTH,,,4.868,0.223,37.899,12.91,Safe
+992,Solapur,Maharashtra,SOLAPUR NORTH,,,15.511,0.794,87.424,96.583,Unsafe
+993,Solapur,Maharashtra,SOLAPUR NORTH,,,2.999,0.783,39.515,820.613,Unsafe
+994,Palghar,Maharashtra,PALGHAR,3.6,7.6,9.534,1.082,37.79,210.041,Unsafe
+995,Palghar,Maharashtra,PALGHAR,3.7,7.7,6.458,1.305,82.106,164.634,Unsafe
+996,Palghar,Maharashtra,PALGHAR,3.8,8.4,7.173,0.683,36.772,207.555,Safe
+997,Palghar,Maharashtra,PALGHAR,3.7,7.7,2.638,2.444,37.628,243.933,Unsafe
+998,Palghar,Maharashtra,PALGHAR,3.4,7.8,2.049,0.631,132.522,621.158,Unsafe
+999,Palghar,Maharashtra,PALGHAR,4.0,7.8,8.855,0.827,44.634,192.579,Safe
+1000,Palghar,Maharashtra,PALGHAR,3.9,7.7,5.671,2.952,2.031,598.995,Unsafe
+1001,Palghar,Maharashtra,PALGHAR,3.9,7.7,0.311,0.686,4.354,282.131,Safe
+1002,Palghar,Maharashtra,PALGHAR,4.0,7.4,8.073,0.788,8.541,250.698,Safe
+1003,Palghar,Maharashtra,PALGHAR,4.2,7.4,0.733,0.271,48.712,288.161,Safe
+1004,Palghar,Maharashtra,PALGHAR,4.5,7.8,28.197,0.846,21.342,605.784,Unsafe
+1005,Palghar,Maharashtra,PALGHAR,4.8,8.2,3.705,0.067,77.308,210.342,Unsafe
+1006,Satara,Maharashtra,KHANDALA,5.7,8.3,0.897,0.561,0.729,197.871,Safe
+1007,Satara,Maharashtra,KHANDALA,5.3,7.9,7.536,0.966,7.618,136.55,Safe
+1008,Satara,Maharashtra,KHANDALA,5.3,7.8,9.112,0.746,138.551,829.26,Unsafe
+1009,Satara,Maharashtra,KHANDALA,5.3,7.8,7.644,0.776,28.979,122.256,Safe
+1010,Satara,Maharashtra,KHANDALA,5.8,8.3,5.588,0.079,54.378,294.036,Unsafe
+1011,Satara,Maharashtra,KHANDALA,5.8,8.1,2.483,0.929,61.895,99.309,Unsafe
+1012,Satara,Maharashtra,KHANDALA,5.6,7.56,3.185,0.221,80.937,241.052,Unsafe
+1013,Satara,Maharashtra,KHANDALA,5.4,7.75,4.166,0.075,38.868,7.464,Safe
+1014,Satara,Maharashtra,KHANDALA,5.2,8.3,3.434,0.707,39.823,66.964,Safe
+1015,Satara,Maharashtra,KHANDALA,6.2,7.5,4.413,0.89,3.957,163.715,Safe
+1016,Satara,Maharashtra,KHANDALA,6.5,8.4,3.452,0.068,18.25,239.217,Safe
+1017,Satara,Maharashtra,KHANDALA,5.1,8.4,6.26,1.321,102.974,69.904,Unsafe
+1018,Pune,Maharashtra,BARAMATI,5.2,8.3,7.042,0.685,10.484,285.262,Safe
+1019,Pune,Maharashtra,BARAMATI,5.1,8.0,29.321,0.21,108.703,238.956,Unsafe
+1020,Pune,Maharashtra,BARAMATI,4.8,7.2,9.029,0.935,11.791,209.889,Safe
+1021,Pune,Maharashtra,BARAMATI,5.3,7.7,8.249,0.417,47.724,99.706,Safe
+1022,Pune,Maharashtra,BARAMATI,4.7,8.2,18.375,0.224,149.161,116.821,Unsafe
+1023,Pune,Maharashtra,BARAMATI,4.8,8.1,1.793,1.123,4.095,34.391,Unsafe
+1024,Pune,Maharashtra,BARAMATI,4.8,8.14,4.579,0.769,23.92,77.79,Safe
+1025,Pune,Maharashtra,BARAMATI,5.3,7.77,7.307,0.973,121.35,167.362,Unsafe
+1026,Pune,Maharashtra,BARAMATI,4.8,7.8,4.703,0.574,31.628,154.83,Safe
+1027,Pune,Maharashtra,BARAMATI,5.8,7.9,7.601,0.371,37.927,65.145,Safe
+1028,Pune,Maharashtra,BARAMATI,6.0,7.8,8.685,0.67,22.949,594.109,Unsafe
+1029,Pune,Maharashtra,BARAMATI,5.1,8.0,20.346,0.558,20.892,128.647,Unsafe
+1030,Pune,Maharashtra,BARAMATI,5.6,8.4,7.237,2.06,20.076,195.939,Unsafe
+1031,Pune,Maharashtra,BARAMATI,5.4,8.3,17.104,0.707,23.383,436.475,Unsafe
+1032,Pune,Maharashtra,BARAMATI,5.7,7.8,15.491,0.688,43.291,760.104,Unsafe
+1033,Pune,Maharashtra,BARAMATI,5.5,8.1,6.661,0.415,12.218,110.318,Safe
+1034,Pune,Maharashtra,BARAMATI,5.7,8.3,4.228,0.64,74.819,64.917,Unsafe
+1035,Pune,Maharashtra,BARAMATI,5.4,8.4,29.154,0.26,11.395,362.219,Unsafe
+1036,Pune,Maharashtra,BARAMATI,6.2,8.3,9.789,0.384,47.212,84.76,Safe
+1037,Pune,Maharashtra,BARAMATI,5.7,7.68,7.045,1.876,22.267,193.804,Unsafe
+1038,Pune,Maharashtra,BARAMATI,5.4,7.8,3.649,0.611,69.263,75.305,Unsafe
+1039,Pune,Maharashtra,BARAMATI,5.0,8.3,4.93,0.804,140.805,777.563,Unsafe
+1040,Pune,Maharashtra,BARAMATI,5.7,8.1,2.446,0.687,1.506,263.509,Safe
+1041,Pune,Maharashtra,BARAMATI,4.2,8.0,8.624,0.891,106.772,366.506,Unsafe
+1042,Satara,Maharashtra,KHANDALA,5.7,8.2,2.221,0.682,23.135,41.477,Safe
+1043,Satara,Maharashtra,KHANDALA,5.2,8.0,3.243,0.013,20.831,33.246,Safe
+1044,Satara,Maharashtra,KHANDALA,5.4,7.8,12.096,0.23,32.807,759.025,Unsafe
+1045,Satara,Maharashtra,KHANDALA,5.3,8.2,0.989,1.239,41.156,859.662,Unsafe
+1046,Satara,Maharashtra,KHANDALA,5.3,8.4,0.212,1.531,69.295,155.877,Unsafe
+1047,Satara,Maharashtra,KHANDALA,5.3,8.3,16.583,1.058,40.136,225.511,Unsafe
+1048,Satara,Maharashtra,KHANDALA,6.2,8.1,1.812,0.85,39.371,113.428,Safe
+1049,Satara,Maharashtra,KHANDALA,5.4,7.59,1.636,0.643,40.963,730.458,Unsafe
+1050,Satara,Maharashtra,KHANDALA,5.7,8.1,4.636,0.042,39.523,294.865,Safe
+1051,Satara,Maharashtra,KHANDALA,5.4,8.2,0.303,0.352,96.746,160.129,Unsafe
+1052,Satara,Maharashtra,KHANDALA,5.8,8.5,7.366,0.754,29.051,172.502,Safe
+1053,Satara,Maharashtra,KHANDALA,5.2,8.3,6.965,0.61,4.664,257.65,Safe
+1054,Satara,Maharashtra,SATARA,5.8,8.2,12.202,2.293,6.025,110.393,Unsafe
+1055,Satara,Maharashtra,SATARA,5.2,8.2,6.883,0.524,1.507,30.533,Safe
+1056,Satara,Maharashtra,SATARA,5.4,7.6,3.657,0.046,69.56,227.63,Unsafe
+1057,Satara,Maharashtra,SATARA,5.1,7.3,9.145,1.926,26.448,8.782,Unsafe
+1058,Satara,Maharashtra,SATARA,5.2,8.4,6.147,0.725,48.858,249.939,Safe
+1059,Satara,Maharashtra,SATARA,5.4,8.2,4.345,0.449,135.484,98.553,Unsafe
+1060,Satara,Maharashtra,SATARA,5.2,8.18,0.112,0.384,44.631,5.654,Safe
+1061,Satara,Maharashtra,SATARA,5.5,7.87,0.247,0.561,9.254,290.455,Safe
+1062,Satara,Maharashtra,SATARA,5.5,8.5,3.161,0.716,45.149,56.577,Safe
+1063,Satara,Maharashtra,SATARA,5.6,7.9,2.608,0.402,16.408,217.394,Safe
+1064,Satara,Maharashtra,SATARA,6.5,8.1,21.902,0.454,16.159,449.0,Unsafe
+1065,Satara,Maharashtra,SATARA,5.1,8.3,1.99,0.191,20.044,169.21,Safe
+1066,Kolhapur,Maharashtra,HATKANANGALE,6.5,7.3,4.291,0.764,12.929,160.46,Safe
+1067,Kolhapur,Maharashtra,HATKANANGALE,7.1,7.2,4.514,0.118,6.222,199.383,Safe
+1068,Kolhapur,Maharashtra,HATKANANGALE,6.2,8.2,4.564,0.568,28.044,151.049,Safe
+1069,Kolhapur,Maharashtra,HATKANANGALE,5.9,7.8,1.378,0.448,27.555,245.422,Safe
+1070,Kolhapur,Maharashtra,HATKANANGALE,6.8,7.8,7.029,0.567,25.855,465.671,Unsafe
+1071,Kolhapur,Maharashtra,HATKANANGALE,6.9,7.2,0.827,0.623,60.254,353.53,Unsafe
+1072,Kolhapur,Maharashtra,HATKANANGALE,7.1,7.8,16.561,0.311,88.048,18.394,Unsafe
+1073,Kolhapur,Maharashtra,HATKANANGALE,7.0,6.8,9.052,0.905,0.727,240.052,Safe
+1074,Kolhapur,Maharashtra,HATKANANGALE,6.5,7.4,9.341,0.029,35.686,180.947,Safe
+1075,Kolhapur,Maharashtra,HATKANANGALE,6.1,7.0,25.948,2.496,32.241,4.196,Unsafe
+1076,Kolhapur,Maharashtra,HATKANANGALE,6.8,7.5,0.545,1.713,77.662,120.039,Unsafe
+1077,Kolhapur,Maharashtra,HATKANANGALE,5.9,7.5,9.721,0.65,4.734,659.272,Unsafe
+1078,Kolhapur,Maharashtra,KARVIR,6.7,7.3,3.644,0.125,47.507,206.153,Safe
+1079,Kolhapur,Maharashtra,KARVIR,5.8,7.2,9.699,1.303,20.197,540.543,Unsafe
+1080,Kolhapur,Maharashtra,KARVIR,6.3,7.8,1.291,0.805,85.655,183.488,Unsafe
+1081,Kolhapur,Maharashtra,KARVIR,6.6,7.6,4.948,0.053,38.564,268.555,Safe
+1082,Kolhapur,Maharashtra,KARVIR,6.0,7.8,5.693,0.151,12.735,251.063,Safe
+1083,Kolhapur,Maharashtra,KARVIR,7.3,7.5,5.064,0.851,9.679,284.752,Safe
+1084,Kolhapur,Maharashtra,KARVIR,7.2,7.2,4.071,0.504,42.843,246.916,Safe
+1085,Kolhapur,Maharashtra,KARVIR,7.2,6.9,9.511,0.115,6.241,139.393,Safe
+1086,Kolhapur,Maharashtra,KARVIR,6.7,7.5,0.857,0.632,3.271,3.556,Safe
+1087,Kolhapur,Maharashtra,KARVIR,6.3,7.1,4.175,0.1,46.033,75.076,Safe
+1088,Kolhapur,Maharashtra,KARVIR,5.6,7.7,8.868,0.327,35.108,18.535,Safe
+1089,Kolhapur,Maharashtra,KARVIR,5.9,7.4,7.595,0.459,46.0,157.059,Safe
+1090,Kolhapur,Maharashtra,SHIROL,7.0,7.2,2.894,2.994,25.809,94.353,Unsafe
+1091,Kolhapur,Maharashtra,SHIROL,5.9,7.3,9.314,0.446,77.758,86.43,Unsafe
+1092,Kolhapur,Maharashtra,SHIROL,6.1,8.2,1.209,0.501,17.845,221.21,Safe
+1093,Kolhapur,Maharashtra,SHIROL,6.8,7.6,7.759,0.105,39.891,94.151,Safe
+1094,Kolhapur,Maharashtra,SHIROL,7.2,7.6,5.713,0.366,40.267,8.02,Safe
+1095,Kolhapur,Maharashtra,SHIROL,6.8,7.2,7.687,0.781,44.929,254.621,Safe
+1096,Kolhapur,Maharashtra,SHIROL,7.3,6.8,15.21,0.881,109.301,245.255,Unsafe
+1097,Kolhapur,Maharashtra,SHIROL,7.2,6.8,9.456,0.295,47.591,75.19,Safe
+1098,Kolhapur,Maharashtra,SHIROL,7.2,7.4,9.581,0.101,11.697,4.477,Safe
+1099,Kolhapur,Maharashtra,SHIROL,6.7,7.1,6.65,0.579,0.725,42.468,Safe
+1100,Kolhapur,Maharashtra,SHIROL,6.6,7.9,28.697,1.439,34.058,31.582,Unsafe
+1101,Kolhapur,Maharashtra,SHIROL,5.8,7.4,6.642,0.579,137.058,55.807,Unsafe
+1102,Kolhapur,Maharashtra,KARVIR,7.4,7.6,5.688,1.37,27.495,95.389,Unsafe
+1103,Kolhapur,Maharashtra,KARVIR,7.2,7.3,19.202,0.448,27.731,423.203,Unsafe
+1104,Kolhapur,Maharashtra,KARVIR,6.3,7.3,3.755,1.481,33.355,119.502,Unsafe
+1105,Kolhapur,Maharashtra,KARVIR,6.6,7.5,7.018,0.019,11.12,286.199,Safe
+1106,Kolhapur,Maharashtra,KARVIR,7.2,7.8,2.426,0.182,121.218,51.854,Unsafe
+1107,Kolhapur,Maharashtra,KARVIR,6.9,7.7,18.771,0.798,47.264,854.29,Unsafe
+1108,Kolhapur,Maharashtra,KARVIR,7.0,7.1,1.36,0.68,20.749,215.312,Safe
+1109,Kolhapur,Maharashtra,KARVIR,7.1,7.0,5.779,0.202,18.465,186.146,Safe
+1110,Kolhapur,Maharashtra,KARVIR,7.2,7.6,2.903,0.976,44.997,332.413,Unsafe
+1111,Kolhapur,Maharashtra,KARVIR,7.2,7.1,4.688,0.358,10.842,145.241,Safe
+1112,Kolhapur,Maharashtra,KARVIR,6.8,7.6,3.007,0.276,30.05,888.028,Unsafe
+1113,Kolhapur,Maharashtra,KARVIR,5.9,7.4,4.113,0.465,30.097,284.017,Safe
+1114,Jalgaon,Maharashtra,JALGAON,5.9,7.6,6.182,0.24,23.292,503.094,Unsafe
+1115,Jalgaon,Maharashtra,JALGAON,5.9,7.34,1.401,0.089,15.227,139.337,Safe
+1116,Jalgaon,Maharashtra,JALGAON,5.5,7.74,4.934,0.64,47.156,31.822,Safe
+1117,Jalgaon,Maharashtra,JALGAON,6.1,7.8,4.605,0.401,14.074,270.416,Safe
+1118,Jalgaon,Maharashtra,JALGAON,6.8,7.7,3.521,0.671,40.737,106.634,Safe
+1119,Jalgaon,Maharashtra,JALGAON,5.9,7.8,4.612,0.548,60.062,888.835,Unsafe
+1120,Jalgaon,Maharashtra,JALGAON,5.9,7.8,9.466,0.707,86.801,630.499,Unsafe
+1121,Kolhapur,Maharashtra,SHIROL,,8.0,0.579,0.712,42.882,28.629,Safe
+1122,Kolhapur,Maharashtra,SHIROL,,7.4,0.92,0.494,2.995,68.396,Safe
+1123,Pune,Maharashtra,HAVELI,5.0,8.0,8.73,0.628,21.825,113.78,Safe
+1124,Pune,Maharashtra,HAVELI,5.1,7.7,7.863,0.557,47.484,214.015,Safe
+1125,Pune,Maharashtra,HAVELI,5.9,7.1,2.856,0.241,10.515,212.004,Safe
+1126,Pune,Maharashtra,HAVELI,4.8,7.1,17.092,0.641,17.912,285.597,Unsafe
+1127,Pune,Maharashtra,HAVELI,4.3,8.1,6.632,1.214,93.008,86.999,Unsafe
+1128,Pune,Maharashtra,HAVELI,4.7,7.8,0.44,0.74,36.171,71.557,Safe
+1129,Pune,Maharashtra,HAVELI,4.3,7.58,4.938,0.543,33.261,266.288,Safe
+1130,Pune,Maharashtra,HAVELI,5.1,7.84,9.697,0.653,69.047,438.717,Unsafe
+1131,Pune,Maharashtra,HAVELI,4.0,7.2,1.266,0.481,1.831,169.757,Safe
+1132,Pune,Maharashtra,HAVELI,5.4,7.6,7.635,0.761,9.59,126.775,Safe
+1133,Pune,Maharashtra,HAVELI,5.6,7.1,2.44,0.909,93.806,124.548,Unsafe
+1134,Pune,Maharashtra,HAVELI,4.9,7.3,1.5,0.721,37.224,120.83,Safe
+1135,Pune,Maharashtra,HAVELI,5.0,8.0,9.437,0.572,2.567,118.757,Safe
+1136,Pune,Maharashtra,HAVELI,4.8,7.6,8.259,0.281,19.177,798.174,Unsafe
+1137,Pune,Maharashtra,HAVELI,5.1,7.0,1.537,0.525,135.132,2.941,Unsafe
+1138,Pune,Maharashtra,HAVELI,4.4,7.0,3.51,0.857,35.371,24.181,Safe
+1139,Pune,Maharashtra,HAVELI,4.5,7.8,2.245,2.426,45.191,272.236,Unsafe
+1140,Pune,Maharashtra,HAVELI,4.7,7.6,8.477,1.3,30.468,596.724,Unsafe
+1141,Pune,Maharashtra,HAVELI,4.1,7.14,2.361,0.244,8.271,181.49,Safe
+1142,Pune,Maharashtra,HAVELI,5.3,7.62,2.486,0.312,46.38,37.215,Safe
+1143,Pune,Maharashtra,HAVELI,4.2,7.1,4.7,0.616,15.527,133.587,Safe
+1144,Pune,Maharashtra,HAVELI,5.3,7.6,8.854,0.014,29.9,172.597,Safe
+1145,Pune,Maharashtra,HAVELI,4.5,7.3,9.635,0.553,9.267,191.257,Safe
+1146,Pune,Maharashtra,HAVELI,5.2,7.2,4.102,0.773,89.236,644.539,Unsafe
+1147,Pune,Maharashtra,HAVELI,5.1,8.0,5.907,0.192,48.094,188.889,Safe
+1148,Pune,Maharashtra,HAVELI,5.2,7.8,4.193,0.69,122.779,186.633,Unsafe
+1149,Pune,Maharashtra,HAVELI,4.9,7.0,6.498,0.148,17.903,228.805,Safe
+1150,Pune,Maharashtra,HAVELI,4.8,6.9,7.961,0.814,9.672,168.328,Safe
+1151,Pune,Maharashtra,HAVELI,4.3,7.9,2.128,0.974,21.391,249.375,Safe
+1152,Pune,Maharashtra,HAVELI,4.9,7.7,3.367,0.761,38.137,750.489,Unsafe
+1153,Pune,Maharashtra,HAVELI,4.1,7.22,4.243,0.318,24.682,33.309,Safe
+1154,Pune,Maharashtra,HAVELI,5.2,7.56,22.537,0.928,33.044,27.122,Unsafe
+1155,Pune,Maharashtra,HAVELI,4.0,7.2,6.82,0.273,21.282,84.57,Safe
+1156,Pune,Maharashtra,HAVELI,4.8,7.5,15.455,0.546,44.739,343.231,Unsafe
+1157,Pune,Maharashtra,HAVELI,4.9,7.2,2.044,0.251,30.354,765.309,Unsafe
+1158,Pune,Maharashtra,HAVELI,5.6,7.3,2.619,0.588,6.029,267.786,Safe
+1159,Pune,Maharashtra,HAVELI,5.3,8.0,17.833,0.46,42.715,774.613,Unsafe
+1160,Pune,Maharashtra,HAVELI,5.2,7.7,0.861,0.272,37.446,182.245,Safe
+1161,Pune,Maharashtra,HAVELI,4.8,7.1,9.443,1.347,59.622,288.234,Unsafe
+1162,Pune,Maharashtra,HAVELI,4.4,7.1,3.131,0.119,5.17,87.252,Safe
+1163,Pune,Maharashtra,HAVELI,4.5,7.9,9.385,0.116,100.183,267.666,Unsafe
+1164,Pune,Maharashtra,HAVELI,4.5,7.7,15.65,0.973,39.052,178.08,Unsafe
+1165,Pune,Maharashtra,HAVELI,4.3,7.17,3.421,0.856,19.224,246.859,Safe
+1166,Pune,Maharashtra,HAVELI,4.9,7.59,11.666,0.18,36.624,167.169,Unsafe
+1167,Pune,Maharashtra,HAVELI,4.9,7.9,7.796,0.041,43.222,294.514,Safe
+1168,Pune,Maharashtra,HAVELI,5.1,7.4,5.679,0.181,25.806,278.59,Safe
+1169,Pune,Maharashtra,HAVELI,4.8,7.1,2.245,0.961,89.587,138.325,Unsafe
+1170,Pune,Maharashtra,HAVELI,5.2,7.2,28.962,0.71,105.435,243.353,Unsafe
+1171,Pune,Maharashtra,HAVELI,6.2,8.2,5.496,0.354,46.567,95.448,Safe
+1172,Pune,Maharashtra,HAVELI,5.9,7.8,0.689,0.792,32.706,89.095,Safe
+1173,Pune,Maharashtra,HAVELI,5.3,7.3,7.057,1.212,60.776,143.329,Unsafe
+1174,Pune,Maharashtra,HAVELI,6.2,7.2,1.874,0.7,6.383,134.241,Safe
+1175,Pune,Maharashtra,HAVELI,6.4,8.0,1.783,0.773,25.387,243.362,Safe
+1176,Pune,Maharashtra,HAVELI,6.1,7.6,3.013,1.784,43.165,427.554,Unsafe
+1177,Pune,Maharashtra,HAVELI,6.4,7.82,8.372,1.202,128.815,22.633,Unsafe
+1178,Pune,Maharashtra,HAVELI,5.2,8.26,21.973,0.886,136.803,42.892,Unsafe
+1179,Pune,Maharashtra,HAVELI,6.3,7.7,2.165,0.33,29.539,33.708,Safe
+1180,Pune,Maharashtra,HAVELI,6.6,7.9,0.831,1.712,64.499,211.018,Unsafe
+1181,Pune,Maharashtra,HAVELI,6.2,7.3,28.822,0.201,10.925,134.337,Unsafe
+1182,Pune,Maharashtra,HAVELI,6.8,7.4,8.65,0.776,27.189,139.584,Safe
+1183,Pune,Maharashtra,MAWAL,5.3,8.0,7.943,0.168,13.461,51.079,Safe
+1184,Pune,Maharashtra,MAWAL,5.1,7.8,3.039,0.605,10.048,179.404,Safe
+1185,Pune,Maharashtra,MAWAL,4.8,7.2,9.748,0.318,108.092,195.206,Unsafe
+1186,Pune,Maharashtra,MAWAL,4.6,6.9,2.433,0.185,5.449,71.287,Safe
+1187,Pune,Maharashtra,MAWAL,5.7,7.9,6.839,0.223,4.181,109.722,Safe
+1188,Pune,Maharashtra,MAWAL,4.9,7.8,4.636,0.05,41.877,263.924,Safe
+1189,Pune,Maharashtra,MAWAL,5.5,7.46,4.005,2.641,45.952,181.887,Unsafe
+1190,Pune,Maharashtra,MAWAL,5.3,7.8,2.619,0.865,35.408,58.828,Safe
+1191,Pune,Maharashtra,MAWAL,4.3,7.1,6.081,0.249,37.153,715.283,Unsafe
+1192,Pune,Maharashtra,MAWAL,5.5,7.6,2.412,0.171,3.784,246.377,Safe
+1193,Pune,Maharashtra,MAWAL,5.1,7.1,3.072,0.838,40.396,102.948,Safe
+1194,Pune,Maharashtra,MAWAL,5.0,7.2,1.441,0.48,17.335,590.602,Unsafe
+1195,Amravati,Maharashtra,AMRAVATI,6.0,6.0,0.927,1.613,75.138,71.826,Unsafe
+1196,Amravati,Maharashtra,AMRAVATI,4.1,8.5,27.645,0.78,47.061,650.758,Unsafe
+1197,Amravati,Maharashtra,AMRAVATI,5.7,7.7,22.029,0.395,69.162,108.564,Unsafe
+1198,Amravati,Maharashtra,AMRAVATI,5.6,7.9,3.084,0.815,31.619,146.878,Safe
+1199,Amravati,Maharashtra,AMRAVATI,6.0,7.8,7.78,0.234,57.746,130.005,Unsafe
+1200,Palghar,Maharashtra,VASAI,7.3,8.0,4.312,0.185,34.019,245.192,Safe
+1201,Palghar,Maharashtra,VASAI,7.2,7.8,7.981,0.786,29.28,21.592,Safe
+1202,Palghar,Maharashtra,VASAI,7.0,7.4,0.37,0.222,36.294,111.904,Safe
+1203,Palghar,Maharashtra,VASAI,7.0,7.5,2.805,0.056,5.447,32.789,Safe
+1204,Palghar,Maharashtra,VASAI,7.0,7.5,5.728,0.973,137.844,175.556,Unsafe
+1205,Palghar,Maharashtra,VASAI,7.2,7.4,13.443,0.078,56.107,182.37,Unsafe
+1206,Palghar,Maharashtra,VASAI,7.4,8.1,6.767,0.727,30.427,269.405,Safe
+1207,Palghar,Maharashtra,VASAI,6.5,7.2,4.855,0.373,1.772,566.555,Unsafe
+1208,Palghar,Maharashtra,VASAI,7.5,7.3,8.283,0.223,23.001,60.202,Safe
+1209,Palghar,Maharashtra,VASAI,6.7,7.4,5.264,0.076,31.279,291.542,Safe
+1210,Palghar,Maharashtra,VASAI,7.1,7.1,2.958,0.48,72.101,33.883,Unsafe
+1211,Palghar,Maharashtra,VASAI,6.8,7.7,5.043,2.708,11.527,654.133,Unsafe
+1212,Buldana,Maharashtra,MEHKAR,6.0,8.0,9.074,0.766,1.616,260.797,Safe
+1213,Buldana,Maharashtra,MEHKAR,6.6,8.0,17.954,0.329,28.228,595.423,Unsafe
+1214,Buldana,Maharashtra,MEHKAR,6.4,8.0,1.746,0.253,34.609,269.224,Safe
+1215,Buldana,Maharashtra,MEHKAR,6.2,8.3,18.208,0.73,47.136,770.875,Unsafe
+1216,Yavatmal,Maharashtra,PUSAD,7.0,8.0,14.607,0.509,26.223,131.422,Unsafe
+1217,Yavatmal,Maharashtra,PUSAD,7.2,8.0,3.246,1.222,28.746,238.151,Unsafe
+1218,Yavatmal,Maharashtra,PUSAD,7.0,8.4,1.066,0.703,42.52,123.284,Safe
+1219,Yavatmal,Maharashtra,PUSAD,7.4,8.0,8.418,0.375,19.058,765.958,Unsafe
+1220,Yavatmal,Maharashtra,PUSAD,7.0,8.1,24.556,0.908,4.385,65.1,Unsafe
+1221,Yavatmal,Maharashtra,PUSAD,7.0,8.8,8.396,0.134,6.368,155.063,Safe
+1222,Yavatmal,Maharashtra,PUSAD,6.8,8.2,9.487,0.469,42.941,244.518,Safe
+1223,Yavatmal,Maharashtra,PUSAD,6.7,8.47,3.95,2.013,26.521,276.175,Unsafe
+1224,Yavatmal,Maharashtra,PUSAD,5.8,8.0,6.442,0.689,33.761,278.414,Safe
+1225,Yavatmal,Maharashtra,PUSAD,5.7,8.0,14.401,0.671,25.844,18.561,Unsafe
+1226,Yavatmal,Maharashtra,PUSAD,5.9,8.3,8.982,2.75,30.145,38.733,Unsafe
+1227,Yavatmal,Maharashtra,PUSAD,6.2,8.1,2.434,0.895,38.43,26.022,Safe
+1228,Yavatmal,Maharashtra,UMARKHED,7.0,8.1,2.054,0.057,34.303,236.081,Safe
+1229,Yavatmal,Maharashtra,UMARKHED,7.5,8.1,4.35,2.462,44.035,151.418,Unsafe
+1230,Yavatmal,Maharashtra,UMARKHED,7.4,8.4,7.527,0.362,37.684,261.898,Safe
+1231,Yavatmal,Maharashtra,UMARKHED,7.8,8.8,15.79,0.067,40.91,221.7,Unsafe
+1232,Yavatmal,Maharashtra,UMARKHED,7.0,8.2,5.15,0.927,33.907,274.083,Safe
+1233,Yavatmal,Maharashtra,UMARKHED,6.9,8.48,1.293,0.713,38.336,447.175,Unsafe
+1234,Yavatmal,Maharashtra,UMARKHED,6.7,8.0,23.143,0.1,29.531,738.33,Unsafe
+1235,Yavatmal,Maharashtra,UMARKHED,5.8,7.7,6.709,0.837,4.097,163.891,Safe
+1236,Yavatmal,Maharashtra,UMARKHED,6.6,8.3,9.703,0.736,40.618,860.029,Unsafe
+1237,Yavatmal,Maharashtra,UMARKHED,6.3,8.2,24.942,2.074,26.044,263.829,Unsafe
+1238,Aurangabad,Maharashtra,GANAGAPUR,,7.3,19.028,0.486,1.097,42.951,Unsafe
+1239,Ratnagiri,Maharashtra,RATNAGIRI,,,3.106,0.935,14.43,271.263,Safe
+1240,Ratnagiri,Maharashtra,RATNAGIRI,,,2.514,0.753,54.205,193.942,Unsafe
+1241,Ratnagiri,Maharashtra,RATNAGIRI,,,4.401,2.891,43.949,315.369,Unsafe
+1242,Buldana,Maharashtra,MALKAPUR,6.5,8.2,3.368,2.394,21.105,656.677,Unsafe
+1243,Buldana,Maharashtra,MALKAPUR,6.4,8.77,5.017,0.702,30.635,164.271,Safe
+1244,Buldana,Maharashtra,MALKAPUR,6.0,8.0,2.787,0.09,1.906,319.806,Unsafe
+1245,Buldana,Maharashtra,MALKAPUR,6.2,8.1,22.315,1.955,3.263,112.074,Unsafe
+1246,Akola,Maharashtra,Balapur,6.0,8.2,4.555,0.231,2.833,132.292,Safe
+1247,Akola,Maharashtra,Balapur,5.8,8.0,9.009,0.623,1.174,34.865,Safe
+1248,Akola,Maharashtra,Balapur,5.6,8.0,4.066,0.642,8.538,782.502,Unsafe
+1249,Akola,Maharashtra,Balapur,6.2,8.3,5.195,0.558,11.598,734.571,Unsafe
+1250,Amravati,Maharashtra,BHATKULI,7.0,8.63,2.254,0.249,35.92,3.438,Safe
+1251,Amravati,Maharashtra,BHATKULI,6.8,8.0,4.84,0.607,15.688,69.192,Safe
+1252,Amravati,Maharashtra,BHATKULI,5.0,8.2,4.215,0.438,42.2,171.506,Safe
+1253,Amravati,Maharashtra,BHATKULI,5.8,8.1,1.982,2.621,81.802,111.677,Unsafe
+1254,Thane,Maharashtra,THANE,,,18.063,0.051,1.109,279.73,Unsafe
+1255,Thane,Maharashtra,THANE,,,8.624,0.807,46.076,397.247,Unsafe
+1256,Thane,Maharashtra,THANE,,,5.451,0.291,22.226,83.316,Safe
+1257,Nagpur,Maharashtra,HINGNA,,8.0,11.103,0.606,8.951,750.865,Unsafe
+1258,Nandurbar,Maharashtra,NAWAPUR,5.8,7.7,2.873,0.115,23.916,4.93,Safe
+1259,Nandurbar,Maharashtra,NAWAPUR,5.8,7.7,9.155,0.463,42.841,75.526,Safe
+1260,Nandurbar,Maharashtra,NAWAPUR,6.2,7.5,18.437,0.889,148.713,184.078,Unsafe
+1261,Sangli,Maharashtra,MIRAJ,,6.2,2.683,0.039,31.701,528.795,Unsafe
+1262,Sindudurg,Maharashtra,SAWANTWADI,6.9,7.21,1.108,0.024,40.021,108.526,Safe
+1263,Sindudurg,Maharashtra,SAWANTWADI,7.2,6.94,5.438,0.289,37.897,258.869,Safe
+1264,Sindudurg,Maharashtra,SAWANTWADI,6.7,6.79,5.042,0.078,6.927,232.977,Safe
+1265,Sindudurg,Maharashtra,SAWANTWADI,6.9,6.88,7.105,1.905,84.695,282.569,Unsafe
+1266,Sindudurg,Maharashtra,SAWANTWADI,6.1,6.5,3.419,0.616,28.744,204.382,Safe
+1267,Sindudurg,Maharashtra,SAWANTWADI,7.2,7.3,3.364,0.941,111.116,319.925,Unsafe
+1268,Sindudurg,Maharashtra,SAWANTWADI,7.9,6.91,0.267,0.774,47.05,115.508,Safe
+1269,Sindudurg,Maharashtra,SAWANTWADI,7.3,6.82,0.45,0.427,2.993,246.848,Safe
+1270,Sindudurg,Maharashtra,SAWANTWADI,7.8,6.29,19.571,2.164,2.587,136.964,Unsafe
+1271,Sindudurg,Maharashtra,SAWANTWADI,7.7,6.4,4.092,0.434,34.419,7.585,Safe
+1272,Sindudurg,Maharashtra,SAWANTWADI,8.1,6.85,9.499,0.328,1.541,49.857,Safe
+1273,Sindudurg,Maharashtra,SAWANTWADI,8.0,7.3,8.872,0.796,40.643,216.445,Safe
+1274,Thane,Maharashtra,THANE,,,1.905,0.048,44.714,542.161,Unsafe
+1275,Thane,Maharashtra,THANE,,,16.936,1.442,2.905,205.663,Unsafe
+1276,Thane,Maharashtra,THANE,,,28.578,2.539,39.605,22.648,Unsafe
+1277,Palghar,Maharashtra,PALGHAR,4.0,7.8,8.749,1.89,130.137,146.391,Unsafe
+1278,Palghar,Maharashtra,PALGHAR,3.8,7.4,17.48,0.114,32.284,58.521,Unsafe
+1279,Palghar,Maharashtra,PALGHAR,3.7,8.4,22.23,0.974,143.838,136.889,Unsafe
+1280,Palghar,Maharashtra,PALGHAR,7.0,8.2,5.854,0.459,27.841,235.609,Safe
+1281,Palghar,Maharashtra,PALGHAR,6.9,8.1,7.689,0.779,36.723,218.234,Safe
+1282,Palghar,Maharashtra,PALGHAR,4.5,8.0,11.386,0.34,11.328,144.88,Unsafe
+1283,Palghar,Maharashtra,PALGHAR,4.2,7.9,7.575,1.429,41.18,105.674,Unsafe
+1284,Palghar,Maharashtra,PALGHAR,7.0,7.5,9.758,0.523,0.649,149.737,Safe
+1285,Palghar,Maharashtra,PALGHAR,4.1,7.7,6.508,2.376,0.89,53.553,Unsafe
+1286,Palghar,Maharashtra,PALGHAR,6.2,7.6,3.261,1.255,87.716,279.93,Unsafe
+1287,Palghar,Maharashtra,PALGHAR,5.4,7.9,6.027,0.063,21.932,10.016,Safe
+1288,Palghar,Maharashtra,PALGHAR,5.8,8.3,14.856,0.124,29.302,880.856,Unsafe
+1289,Sangli,Maharashtra,MIRAJ,,7.1,3.857,0.642,25.751,281.308,Safe
+1290,Palghar,Maharashtra,DAHANU,3.7,7.9,5.347,0.525,17.645,264.493,Safe
+1291,Palghar,Maharashtra,DAHANU,4.0,7.6,4.222,0.381,48.653,69.803,Safe
+1292,Palghar,Maharashtra,DAHANU,3.6,6.8,2.526,0.944,2.794,152.093,Safe
+1293,Palghar,Maharashtra,DAHANU,3.6,8.0,17.161,1.177,42.873,95.122,Unsafe
+1294,Palghar,Maharashtra,DAHANU,3.9,7.6,5.514,0.85,12.063,106.385,Safe
+1295,Palghar,Maharashtra,DAHANU,4.2,7.6,8.852,2.19,16.447,243.191,Unsafe
+1296,Palghar,Maharashtra,DAHANU,3.8,8.0,8.36,0.063,19.017,218.583,Safe
+1297,Palghar,Maharashtra,DAHANU,4.6,7.4,6.913,0.752,11.095,166.628,Safe
+1298,Palghar,Maharashtra,DAHANU,3.8,8.0,24.661,0.414,45.77,635.549,Unsafe
+1299,Palghar,Maharashtra,DAHANU,6.5,7.9,1.443,1.576,44.698,257.699,Unsafe
+1300,Palghar,Maharashtra,DAHANU,5.4,7.8,9.717,0.915,34.322,18.453,Safe
+1301,Palghar,Maharashtra,DAHANU,5.2,8.1,19.714,0.481,2.909,869.388,Unsafe
+1302,Yavatmal,Maharashtra,KALAMB,,8.3,4.542,0.273,36.871,182.767,Safe
+1303,Yavatmal,Maharashtra,KALAMB,,8.0,13.27,2.928,8.251,85.644,Unsafe
+1304,Ratnagiri,Maharashtra,RATNAGIRI,1.0,7.4,8.242,0.772,3.576,197.795,Safe
+1305,Ratnagiri,Maharashtra,RATNAGIRI,6.0,7.9,2.394,0.244,6.969,180.945,Safe
+1306,Ratnagiri,Maharashtra,RATNAGIRI,5.5,8.3,5.124,0.586,43.558,98.824,Safe
+1307,Ratnagiri,Maharashtra,RATNAGIRI,5.8,8.2,7.753,2.989,22.499,86.157,Unsafe
+1308,Ratnagiri,Maharashtra,RATNAGIRI,6.3,8.1,0.794,0.668,64.647,631.832,Unsafe
+1309,Ratnagiri,Maharashtra,RATNAGIRI,4.8,7.2,3.151,0.394,19.992,249.575,Safe
+1310,Ratnagiri,Maharashtra,RATNAGIRI,5.8,7.2,1.536,0.496,17.623,58.809,Safe
+1311,Ratnagiri,Maharashtra,RATNAGIRI,7.0,7.7,5.889,0.942,7.188,118.086,Safe
+1312,Ratnagiri,Maharashtra,RATNAGIRI,6.2,8.2,0.443,2.73,131.391,199.812,Unsafe
+1313,Ratnagiri,Maharashtra,RATNAGIRI,5.8,7.9,4.462,0.841,23.74,277.75,Safe
+1314,Ratnagiri,Maharashtra,RATNAGIRI,5.8,7.8,19.468,0.973,6.76,788.16,Unsafe
+1315,Ratnagiri,Maharashtra,RATNAGIRI,5.6,8.0,15.743,2.753,32.253,50.101,Unsafe
+1316,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.8,4.13,0.262,10.482,193.191,Safe
+1317,MUMBAI CITY,Maharashtra,MUMBAI,3.4,7.9,8.108,2.994,38.772,86.563,Unsafe
+1318,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.4,1.365,1.065,16.005,884.11,Unsafe
+1319,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.9,29.38,0.58,46.826,515.088,Unsafe
+1320,MUMBAI CITY,Maharashtra,MUMBAI,3.6,7.9,9.679,0.925,43.901,213.419,Safe
+1321,MUMBAI CITY,Maharashtra,MUMBAI,4.1,7.1,2.191,0.388,42.851,38.034,Safe
+1322,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.8,9.68,0.652,47.887,163.874,Safe
+1323,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.3,29.427,0.257,7.158,61.664,Unsafe
+1324,MUMBAI CITY,Maharashtra,MUMBAI,4.5,7.3,21.572,1.452,11.444,184.382,Unsafe
+1325,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.6,2.742,0.611,1.021,94.03,Safe
+1326,MUMBAI CITY,Maharashtra,MUMBAI,5.6,7.7,23.922,0.961,45.902,240.236,Unsafe
+1327,MUMBAI CITY,Maharashtra,MUMBAI,4.9,7.6,11.42,0.018,43.385,392.333,Unsafe
+1328,Ratnagiri,Maharashtra,RATNAGIRI,6.7,7.2,0.319,0.633,124.362,832.18,Unsafe
+1329,Ratnagiri,Maharashtra,RATNAGIRI,6.4,7.8,7.986,2.494,17.118,513.84,Unsafe
+1330,Ratnagiri,Maharashtra,RATNAGIRI,5.0,8.3,5.546,1.175,120.294,110.878,Unsafe
+1331,Ratnagiri,Maharashtra,RATNAGIRI,6.1,8.0,8.696,0.81,6.665,101.957,Safe
+1332,Ratnagiri,Maharashtra,RATNAGIRI,6.1,7.6,1.975,0.783,6.483,206.707,Safe
+1333,Ratnagiri,Maharashtra,RATNAGIRI,5.9,7.1,2.205,1.977,5.695,35.777,Unsafe
+1334,Ratnagiri,Maharashtra,RATNAGIRI,5.9,7.1,8.059,0.655,43.284,179.972,Safe
+1335,Ratnagiri,Maharashtra,RATNAGIRI,6.9,7.4,1.623,2.553,31.343,388.932,Unsafe
+1336,Ratnagiri,Maharashtra,RATNAGIRI,6.0,8.1,6.358,2.186,45.894,252.432,Unsafe
+1337,Ratnagiri,Maharashtra,RATNAGIRI,5.8,7.9,5.928,0.854,36.425,369.443,Unsafe
+1338,Ratnagiri,Maharashtra,RATNAGIRI,5.7,7.7,9.0,2.411,75.997,213.472,Unsafe
+1339,Ratnagiri,Maharashtra,RATNAGIRI,5.3,8.0,5.618,0.666,0.848,94.072,Safe
+1340,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.7,5.455,0.826,47.867,477.94,Unsafe
+1341,MUMBAI CITY,Maharashtra,MUMBAI,3.6,8.0,5.116,0.669,21.541,229.06,Safe
+1342,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.4,3.312,0.676,18.974,116.409,Safe
+1343,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.8,3.48,0.852,78.445,134.43,Unsafe
+1344,MUMBAI CITY,Maharashtra,MUMBAI,4.6,7.8,3.626,1.734,7.396,691.082,Unsafe
+1345,MUMBAI CITY,Maharashtra,MUMBAI,3.6,6.8,7.25,0.613,45.413,31.055,Safe
+1346,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.8,8.033,0.11,118.692,1.609,Unsafe
+1347,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.3,13.756,0.604,39.544,792.848,Unsafe
+1348,MUMBAI CITY,Maharashtra,MUMBAI,4.2,7.3,21.774,0.197,41.509,49.433,Unsafe
+1349,MUMBAI CITY,Maharashtra,MUMBAI,4.6,8.0,6.31,0.458,116.327,518.141,Unsafe
+1350,MUMBAI CITY,Maharashtra,MUMBAI,5.9,7.7,4.507,0.011,140.845,422.587,Unsafe
+1351,MUMBAI CITY,Maharashtra,MUMBAI,4.8,7.5,1.384,0.565,77.628,200.623,Unsafe
+1352,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.8,3.843,0.501,15.172,398.234,Unsafe
+1353,MUMBAI CITY,Maharashtra,MUMBAI,3.2,8.0,4.81,0.902,24.228,240.122,Safe
+1354,MUMBAI CITY,Maharashtra,MUMBAI,3.6,7.4,7.735,1.164,44.338,796.498,Unsafe
+1355,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.9,3.371,0.58,48.828,138.453,Safe
+1356,MUMBAI CITY,Maharashtra,MUMBAI,3.6,7.9,6.804,0.347,39.422,157.838,Safe
+1357,MUMBAI CITY,Maharashtra,MUMBAI,3.7,7.2,29.0,0.696,1.121,42.548,Unsafe
+1358,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.8,0.741,0.394,42.422,233.814,Safe
+1359,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.5,7.86,0.937,84.689,100.325,Unsafe
+1360,MUMBAI CITY,Maharashtra,MUMBAI,4.2,7.4,4.676,0.358,123.952,255.421,Unsafe
+1361,MUMBAI CITY,Maharashtra,MUMBAI,4.5,7.7,4.545,0.501,3.793,253.929,Safe
+1362,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.7,7.858,0.744,47.978,744.369,Unsafe
+1363,MUMBAI CITY,Maharashtra,MUMBAI,5.2,7.6,11.598,0.867,81.946,29.165,Unsafe
+1364,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.2,20.889,0.144,62.37,125.467,Unsafe
+1365,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.6,7.6,21.289,1.769,46.96,82.506,Unsafe
+1366,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.9,4.041,0.917,46.496,157.247,Safe
+1367,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.7,5.54,0.221,83.823,30.014,Unsafe
+1368,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,8.0,1.002,0.436,143.847,188.321,Unsafe
+1369,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.7,7.6,0.086,38.594,99.085,Safe
+1370,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.7,7.9,3.304,0.782,12.903,682.369,Unsafe
+1371,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),,7.3,5.226,0.033,19.114,204.622,Safe
+1372,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.6,7.9,29.722,0.538,22.56,85.018,Unsafe
+1373,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),7.4,8.1,0.648,0.258,43.593,277.957,Safe
+1374,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.9,7.6,15.754,0.241,17.619,423.916,Unsafe
+1375,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.9,8.0,8.613,2.909,10.784,200.346,Unsafe
+1376,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.7,6.316,1.994,25.899,126.953,Unsafe
+1377,MUMBAI CITY,Maharashtra,MUMBAI,3.7,7.8,24.363,0.047,15.589,165.14,Unsafe
+1378,MUMBAI CITY,Maharashtra,MUMBAI,3.6,7.4,26.208,2.461,40.156,68.96,Unsafe
+1379,MUMBAI CITY,Maharashtra,MUMBAI,3.4,7.8,9.193,0.318,41.538,283.178,Safe
+1380,MUMBAI CITY,Maharashtra,MUMBAI,3.5,7.9,14.571,0.464,3.103,238.61,Unsafe
+1381,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.2,6.455,0.224,11.784,321.992,Unsafe
+1382,MUMBAI CITY,Maharashtra,MUMBAI,3.6,7.8,2.058,0.295,6.934,180.518,Safe
+1383,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.4,8.88,2.42,72.82,34.173,Unsafe
+1384,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.4,4.59,0.629,41.487,130.05,Safe
+1385,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.7,4.237,0.142,73.85,176.262,Unsafe
+1386,MUMBAI CITY,Maharashtra,MUMBAI,5.1,7.7,2.507,0.631,31.169,16.959,Safe
+1387,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.6,0.916,1.111,21.609,801.956,Unsafe
+1388,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.7,6.41,0.672,67.517,116.257,Unsafe
+1389,MUMBAI CITY,Maharashtra,MUMBAI,3.7,8.0,20.414,2.857,34.688,190.364,Unsafe
+1390,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.4,25.012,0.507,16.694,251.804,Unsafe
+1391,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.7,3.189,0.072,17.41,734.193,Unsafe
+1392,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.8,6.504,2.234,24.518,386.672,Unsafe
+1393,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.1,5.964,0.288,17.991,151.473,Safe
+1394,MUMBAI CITY,Maharashtra,MUMBAI,3.6,7.8,5.504,0.338,16.704,277.148,Safe
+1395,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.3,6.006,2.303,12.029,265.054,Unsafe
+1396,MUMBAI CITY,Maharashtra,MUMBAI,4.6,7.3,6.876,1.899,20.753,135.566,Unsafe
+1397,MUMBAI CITY,Maharashtra,MUMBAI,4.6,8.1,6.54,0.446,24.904,227.837,Safe
+1398,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.7,8.506,0.518,87.314,452.239,Unsafe
+1399,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.6,6.876,2.409,22.035,19.533,Unsafe
+1400,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.9,7.301,2.93,86.646,40.556,Unsafe
+1401,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.3,1.946,1.137,112.282,184.74,Unsafe
+1402,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.5,0.72,0.741,55.629,90.073,Unsafe
+1403,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.4,6.378,0.753,38.551,271.007,Safe
+1404,MUMBAI CITY,Maharashtra,MUMBAI,4.2,7.1,1.92,0.228,5.593,203.024,Safe
+1405,MUMBAI CITY,Maharashtra,MUMBAI,3.8,7.7,13.134,0.444,47.599,611.184,Unsafe
+1406,MUMBAI CITY,Maharashtra,MUMBAI,3.9,7.5,6.884,0.239,43.599,6.657,Safe
+1407,MUMBAI CITY,Maharashtra,MUMBAI,3.5,7.4,15.393,0.029,61.545,127.689,Unsafe
+1408,MUMBAI CITY,Maharashtra,MUMBAI,4.7,8.1,25.209,0.471,4.57,625.408,Unsafe
+1409,MUMBAI CITY,Maharashtra,MUMBAI,5.1,7.8,11.524,0.753,18.517,598.895,Unsafe
+1410,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.5,5.093,0.385,46.432,22.857,Safe
+1411,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.9,7.6,4.578,0.869,8.227,238.117,Safe
+1412,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.3,7.8,4.064,0.222,13.479,154.396,Safe
+1413,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.6,8.0,3.605,0.639,43.867,51.525,Safe
+1414,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.9,7.7,2.06,1.157,24.449,625.783,Unsafe
+1415,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.7,8.0,7.783,2.081,34.761,215.409,Unsafe
+1416,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.0,7.7,15.649,1.237,16.83,105.212,Unsafe
+1417,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.1,7.9,8.248,0.799,24.07,214.746,Safe
+1418,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.7,7.4,8.766,2.305,137.548,109.492,Unsafe
+1419,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.8,2.43,0.771,9.515,42.951,Safe
+1420,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),6.7,8.1,2.713,0.577,98.024,138.491,Unsafe
+1421,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.8,7.7,3.871,0.687,27.124,432.816,Unsafe
+1422,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.0,7.9,6.692,0.638,19.025,119.594,Safe
+1423,MUMBAI CITY,Maharashtra,MUMBAI,3.5,7.8,9.24,0.173,37.053,101.704,Safe
+1424,MUMBAI CITY,Maharashtra,MUMBAI,3.8,8.0,0.448,1.711,34.475,204.793,Unsafe
+1425,MUMBAI CITY,Maharashtra,MUMBAI,3.7,7.0,8.549,0.403,22.346,176.189,Safe
+1426,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.8,2.691,0.065,4.088,98.092,Safe
+1427,MUMBAI CITY,Maharashtra,MUMBAI,3.4,7.9,4.741,0.072,22.743,36.476,Safe
+1428,MUMBAI CITY,Maharashtra,MUMBAI,3.5,7.1,1.483,0.021,72.901,698.251,Unsafe
+1429,MUMBAI CITY,Maharashtra,MUMBAI,3.7,7.8,18.414,0.267,25.335,816.911,Unsafe
+1430,MUMBAI CITY,Maharashtra,MUMBAI,4.0,7.5,4.394,1.873,37.689,895.162,Unsafe
+1431,MUMBAI CITY,Maharashtra,MUMBAI,4.4,7.4,8.998,0.31,40.864,163.877,Safe
+1432,MUMBAI CITY,Maharashtra,MUMBAI,4.6,7.7,5.833,0.946,40.672,8.065,Safe
+1433,MUMBAI CITY,Maharashtra,MUMBAI,5.2,7.7,22.889,0.914,34.65,578.035,Unsafe
+1434,MUMBAI CITY,Maharashtra,MUMBAI,5.0,7.6,5.594,0.034,35.699,6.675,Safe
+1435,Solapur,Maharashtra,MOHOL,5.7,8.3,29.29,0.182,16.576,215.543,Unsafe
+1436,Solapur,Maharashtra,MOHOL,5.6,8.1,3.927,0.273,12.471,267.595,Safe
+1437,Solapur,Maharashtra,MOHOL,5.0,7.4,4.424,0.872,22.716,67.072,Safe
+1438,Solapur,Maharashtra,MOHOL,5.4,7.8,4.189,0.32,94.08,471.428,Unsafe
+1439,Solapur,Maharashtra,MOHOL,5.0,8.4,10.686,0.198,39.331,216.286,Unsafe
+1440,Solapur,Maharashtra,MOHOL,5.5,8.2,9.025,0.842,33.504,237.755,Safe
+1441,Solapur,Maharashtra,MOHOL,5.1,7.99,3.124,0.85,8.902,59.881,Safe
+1442,Solapur,Maharashtra,MOHOL,5.7,8.02,29.203,0.585,109.964,6.965,Unsafe
+1443,Solapur,Maharashtra,MOHOL,5.7,7.8,5.987,1.153,130.985,6.451,Unsafe
+1444,Solapur,Maharashtra,MOHOL,6.1,8.1,20.136,0.243,7.682,798.735,Unsafe
+1445,Solapur,Maharashtra,MOHOL,5.1,7.9,24.125,2.732,1.314,102.007,Unsafe
+1446,Solapur,Maharashtra,MOHOL,4.6,8.0,1.1,0.259,43.367,33.709,Safe
+1447,Palghar,Maharashtra,PALGHAR,7.4,7.5,8.445,0.603,12.146,179.362,Safe
+1448,Palghar,Maharashtra,PALGHAR,6.9,8.1,4.675,0.18,27.408,46.879,Safe
+1449,Palghar,Maharashtra,PALGHAR,6.9,7.9,3.67,0.36,35.126,280.525,Safe
+1450,Palghar,Maharashtra,PALGHAR,7.2,7.9,2.859,0.013,31.14,149.295,Safe
+1451,Palghar,Maharashtra,PALGHAR,7.3,8.2,7.758,0.15,39.236,270.442,Safe
+1452,Palghar,Maharashtra,PALGHAR,7.1,7.7,3.988,0.138,143.233,195.392,Unsafe
+1453,Palghar,Maharashtra,PALGHAR,7.2,8.3,5.373,0.521,34.735,245.72,Safe
+1454,Palghar,Maharashtra,PALGHAR,7.2,7.6,7.729,0.396,7.527,102.783,Safe
+1455,Palghar,Maharashtra,PALGHAR,7.2,7.8,2.379,0.631,12.181,4.084,Safe
+1456,Palghar,Maharashtra,PALGHAR,7.5,8.0,15.093,1.979,25.595,99.226,Unsafe
+1457,Palghar,Maharashtra,PALGHAR,7.0,8.2,4.244,0.336,147.199,168.797,Unsafe
+1458,Palghar,Maharashtra,PALGHAR,7.0,8.3,6.606,0.54,146.443,792.087,Unsafe
+1459,Palghar,Maharashtra,PALGHAR,7.2,7.6,1.896,0.953,123.689,758.393,Unsafe
+1460,Palghar,Maharashtra,PALGHAR,7.3,8.0,2.752,0.246,5.638,33.504,Safe
+1461,Palghar,Maharashtra,PALGHAR,7.3,7.7,0.86,0.135,44.256,233.212,Safe
+1462,Palghar,Maharashtra,PALGHAR,7.4,7.9,7.997,1.348,105.255,105.356,Unsafe
+1463,Palghar,Maharashtra,PALGHAR,7.4,8.3,16.006,0.184,129.353,38.966,Unsafe
+1464,Palghar,Maharashtra,PALGHAR,7.4,7.5,7.243,0.509,28.278,191.875,Safe
+1465,Palghar,Maharashtra,PALGHAR,7.4,8.3,0.512,0.834,10.13,166.561,Safe
+1466,Palghar,Maharashtra,PALGHAR,6.9,7.4,1.681,0.952,12.162,163.235,Safe
+1467,Palghar,Maharashtra,PALGHAR,7.4,7.8,5.404,0.628,29.346,243.998,Safe
+1468,Palghar,Maharashtra,PALGHAR,7.5,8.0,4.969,0.209,18.671,160.957,Safe
+1469,Palghar,Maharashtra,PALGHAR,7.6,8.2,13.65,0.88,12.055,164.427,Unsafe
+1470,Palghar,Maharashtra,PALGHAR,7.0,8.2,2.918,2.304,123.094,117.549,Unsafe
+1471,Palghar,Maharashtra,PALGHAR,7.3,7.2,8.098,0.359,37.287,115.978,Safe
+1472,Palghar,Maharashtra,PALGHAR,7.2,8.0,7.781,0.546,30.407,287.783,Safe
+1473,Palghar,Maharashtra,PALGHAR,7.3,7.3,6.052,0.584,108.467,217.937,Unsafe
+1474,Palghar,Maharashtra,PALGHAR,7.4,7.8,5.508,1.512,10.656,214.068,Unsafe
+1475,Palghar,Maharashtra,PALGHAR,7.5,8.2,0.956,0.831,45.947,177.271,Safe
+1476,Palghar,Maharashtra,PALGHAR,7.6,7.3,0.702,0.919,39.873,135.49,Safe
+1477,Palghar,Maharashtra,PALGHAR,7.5,7.9,9.557,0.554,35.057,153.283,Safe
+1478,Palghar,Maharashtra,PALGHAR,7.2,7.0,7.157,0.098,135.421,97.17,Unsafe
+1479,Palghar,Maharashtra,PALGHAR,7.5,7.8,2.631,0.212,17.062,329.909,Unsafe
+1480,Palghar,Maharashtra,PALGHAR,7.2,7.9,25.277,0.733,67.048,154.127,Unsafe
+1481,Palghar,Maharashtra,PALGHAR,7.5,8.1,13.856,0.525,1.388,193.518,Unsafe
+1482,Palghar,Maharashtra,PALGHAR,6.8,8.2,5.413,2.868,8.697,185.209,Unsafe
+1483,Thane,Maharashtra,BHIWANDI,7.3,8.2,2.26,2.599,8.963,44.083,Unsafe
+1484,Thane,Maharashtra,BHIWANDI,7.2,8.0,3.526,0.115,45.883,148.325,Safe
+1485,Thane,Maharashtra,BHIWANDI,7.2,7.7,3.145,0.584,33.615,489.656,Unsafe
+1486,Thane,Maharashtra,BHIWANDI,7.2,7.7,8.147,0.834,7.481,202.067,Safe
+1487,Thane,Maharashtra,BHIWANDI,7.1,8.5,3.701,1.545,38.936,192.766,Unsafe
+1488,Thane,Maharashtra,BHIWANDI,6.5,7.8,20.689,0.924,6.309,757.222,Unsafe
+1489,Jalgaon,Maharashtra,RAVER,5.8,7.21,8.472,0.093,13.86,142.078,Safe
+1490,Jalgaon,Maharashtra,RAVER,6.7,7.62,9.505,0.514,15.749,250.932,Safe
+1491,Jalgaon,Maharashtra,RAVER,5.8,7.69,10.868,0.928,104.32,212.788,Unsafe
+1492,Jalgaon,Maharashtra,RAVER,6.6,7.06,4.571,0.896,29.302,259.684,Safe
+1493,Jalgaon,Maharashtra,RAVER,6.1,7.39,9.376,0.372,124.705,95.577,Unsafe
+1494,Jalgaon,Maharashtra,RAVER,6.0,7.19,25.199,0.642,22.636,268.969,Unsafe
+1495,Jalgaon,Maharashtra,RAVER,6.1,7.14,2.081,1.791,1.898,234.691,Unsafe
+1496,Jalgaon,Maharashtra,RAVER,6.1,7.09,1.544,0.702,47.633,4.543,Safe
+1497,Jalgaon,Maharashtra,RAVER,7.2,7.1,7.561,1.938,3.532,234.978,Unsafe
+1498,Jalgaon,Maharashtra,RAVER,6.6,7.5,3.665,0.861,43.777,79.079,Safe
+1499,Jalgaon,Maharashtra,RAVER,5.6,7.7,0.607,0.805,43.733,253.296,Safe
+1500,Jalgaon,Maharashtra,RAVER,6.3,7.7,4.147,2.445,9.762,366.846,Unsafe
+1501,Dhule,Maharashtra,SHIRPUR,5.6,8.4,0.203,1.458,23.243,28.151,Unsafe
+1502,Jalgaon,Maharashtra,BHUSAWAL,5.5,7.18,25.031,1.068,13.105,33.519,Unsafe
+1503,Jalgaon,Maharashtra,BHUSAWAL,6.5,7.56,8.525,0.273,14.559,188.826,Safe
+1504,Jalgaon,Maharashtra,BHUSAWAL,5.6,7.68,3.812,0.601,1.765,153.018,Safe
+1505,Jalgaon,Maharashtra,BHUSAWAL,5.8,7.12,22.328,0.836,16.819,426.949,Unsafe
+1506,Jalgaon,Maharashtra,BHUSAWAL,5.6,7.39,7.312,0.162,112.775,284.813,Unsafe
+1507,Jalgaon,Maharashtra,BHUSAWAL,7.3,7.5,14.108,0.448,72.081,250.267,Unsafe
+1508,Jalgaon,Maharashtra,BHUSAWAL,5.7,7.6,3.685,0.169,14.561,171.27,Safe
+1509,Jalgaon,Maharashtra,BHUSAWAL,5.9,7.7,0.181,0.752,6.365,27.899,Safe
+1510,Jalgaon,Maharashtra,BHUSAWAL,6.1,7.7,2.407,0.974,48.595,169.949,Safe
+1511,Nandurbar,Maharashtra,NANDURBAR,5.8,8.2,6.21,0.944,11.933,58.598,Safe
+1512,Nandurbar,Maharashtra,SHAHADE,6.0,7.94,8.725,2.205,22.094,39.957,Unsafe
+1513,Nandurbar,Maharashtra,SHAHADE,5.5,7.26,22.786,0.419,41.718,119.557,Unsafe
+1514,Nandurbar,Maharashtra,SHAHADE,5.7,7.79,9.784,0.756,45.424,86.193,Safe
+1515,Nandurbar,Maharashtra,SHAHADE,6.2,7.09,3.786,2.967,40.778,132.997,Unsafe
+1516,Nandurbar,Maharashtra,SHAHADE,6.0,7.2,6.616,0.931,45.222,118.44,Safe
+1517,Nandurbar,Maharashtra,SHAHADE,5.5,8.2,11.28,0.158,28.203,709.333,Unsafe
+1518,Nandurbar,Maharashtra,SHAHADE,5.6,8.0,5.239,0.175,8.921,504.421,Unsafe
+1519,Nandurbar,Maharashtra,SHAHADE,6.3,7.6,5.213,0.58,40.736,207.376,Safe
+1520,Nandurbar,Maharashtra,SHAHADE,6.2,7.6,8.883,0.379,12.365,209.271,Safe
+1521,Nandurbar,Maharashtra,SHAHADE,6.3,7.7,23.576,0.732,43.37,216.798,Unsafe
+1522,Thane,Maharashtra,THANE,3.6,7.0,6.499,0.309,21.299,293.896,Safe
+1523,Thane,Maharashtra,THANE,3.8,7.5,9.27,0.893,32.295,44.632,Safe
+1524,Thane,Maharashtra,THANE,3.8,7.2,5.102,0.682,3.582,259.033,Safe
+1525,Thane,Maharashtra,THANE,3.8,7.3,15.307,0.625,23.706,291.521,Unsafe
+1526,Thane,Maharashtra,THANE,4.5,7.4,0.238,0.482,41.747,3.097,Safe
+1527,Thane,Maharashtra,THANE,4.2,7.4,1.941,0.475,38.066,290.083,Safe
+1528,Thane,Maharashtra,THANE,3.7,7.1,1.734,0.491,11.728,75.243,Safe
+1529,Thane,Maharashtra,THANE,7.2,7.2,6.674,0.858,13.507,22.497,Safe
+1530,Thane,Maharashtra,THANE,7.2,7.5,4.311,0.754,47.886,249.404,Safe
+1531,Thane,Maharashtra,THANE,5.8,7.5,0.433,2.507,7.88,891.507,Unsafe
+1532,Thane,Maharashtra,THANE,5.0,7.4,3.694,0.37,1.057,198.732,Safe
+1533,Thane,Maharashtra,THANE,5.6,7.5,9.216,0.176,27.525,245.55,Safe
+1534,Jalgaon,Maharashtra,CHALISGAON,6.0,7.9,7.239,0.922,25.875,511.299,Unsafe
+1535,Jalgaon,Maharashtra,CHALISGAON,5.8,7.6,7.784,2.158,109.526,153.333,Unsafe
+1536,Jalgaon,Maharashtra,CHALISGAON,5.6,7.6,12.443,0.642,62.36,153.704,Unsafe
+1537,Chandrapur,Maharashtra,CHANDRAPUR,,8.6,3.617,0.744,23.908,145.122,Safe
+1538,Chandrapur,Maharashtra,CHANDRAPUR,,7.7,14.292,0.321,107.958,239.086,Unsafe
+1539,Thane,Maharashtra,Ambarnath,7.2,7.8,11.943,0.848,81.077,58.483,Unsafe
+1540,Thane,Maharashtra,Ambarnath,7.2,6.9,9.062,0.815,14.41,164.884,Safe
+1541,Thane,Maharashtra,Ambarnath,6.9,7.6,9.614,0.965,19.041,230.644,Safe
+1542,Thane,Maharashtra,Ambarnath,7.1,7.6,12.894,2.938,33.185,106.21,Unsafe
+1543,Thane,Maharashtra,Ambarnath,6.7,7.3,17.815,0.068,40.058,150.199,Unsafe
+1544,Thane,Maharashtra,Ambarnath,7.4,7.2,5.275,0.094,45.685,221.304,Safe
+1545,Thane,Maharashtra,Ambarnath,7.5,8.5,7.132,0.833,22.941,142.854,Safe
+1546,Thane,Maharashtra,Ambarnath,7.0,6.8,0.516,0.089,32.917,183.481,Safe
+1547,Thane,Maharashtra,Ambarnath,7.3,7.7,24.158,1.532,17.696,276.84,Unsafe
+1548,Thane,Maharashtra,Ambarnath,7.4,8.2,7.392,2.405,16.888,263.249,Unsafe
+1549,Thane,Maharashtra,Ambarnath,7.2,8.1,7.73,0.23,0.937,95.635,Safe
+1550,Thane,Maharashtra,Ambarnath,7.0,8.5,4.386,0.559,98.303,675.988,Unsafe
+1551,Thane,Maharashtra,KALYAN,7.4,7.8,11.49,2.929,26.861,53.694,Unsafe
+1552,Thane,Maharashtra,KALYAN,7.2,7.0,9.359,0.501,45.418,251.406,Safe
+1553,Thane,Maharashtra,KALYAN,6.8,7.9,2.534,1.922,43.53,103.642,Unsafe
+1554,Thane,Maharashtra,KALYAN,6.6,7.7,0.826,0.778,37.402,235.426,Safe
+1555,Thane,Maharashtra,KALYAN,7.1,6.7,8.326,0.898,29.271,150.558,Safe
+1556,Thane,Maharashtra,KALYAN,7.4,7.0,1.177,0.634,21.656,36.252,Safe
+1557,Thane,Maharashtra,KALYAN,7.2,7.9,6.109,1.469,65.111,124.605,Unsafe
+1558,Thane,Maharashtra,KALYAN,7.0,7.1,18.838,0.738,39.918,218.876,Unsafe
+1559,Thane,Maharashtra,KALYAN,7.2,7.3,16.882,0.174,11.219,893.597,Unsafe
+1560,Thane,Maharashtra,KALYAN,7.5,8.0,5.41,0.59,26.771,245.317,Safe
+1561,Thane,Maharashtra,KALYAN,7.2,7.8,3.65,0.251,8.606,293.912,Safe
+1562,Thane,Maharashtra,KALYAN,7.2,8.2,26.873,0.593,6.512,73.248,Unsafe
+1563,Thane,Maharashtra,THANE,3.6,7.4,7.623,0.126,18.245,287.567,Safe
+1564,Thane,Maharashtra,THANE,3.7,7.5,1.181,0.531,21.472,10.758,Safe
+1565,Thane,Maharashtra,THANE,4.1,7.3,6.075,0.975,2.561,235.464,Safe
+1566,Thane,Maharashtra,THANE,3.8,7.7,1.054,0.44,13.147,34.06,Safe
+1567,Thane,Maharashtra,THANE,4.1,7.3,11.493,0.72,31.031,201.529,Unsafe
+1568,Thane,Maharashtra,THANE,4.0,7.3,0.863,0.459,23.348,174.742,Safe
+1569,Thane,Maharashtra,THANE,3.8,7.2,7.265,0.549,60.568,533.476,Unsafe
+1570,Thane,Maharashtra,THANE,6.5,7.2,8.88,0.629,30.584,50.96,Safe
+1571,Thane,Maharashtra,THANE,7.3,7.4,20.522,0.457,15.644,140.536,Unsafe
+1572,Thane,Maharashtra,THANE,2.5,7.2,8.58,1.862,133.116,248.416,Unsafe
+1573,Thane,Maharashtra,THANE,5.8,7.4,2.181,1.383,11.729,458.786,Unsafe
+1574,Thane,Maharashtra,THANE,5.8,7.5,1.309,2.338,27.848,60.087,Unsafe
+1575,Thane,Maharashtra,THANE,3.4,7.3,4.996,0.462,21.855,109.12,Safe
+1576,Thane,Maharashtra,THANE,3.6,7.6,1.518,0.078,144.231,222.093,Unsafe
+1577,Thane,Maharashtra,THANE,4.2,7.4,6.544,0.197,21.639,46.961,Safe
+1578,Thane,Maharashtra,THANE,3.9,7.5,9.518,0.482,36.471,181.402,Safe
+1579,Thane,Maharashtra,THANE,3.9,7.3,5.277,0.142,2.275,72.105,Safe
+1580,Thane,Maharashtra,THANE,3.9,7.5,9.581,1.192,80.448,134.525,Unsafe
+1581,Thane,Maharashtra,THANE,3.9,7.2,3.218,2.23,48.876,854.599,Unsafe
+1582,Thane,Maharashtra,THANE,7.3,7.2,1.313,0.821,40.717,66.766,Safe
+1583,Thane,Maharashtra,THANE,7.3,7.5,7.188,0.691,39.576,143.002,Safe
+1584,Thane,Maharashtra,THANE,6.1,7.5,8.039,0.178,2.154,532.409,Unsafe
+1585,Thane,Maharashtra,THANE,5.1,7.5,7.22,0.166,53.828,158.323,Unsafe
+1586,Thane,Maharashtra,THANE,5.8,7.5,0.63,0.343,46.918,78.939,Safe
+1587,Thane,Maharashtra,THANE,4.1,7.3,10.524,0.068,62.17,38.685,Unsafe
+1588,Thane,Maharashtra,THANE,3.8,7.4,2.36,0.452,37.89,165.61,Safe
+1589,Thane,Maharashtra,THANE,3.8,7.2,6.345,1.608,45.087,25.804,Unsafe
+1590,Thane,Maharashtra,THANE,3.7,7.4,9.077,0.022,22.085,217.523,Safe
+1591,Thane,Maharashtra,THANE,4.3,7.5,8.755,0.883,19.725,198.86,Safe
+1592,Thane,Maharashtra,THANE,3.8,7.4,5.126,0.29,28.207,233.248,Safe
+1593,Thane,Maharashtra,THANE,4.6,7.0,13.505,0.478,46.112,274.592,Unsafe
+1594,Thane,Maharashtra,THANE,7.3,7.3,1.601,0.678,26.374,228.659,Safe
+1595,Thane,Maharashtra,THANE,6.9,7.4,22.217,0.802,28.073,234.711,Unsafe
+1596,Thane,Maharashtra,THANE,5.8,7.5,3.729,0.806,17.874,271.828,Safe
+1597,Thane,Maharashtra,THANE,5.1,7.3,7.579,0.746,28.087,222.133,Safe
+1598,Thane,Maharashtra,THANE,5.6,7.4,2.986,0.764,37.046,108.506,Safe
+1599,Thane,Maharashtra,KALYAN,3.9,7.2,5.315,0.506,27.603,285.77,Safe
+1600,Thane,Maharashtra,KALYAN,2.7,7.2,19.929,0.769,23.546,878.566,Unsafe
+1601,Thane,Maharashtra,KALYAN,4.0,7.3,7.72,0.821,105.671,268.072,Unsafe
+1602,Thane,Maharashtra,KALYAN,4.3,7.3,7.759,1.651,32.966,42.346,Unsafe
+1603,Thane,Maharashtra,KALYAN,4.4,7.4,8.339,0.613,129.525,256.747,Unsafe
+1604,Thane,Maharashtra,KALYAN,4.6,7.2,27.098,0.935,7.173,698.815,Unsafe
+1605,Thane,Maharashtra,KALYAN,5.4,7.2,8.013,0.702,4.722,158.978,Safe
+1606,Thane,Maharashtra,KALYAN,4.6,7.1,4.659,0.87,8.576,348.332,Unsafe
+1607,Thane,Maharashtra,KALYAN,6.9,7.1,5.54,0.849,34.36,175.782,Safe
+1608,Thane,Maharashtra,KALYAN,5.7,7.5,8.811,0.264,21.501,41.073,Safe
+1609,Thane,Maharashtra,KALYAN,4.5,6.9,3.164,0.881,8.813,128.483,Safe
+1610,Thane,Maharashtra,KALYAN,6.8,7.1,28.468,1.911,26.757,61.339,Unsafe
+1611,Thane,Maharashtra,THANE,3.6,7.4,3.029,0.098,20.673,243.794,Safe
+1612,Thane,Maharashtra,THANE,3.7,7.5,0.584,0.835,35.204,91.332,Safe
+1613,Thane,Maharashtra,THANE,4.1,7.8,17.066,0.286,64.042,216.673,Unsafe
+1614,Thane,Maharashtra,THANE,3.5,7.8,29.705,1.322,21.443,277.373,Unsafe
+1615,Thane,Maharashtra,THANE,3.5,7.5,8.303,0.546,83.84,103.502,Unsafe
+1616,Thane,Maharashtra,THANE,3.7,7.6,2.755,0.116,17.546,10.769,Safe
+1617,Thane,Maharashtra,THANE,3.7,7.7,8.821,0.842,132.217,401.049,Unsafe
+1618,Thane,Maharashtra,THANE,4.2,7.3,0.303,0.294,32.086,209.678,Safe
+1619,Thane,Maharashtra,THANE,7.2,7.5,4.945,0.849,98.559,219.499,Unsafe
+1620,Thane,Maharashtra,THANE,5.4,7.6,3.298,0.911,20.286,79.928,Safe
+1621,Thane,Maharashtra,THANE,5.2,7.4,4.385,2.439,116.297,91.542,Unsafe
+1622,Thane,Maharashtra,THANE,5.0,7.8,19.881,0.832,91.67,171.394,Unsafe
+1623,Thane,Maharashtra,KALYAN,7.4,7.6,8.492,2.017,111.698,234.609,Unsafe
+1624,Thane,Maharashtra,KALYAN,6.9,6.6,3.58,1.893,28.631,15.027,Unsafe
+1625,Thane,Maharashtra,KALYAN,6.8,7.9,1.266,2.872,12.95,250.327,Unsafe
+1626,Thane,Maharashtra,KALYAN,7.0,7.6,7.085,0.504,47.508,160.917,Safe
+1627,Thane,Maharashtra,KALYAN,6.8,7.0,4.03,0.875,35.893,10.712,Safe
+1628,Thane,Maharashtra,KALYAN,7.2,7.1,4.091,0.015,2.116,47.301,Safe
+1629,Thane,Maharashtra,KALYAN,7.6,7.9,5.817,0.114,21.354,154.965,Safe
+1630,Thane,Maharashtra,KALYAN,7.2,7.2,0.173,2.526,80.125,292.477,Unsafe
+1631,Thane,Maharashtra,KALYAN,7.4,7.6,5.193,2.727,41.698,143.409,Unsafe
+1632,Thane,Maharashtra,KALYAN,7.5,8.1,4.874,1.832,9.855,223.449,Unsafe
+1633,Thane,Maharashtra,KALYAN,7.0,8.1,3.036,0.554,77.627,210.701,Unsafe
+1634,Thane,Maharashtra,KALYAN,7.2,7.9,12.138,0.552,34.026,9.35,Unsafe
+1635,Satara,Maharashtra,SATARA,5.8,8.4,6.477,1.492,72.406,45.784,Unsafe
+1636,Satara,Maharashtra,SATARA,5.7,8.0,4.099,0.012,24.157,49.71,Safe
+1637,Satara,Maharashtra,SATARA,5.2,7.3,6.408,0.901,12.803,259.613,Safe
+1638,Satara,Maharashtra,SATARA,6.0,8.0,7.904,0.71,13.003,19.961,Safe
+1639,Satara,Maharashtra,SATARA,5.1,8.2,5.277,0.251,79.144,685.012,Unsafe
+1640,Satara,Maharashtra,SATARA,5.6,7.7,3.992,2.488,7.494,528.387,Unsafe
+1641,Satara,Maharashtra,SATARA,5.8,8.0,4.689,0.889,8.731,253.287,Safe
+1642,Satara,Maharashtra,SATARA,5.7,7.98,2.371,0.247,26.738,118.168,Safe
+1643,Satara,Maharashtra,SATARA,5.4,8.1,3.111,1.19,144.755,273.131,Unsafe
+1644,Satara,Maharashtra,SATARA,6.7,8.2,2.101,0.143,35.525,139.538,Safe
+1645,Satara,Maharashtra,SATARA,5.6,7.8,0.101,0.501,32.66,167.696,Safe
+1646,Satara,Maharashtra,SATARA,5.2,8.1,1.984,0.384,10.633,185.897,Safe
+1647,Thane,Maharashtra,THANE,3.8,7.9,18.48,0.192,99.946,100.589,Unsafe
+1648,Thane,Maharashtra,THANE,3.9,8.1,7.264,0.285,23.918,164.293,Safe
+1649,Thane,Maharashtra,THANE,3.8,7.9,5.288,0.226,38.502,1.885,Safe
+1650,Thane,Maharashtra,THANE,3.5,8.0,13.724,0.43,34.589,245.941,Unsafe
+1651,Thane,Maharashtra,THANE,3.6,7.9,13.612,0.572,44.675,879.086,Unsafe
+1652,Thane,Maharashtra,THANE,4.1,7.8,12.756,0.791,9.818,54.747,Unsafe
+1653,Thane,Maharashtra,THANE,3.9,8.4,4.446,0.8,56.981,755.751,Unsafe
+1654,Thane,Maharashtra,THANE,4.6,8.4,5.253,0.09,10.366,240.216,Safe
+1655,Thane,Maharashtra,THANE,4.0,7.8,1.164,0.425,67.28,2.195,Unsafe
+1656,Thane,Maharashtra,THANE,4.6,7.9,19.307,0.435,27.636,137.137,Unsafe
+1657,Thane,Maharashtra,THANE,5.2,7.7,9.219,0.543,36.625,179.481,Safe
+1658,Thane,Maharashtra,THANE,5.0,7.8,7.052,0.696,27.026,154.058,Safe
+1659,Thane,Maharashtra,VADA,7.3,8.2,9.1,0.416,45.908,15.403,Safe
+1660,Thane,Maharashtra,VADA,7.5,7.7,9.145,2.069,141.633,185.072,Unsafe
+1661,Thane,Maharashtra,VADA,7.3,7.6,7.425,0.147,37.124,243.825,Safe
+1662,Thane,Maharashtra,VADA,7.4,7.7,5.172,0.437,25.392,791.366,Unsafe
+1663,Thane,Maharashtra,VADA,7.0,8.5,4.324,2.313,27.07,272.333,Unsafe
+1664,Thane,Maharashtra,VADA,6.8,7.9,3.023,0.742,26.705,246.167,Safe
+1665,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.2,7.4,6.258,0.01,3.937,142.182,Safe
+1666,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.6,7.6,4.432,2.995,23.097,29.686,Unsafe
+1667,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,6.9,9.478,0.447,1.191,72.455,Safe
+1668,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.7,10.664,2.795,25.189,27.528,Unsafe
+1669,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.0,7.7,5.061,0.721,27.675,120.604,Safe
+1670,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.9,6.8,7.686,0.482,135.783,181.587,Unsafe
+1671,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.0,7.6,6.907,0.837,29.606,187.622,Safe
+1672,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.4,7.8,12.882,1.282,39.481,32.233,Unsafe
+1673,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.0,7.6,18.209,0.654,22.931,516.836,Unsafe
+1674,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),7.5,7.3,1.813,1.076,33.127,732.228,Unsafe
+1675,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.2,7.2,21.304,0.977,44.17,86.283,Unsafe
+1676,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.0,7.8,7.194,0.178,31.384,222.507,Safe
+1677,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.9,7.4,4.449,0.893,4.267,136.529,Safe
+1678,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.5,0.344,1.728,17.566,779.169,Unsafe
+1679,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.6,7.3,5.795,1.157,27.006,376.764,Unsafe
+1680,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.6,7.3,0.157,0.506,37.415,292.446,Safe
+1681,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),7.0,7.9,2.809,0.525,25.618,287.22,Safe
+1682,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.7,6.9,2.595,0.056,43.137,284.685,Safe
+1683,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),3.8,7.5,8.737,2.278,31.23,284.109,Unsafe
+1684,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.6,7.2,15.103,0.592,34.183,29.359,Unsafe
+1685,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),4.0,7.3,7.142,0.148,8.977,172.211,Safe
+1686,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),6.3,8.1,1.566,0.942,140.701,762.743,Unsafe
+1687,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.4,7.3,29.383,0.837,28.843,207.505,Unsafe
+1688,Mumbai Suburban,Maharashtra,MUMBAI (SUBURBAN),5.6,7.4,9.595,0.965,5.435,178.99,Safe
+1689,Ratnagiri,Maharashtra,CHIPLUN,7.4,7.6,17.359,1.449,17.026,95.415,Unsafe
+1690,Ratnagiri,Maharashtra,CHIPLUN,6.6,7.2,5.525,0.21,38.568,268.781,Safe
+1691,Ratnagiri,Maharashtra,CHIPLUN,7.0,7.8,11.748,2.756,17.585,232.204,Unsafe
+1692,Ratnagiri,Maharashtra,CHIPLUN,7.2,7.8,3.159,0.697,13.997,290.859,Safe
+1693,Ratnagiri,Maharashtra,CHIPLUN,7.2,7.6,0.558,0.521,38.418,196.334,Safe
+1694,Ratnagiri,Maharashtra,CHIPLUN,6.9,7.2,7.756,0.651,36.59,271.495,Safe
+1695,Ratnagiri,Maharashtra,CHIPLUN,7.2,7.1,7.093,0.775,16.239,488.715,Unsafe
+1696,Ratnagiri,Maharashtra,CHIPLUN,7.1,6.9,4.56,0.357,27.539,149.389,Safe
+1697,Ratnagiri,Maharashtra,CHIPLUN,6.7,7.2,2.189,2.992,46.434,10.782,Unsafe
+1698,Ratnagiri,Maharashtra,CHIPLUN,6.2,6.6,5.301,0.264,15.416,61.065,Safe
+1699,Ratnagiri,Maharashtra,CHIPLUN,7.0,7.4,6.621,0.632,4.526,241.492,Safe
+1700,Ratnagiri,Maharashtra,CHIPLUN,7.3,7.4,7.184,0.243,28.536,177.875,Safe
+1701,Ratnagiri,Maharashtra,CHIPLUN,7.3,7.6,19.18,1.213,23.628,76.451,Unsafe
+1702,Ratnagiri,Maharashtra,CHIPLUN,6.8,7.7,2.079,0.038,18.125,244.79,Safe
+1703,Ratnagiri,Maharashtra,CHIPLUN,6.8,7.6,8.054,0.858,40.039,109.284,Safe
+1704,Ratnagiri,Maharashtra,CHIPLUN,7.0,7.6,6.862,0.836,40.849,34.945,Safe
+1705,Ratnagiri,Maharashtra,CHIPLUN,6.5,7.4,6.553,0.476,27.525,155.98,Safe
+1706,Ratnagiri,Maharashtra,CHIPLUN,7.1,7.1,8.186,0.664,129.342,185.442,Unsafe
+1707,Ratnagiri,Maharashtra,CHIPLUN,7.0,7.0,9.725,0.367,22.177,90.222,Safe
+1708,Ratnagiri,Maharashtra,CHIPLUN,7.2,7.0,7.618,2.87,26.771,286.879,Unsafe
+1709,Ratnagiri,Maharashtra,CHIPLUN,6.5,7.2,8.459,0.718,37.148,41.685,Safe
+1710,Ratnagiri,Maharashtra,CHIPLUN,6.6,7.1,2.413,0.687,1.747,211.402,Safe
+1711,Ratnagiri,Maharashtra,CHIPLUN,7.3,7.6,4.984,0.906,40.162,55.283,Safe
+1712,Ratnagiri,Maharashtra,CHIPLUN,7.3,7.8,13.057,1.354,27.692,241.611,Unsafe
+1713,Ratnagiri,Maharashtra,CHIPLUN,7.4,7.5,0.655,0.764,17.021,263.356,Safe
+1714,Ratnagiri,Maharashtra,CHIPLUN,6.8,7.5,4.813,0.024,13.332,244.956,Safe
+1715,Ratnagiri,Maharashtra,CHIPLUN,6.8,7.4,6.697,0.798,35.129,119.118,Safe
+1716,Ratnagiri,Maharashtra,CHIPLUN,7.8,8.1,0.153,0.825,39.436,139.024,Safe
+1717,Ratnagiri,Maharashtra,CHIPLUN,7.3,7.8,11.481,0.382,58.076,67.665,Unsafe
+1718,Ratnagiri,Maharashtra,CHIPLUN,7.0,7.3,2.715,0.387,11.563,277.789,Safe
+1719,Ratnagiri,Maharashtra,CHIPLUN,7.0,7.2,19.009,1.74,43.168,166.781,Unsafe
+1720,Ratnagiri,Maharashtra,CHIPLUN,7.3,6.8,6.726,2.101,67.236,53.708,Unsafe
+1721,Ratnagiri,Maharashtra,CHIPLUN,6.7,7.3,6.937,1.948,101.617,224.065,Unsafe
+1722,Ratnagiri,Maharashtra,CHIPLUN,6.3,6.7,2.195,0.797,112.546,214.858,Unsafe
+1723,Ratnagiri,Maharashtra,CHIPLUN,7.3,7.4,22.306,0.133,39.229,226.492,Unsafe
+1724,Ratnagiri,Maharashtra,CHIPLUN,7.2,7.3,2.609,0.191,94.804,74.19,Unsafe
+1725,Pune,Maharashtra,SHIRUR,6.3,8.1,4.592,0.583,45.538,79.168,Safe
+1726,Pune,Maharashtra,SHIRUR,4.8,7.9,6.563,2.82,146.129,264.202,Unsafe
+1727,Satara,Maharashtra,MAHABALESHWAR,4.9,8.4,2.134,0.467,22.897,14.713,Safe
+1728,Satara,Maharashtra,MAHABALESHWAR,6.2,7.8,6.098,0.176,3.738,45.526,Safe
+1729,Satara,Maharashtra,MAHABALESHWAR,5.6,7.6,2.125,0.903,11.705,286.307,Safe
+1730,Satara,Maharashtra,MAHABALESHWAR,5.7,8.0,2.393,0.521,3.851,190.151,Safe
+1731,Satara,Maharashtra,MAHABALESHWAR,6.0,8.2,4.079,0.632,38.806,271.371,Safe
+1732,Satara,Maharashtra,MAHABALESHWAR,5.5,7.9,25.055,0.069,4.22,497.088,Unsafe
+1733,Satara,Maharashtra,MAHABALESHWAR,5.9,8.22,11.877,0.358,19.091,157.618,Unsafe
+1734,Satara,Maharashtra,MAHABALESHWAR,6.0,8.04,1.938,0.512,31.777,245.829,Safe
+1735,Satara,Maharashtra,MAHABALESHWAR,6.3,7.4,4.19,0.539,44.958,145.404,Safe
+1736,Satara,Maharashtra,MAHABALESHWAR,6.5,7.3,5.274,0.831,113.584,509.35,Unsafe
+1737,Satara,Maharashtra,MAHABALESHWAR,6.0,7.3,7.47,0.217,14.728,79.403,Safe
+1738,Satara,Maharashtra,MAHABALESHWAR,5.2,7.2,6.316,0.303,1.395,158.334,Safe
+1739,Satara,Maharashtra,SATARA,5.8,8.1,7.818,0.866,42.194,263.552,Safe
+1740,Satara,Maharashtra,SATARA,5.7,7.9,0.858,2.97,9.78,77.015,Unsafe
+1741,Satara,Maharashtra,SATARA,5.3,7.0,5.968,0.042,36.108,170.702,Safe
+1742,Satara,Maharashtra,SATARA,5.3,7.7,0.958,0.365,32.189,847.592,Unsafe
+1743,Satara,Maharashtra,SATARA,5.8,8.2,2.843,2.125,35.678,53.841,Unsafe
+1744,Satara,Maharashtra,SATARA,5.8,7.8,9.342,0.609,3.761,30.77,Safe
+1745,Satara,Maharashtra,SATARA,5.7,7.99,9.358,0.61,38.617,182.159,Safe
+1746,Satara,Maharashtra,SATARA,5.6,8.07,6.147,0.275,34.772,284.432,Safe
+1747,Satara,Maharashtra,SATARA,5.7,7.6,5.979,0.662,46.374,209.038,Safe
+1748,Satara,Maharashtra,SATARA,6.1,7.9,28.677,0.047,95.885,231.603,Unsafe
+1749,Satara,Maharashtra,SATARA,5.7,7.8,4.552,0.612,39.169,278.835,Safe
+1750,Satara,Maharashtra,SATARA,5.3,7.9,2.662,0.099,37.246,41.14,Safe
+1751,Satara,Maharashtra,SATARA,6.2,8.3,29.709,0.904,14.818,80.844,Unsafe
+1752,Satara,Maharashtra,SATARA,5.9,8.0,4.207,0.735,44.007,282.869,Safe
+1753,Satara,Maharashtra,SATARA,5.6,7.2,0.981,0.151,23.343,214.161,Safe
+1754,Satara,Maharashtra,SATARA,5.6,7.9,8.589,2.184,11.099,347.595,Unsafe
+1755,Satara,Maharashtra,SATARA,6.2,8.4,22.029,1.162,20.817,206.873,Unsafe
+1756,Satara,Maharashtra,SATARA,6.2,7.8,7.326,0.625,32.933,99.991,Safe
+1757,Satara,Maharashtra,SATARA,6.4,7.96,5.075,1.63,42.925,137.604,Unsafe
+1758,Satara,Maharashtra,SATARA,5.8,8.18,18.791,0.227,35.507,56.61,Unsafe
+1759,Satara,Maharashtra,SATARA,6.4,7.9,8.68,0.494,137.67,14.119,Unsafe
+1760,Satara,Maharashtra,SATARA,6.8,8.1,11.429,2.794,42.314,112.366,Unsafe
+1761,Satara,Maharashtra,SATARA,6.2,7.8,0.941,0.728,30.158,82.291,Safe
+1762,Satara,Maharashtra,SATARA,6.2,8.1,7.643,0.484,33.739,177.427,Safe
+1763,Jalgaon,Maharashtra,JALGAON,5.5,7.25,2.071,1.27,39.196,188.188,Unsafe
+1764,Jalgaon,Maharashtra,JALGAON,5.8,7.6,5.215,0.227,113.38,49.927,Unsafe
+1765,Jalgaon,Maharashtra,JALGAON,5.9,7.69,5.293,0.934,22.121,111.929,Safe
+1766,Jalgaon,Maharashtra,JALGAON,5.9,7.16,1.412,0.158,23.4,381.293,Unsafe
+1767,Jalgaon,Maharashtra,JALGAON,7.4,7.6,8.847,0.828,24.657,23.891,Safe
+1768,Jalgaon,Maharashtra,JALGAON,6.1,7.6,9.227,0.258,47.107,99.488,Safe
+1769,Jalgaon,Maharashtra,JALGAON,5.6,7.7,0.116,0.294,44.865,99.929,Safe
+1770,Jalgaon,Maharashtra,JALGAON,5.9,7.7,2.882,0.653,33.315,833.23,Unsafe
+1771,Chandrapur,Maharashtra,GONDPIPRI,7.0,8.2,7.203,0.66,32.968,249.01,Safe
+1772,Chandrapur,Maharashtra,GONDPIPRI,7.1,8.0,2.823,0.964,22.179,245.886,Safe
+1773,Chandrapur,Maharashtra,GONDPIPRI,7.0,7.0,7.48,0.623,42.985,75.834,Safe
+1774,Chandrapur,Maharashtra,GONDPIPRI,6.6,8.7,8.292,0.798,95.073,411.472,Unsafe
+1775,Chandrapur,Maharashtra,GONDPIPRI,6.4,8.0,2.898,0.28,38.716,242.563,Safe
+1776,Chandrapur,Maharashtra,GONDPIPRI,7.0,7.4,24.902,1.29,44.178,107.879,Unsafe
+1777,Chandrapur,Maharashtra,GONDPIPRI,6.8,8.57,3.826,0.263,18.552,289.967,Safe
+1778,Chandrapur,Maharashtra,GONDPIPRI,6.1,7.6,3.882,0.873,31.462,136.175,Safe
+1779,Chandrapur,Maharashtra,GONDPIPRI,6.4,7.8,3.056,0.519,39.684,272.83,Safe
+1780,Chandrapur,Maharashtra,GONDPIPRI,6.0,7.7,1.649,0.808,67.558,591.229,Unsafe
+1781,Chandrapur,Maharashtra,GONDPIPRI,5.7,7.3,5.616,2.201,106.793,247.413,Unsafe
+1782,Chandrapur,Maharashtra,GONDPIPRI,7.0,8.3,1.351,0.5,47.846,138.849,Safe
+1783,Chandrapur,Maharashtra,GONDPIPRI,3.6,8.0,6.869,0.014,134.697,152.7,Unsafe
+1784,Chandrapur,Maharashtra,GONDPIPRI,6.9,8.3,8.699,1.603,22.908,103.605,Unsafe
+1785,Chandrapur,Maharashtra,GONDPIPRI,6.7,8.0,3.772,0.456,6.3,201.529,Safe
+1786,Chandrapur,Maharashtra,GONDPIPRI,6.8,7.8,8.764,1.801,33.439,47.863,Unsafe
+1787,Chandrapur,Maharashtra,GONDPIPRI,6.5,8.2,7.11,0.555,19.895,234.101,Safe
+1788,Chandrapur,Maharashtra,GONDPIPRI,6.7,8.2,9.308,0.953,108.128,529.625,Unsafe
+1789,Chandrapur,Maharashtra,GONDPIPRI,6.6,8.48,8.592,0.184,81.854,281.509,Unsafe
+1790,Chandrapur,Maharashtra,GONDPIPRI,6.7,8.1,8.158,0.588,32.633,158.125,Safe
+1791,Chandrapur,Maharashtra,GONDPIPRI,5.3,7.7,4.153,0.545,110.526,128.538,Unsafe
+1792,Chandrapur,Maharashtra,GONDPIPRI,6.0,8.2,1.989,0.42,37.99,246.972,Safe
+1793,Chandrapur,Maharashtra,GONDPIPRI,5.8,8.1,1.084,0.143,33.966,262.781,Safe
+1794,Bhandara,Maharashtra,TUMSAR,6.9,8.4,8.497,0.09,84.664,346.192,Unsafe
+1795,Chandrapur,Maharashtra,BRAHMAPURI,7.4,8.2,27.316,0.276,41.831,465.846,Unsafe
+1796,Chandrapur,Maharashtra,BRAHMAPURI,7.4,8.2,8.344,0.786,112.441,12.534,Unsafe
+1797,Chandrapur,Maharashtra,BRAHMAPURI,7.0,8.4,6.986,0.277,32.971,279.849,Safe
+1798,Chandrapur,Maharashtra,BRAHMAPURI,7.5,8.9,5.274,0.352,41.071,73.892,Safe
+1799,Chandrapur,Maharashtra,BRAHMAPURI,7.2,8.2,2.198,2.064,11.112,142.939,Unsafe
+1800,Chandrapur,Maharashtra,BRAHMAPURI,7.1,8.3,3.85,0.215,42.217,8.754,Safe
+1801,Chandrapur,Maharashtra,BRAHMAPURI,6.9,8.2,2.748,0.226,147.571,174.216,Unsafe
+1802,Chandrapur,Maharashtra,BRAHMAPURI,6.8,8.22,8.878,0.53,23.416,98.65,Safe
+1803,Chandrapur,Maharashtra,BRAHMAPURI,6.8,8.0,6.393,0.259,11.104,482.931,Unsafe
+1804,Chandrapur,Maharashtra,BRAHMAPURI,5.0,7.8,5.704,0.847,12.233,255.774,Safe
+1805,Chandrapur,Maharashtra,BRAHMAPURI,6.2,8.3,1.337,2.101,30.639,771.436,Unsafe
+1806,Chandrapur,Maharashtra,BRAHMAPURI,6.4,8.7,3.356,0.272,34.655,6.786,Safe
+1807,Bhandara,Maharashtra,TUMSAR,7.5,8.2,6.503,0.532,43.088,55.001,Safe
+1808,Bhandara,Maharashtra,TUMSAR,7.4,8.3,7.928,0.45,0.515,280.214,Safe
+1809,Bhandara,Maharashtra,TUMSAR,7.5,8.0,6.941,0.4,38.834,234.847,Safe
+1810,Bhandara,Maharashtra,TUMSAR,7.5,9.0,1.582,0.405,43.025,872.263,Unsafe
+1811,Bhandara,Maharashtra,TUMSAR,7.2,8.4,1.764,1.057,96.102,128.396,Unsafe
+1812,Bhandara,Maharashtra,TUMSAR,7.3,8.6,14.299,0.291,14.866,369.332,Unsafe
+1813,Bhandara,Maharashtra,TUMSAR,7.1,8.16,4.81,0.482,10.259,223.669,Safe
+1814,Bhandara,Maharashtra,TUMSAR,6.9,8.26,4.616,2.892,45.505,581.243,Unsafe
+1815,Bhandara,Maharashtra,TUMSAR,6.8,8.0,8.656,1.487,9.177,538.769,Unsafe
+1816,Bhandara,Maharashtra,TUMSAR,6.3,8.1,0.303,0.785,35.807,5.205,Safe
+1817,Bhandara,Maharashtra,TUMSAR,6.7,8.4,20.41,0.914,15.309,265.111,Unsafe
+1818,Bhandara,Maharashtra,TUMSAR,5.7,8.1,5.864,0.956,18.716,58.97,Safe
+1819,Bhandara,Maharashtra,TUMSAR,7.7,8.4,0.506,0.333,42.577,25.195,Safe
+1820,Bhandara,Maharashtra,TUMSAR,7.9,8.2,15.181,0.653,109.277,187.616,Unsafe
+1821,Bhandara,Maharashtra,TUMSAR,7.9,8.0,0.997,0.77,19.8,262.795,Safe
+1822,Bhandara,Maharashtra,TUMSAR,7.8,8.2,4.209,0.911,1.428,135.146,Safe
+1823,Bhandara,Maharashtra,TUMSAR,7.5,8.2,6.764,0.375,48.221,117.606,Safe
+1824,Bhandara,Maharashtra,TUMSAR,7.8,8.7,7.284,0.026,5.59,158.802,Safe
+1825,Bhandara,Maharashtra,TUMSAR,7.4,8.1,20.54,0.6,95.917,246.187,Unsafe
+1826,Bhandara,Maharashtra,TUMSAR,7.0,8.28,7.038,0.359,43.271,272.082,Safe
+1827,Bhandara,Maharashtra,TUMSAR,6.9,7.9,5.186,0.757,80.813,194.179,Unsafe
+1828,Bhandara,Maharashtra,TUMSAR,6.5,8.1,0.265,0.667,31.027,68.367,Safe
+1829,Bhandara,Maharashtra,TUMSAR,6.7,8.4,0.96,2.829,60.921,10.383,Unsafe
+1830,Bhandara,Maharashtra,TUMSAR,5.9,8.1,4.158,0.791,40.446,59.472,Safe
+1831,Chandrapur,Maharashtra,BRAHMAPURI,7.8,8.5,8.09,0.463,12.829,139.742,Safe
+1832,Chandrapur,Maharashtra,BRAHMAPURI,7.8,8.2,9.224,0.805,13.928,82.131,Safe
+1833,Chandrapur,Maharashtra,BRAHMAPURI,7.2,8.1,1.765,0.02,11.096,119.992,Safe
+1834,Chandrapur,Maharashtra,BRAHMAPURI,7.8,8.4,12.899,0.238,86.672,208.527,Unsafe
+1835,Chandrapur,Maharashtra,BRAHMAPURI,7.6,8.1,17.558,2.896,39.098,20.488,Unsafe
+1836,Chandrapur,Maharashtra,BRAHMAPURI,7.6,8.1,26.626,0.529,5.923,698.141,Unsafe
+1837,Chandrapur,Maharashtra,BRAHMAPURI,7.4,8.1,8.275,0.343,17.702,200.257,Safe
+1838,Chandrapur,Maharashtra,BRAHMAPURI,7.2,8.27,5.784,0.545,16.027,95.528,Safe
+1839,Chandrapur,Maharashtra,BRAHMAPURI,6.9,8.0,3.458,0.021,37.366,73.95,Safe
+1840,Chandrapur,Maharashtra,BRAHMAPURI,5.8,7.8,3.466,2.592,97.141,294.064,Unsafe
+1841,Chandrapur,Maharashtra,BRAHMAPURI,6.7,8.3,6.344,0.035,42.202,184.806,Safe
+1842,Chandrapur,Maharashtra,BRAHMAPURI,6.4,8.7,3.177,2.358,12.868,648.167,Unsafe
+1843,Wardha,Maharashtra,DEOLI,7.0,8.2,24.583,0.603,18.625,106.942,Unsafe
+1844,Wardha,Maharashtra,DEOLI,7.0,8.1,8.759,0.046,36.164,43.053,Safe
+1845,Wardha,Maharashtra,DEOLI,7.0,8.1,9.071,0.45,65.884,528.699,Unsafe
+1846,Wardha,Maharashtra,DEOLI,7.0,8.67,29.745,0.408,32.106,402.895,Unsafe
+1847,Wardha,Maharashtra,DEOLI,6.7,7.8,4.021,0.685,8.667,147.205,Safe
+1848,Wardha,Maharashtra,DEOLI,5.9,8.2,28.244,2.697,12.902,245.732,Unsafe
+1849,Wardha,Maharashtra,DEOLI,6.0,8.4,28.293,0.795,43.627,61.642,Unsafe
+1850,Wardha,Maharashtra,DEOLI,6.2,8.2,3.173,0.29,26.789,185.349,Safe
+1851,Chandrapur,Maharashtra,RAJURA,7.0,8.1,5.588,0.205,47.45,560.411,Unsafe
+1852,Chandrapur,Maharashtra,RAJURA,7.0,8.0,1.866,0.55,9.136,864.512,Unsafe
+1853,Chandrapur,Maharashtra,RAJURA,6.7,7.8,21.519,0.299,30.321,27.555,Unsafe
+1854,Chandrapur,Maharashtra,RAJURA,6.5,8.2,6.134,0.423,6.017,102.769,Safe
+1855,Chandrapur,Maharashtra,RAJURA,6.4,8.4,9.499,0.366,37.825,227.535,Safe
+1856,Chandrapur,Maharashtra,RAJURA,6.4,8.4,8.284,2.531,104.459,140.886,Unsafe
+1857,Chandrapur,Maharashtra,RAJURA,6.6,8.0,6.857,0.346,0.632,125.148,Safe
+1858,Chandrapur,Maharashtra,RAJURA,6.8,8.43,7.09,0.927,25.341,93.112,Safe
+1859,Chandrapur,Maharashtra,RAJURA,5.7,8.1,17.491,0.615,12.567,108.689,Unsafe
+1860,Chandrapur,Maharashtra,RAJURA,6.0,7.9,4.129,0.148,83.491,276.219,Unsafe
+1861,Chandrapur,Maharashtra,RAJURA,6.5,8.3,8.037,0.484,18.738,37.184,Safe
+1862,Chandrapur,Maharashtra,RAJURA,6.0,8.0,0.53,0.489,11.293,819.894,Unsafe
+1863,Yavatmal,Maharashtra,WANI,6.8,8.4,27.184,0.183,41.608,88.036,Unsafe
+1864,Yavatmal,Maharashtra,WANI,6.7,8.4,3.704,0.228,27.662,164.85,Safe
+1865,Yavatmal,Maharashtra,WANI,6.6,7.7,4.658,0.871,16.085,274.173,Safe
+1866,Yavatmal,Maharashtra,WANI,6.9,8.1,5.497,0.6,60.481,120.794,Unsafe
+1867,Yavatmal,Maharashtra,WANI,6.2,8.1,3.249,0.636,14.861,410.89,Unsafe
+1868,Yavatmal,Maharashtra,WANI,6.2,8.1,3.022,0.381,23.51,46.931,Safe
+1869,Yavatmal,Maharashtra,WANI,6.0,8.1,1.355,0.11,41.739,7.749,Safe
+1870,Yavatmal,Maharashtra,WANI,6.4,8.58,2.496,0.509,118.653,118.125,Unsafe
+1871,Yavatmal,Maharashtra,WANI,5.4,7.8,16.842,0.349,111.737,286.492,Unsafe
+1872,Yavatmal,Maharashtra,WANI,5.7,8.1,16.096,0.882,12.393,7.537,Unsafe
+1873,Yavatmal,Maharashtra,WANI,6.0,8.2,9.776,0.855,18.023,801.362,Unsafe
+1874,Yavatmal,Maharashtra,WANI,5.8,8.0,16.532,0.621,13.312,263.8,Unsafe
+1875,Chandrapur,Maharashtra,CHANDRAPUR,6.5,8.2,9.308,2.327,35.317,387.844,Unsafe
+1876,Chandrapur,Maharashtra,CHANDRAPUR,6.7,8.3,3.138,0.328,45.996,66.453,Safe
+1877,Chandrapur,Maharashtra,CHANDRAPUR,6.3,8.08,9.467,0.036,29.258,96.064,Safe
+1878,Chandrapur,Maharashtra,CHANDRAPUR,7.2,8.2,7.948,2.072,38.455,134.805,Unsafe
+1879,Chandrapur,Maharashtra,CHANDRAPUR,7.0,8.6,8.047,0.244,28.152,189.898,Safe
+1880,Chandrapur,Maharashtra,CHANDRAPUR,7.0,8.3,4.399,0.894,13.261,231.445,Safe
+1881,Chandrapur,Maharashtra,CHANDRAPUR,6.7,8.1,8.369,2.504,88.227,101.901,Unsafe
+1882,Chandrapur,Maharashtra,CHANDRAPUR,6.5,8.43,0.999,1.565,4.143,274.6,Unsafe
+1883,Chandrapur,Maharashtra,CHANDRAPUR,4.7,8.2,4.645,0.012,121.596,891.729,Unsafe
+1884,Chandrapur,Maharashtra,CHANDRAPUR,5.6,7.9,6.472,0.939,30.222,8.711,Safe
+1885,Chandrapur,Maharashtra,CHANDRAPUR,5.9,8.2,5.859,0.126,45.446,389.932,Unsafe
+1886,Chandrapur,Maharashtra,CHANDRAPUR,5.1,8.0,0.682,1.373,11.019,858.608,Unsafe
+1887,Yavatmal,Maharashtra,WANI,7.7,8.0,4.873,0.645,46.022,130.209,Safe
+1888,Yavatmal,Maharashtra,WANI,7.8,8.2,8.437,0.655,8.343,38.129,Safe
+1889,Yavatmal,Maharashtra,WANI,7.6,7.6,5.454,0.484,41.765,222.048,Safe
+1890,Yavatmal,Maharashtra,WANI,7.4,8.1,7.334,0.176,40.002,29.05,Safe
+1891,Yavatmal,Maharashtra,WANI,7.2,8.2,3.027,0.558,42.586,93.768,Safe
+1892,Yavatmal,Maharashtra,WANI,7.3,8.7,9.354,0.364,13.159,470.411,Unsafe
+1893,Yavatmal,Maharashtra,WANI,6.8,8.0,23.435,0.436,73.756,276.234,Unsafe
+1894,Yavatmal,Maharashtra,WANI,7.0,8.61,2.606,0.741,44.798,10.391,Safe
+1895,Yavatmal,Maharashtra,WANI,5.8,8.0,14.939,0.492,36.547,55.426,Unsafe
+1896,Yavatmal,Maharashtra,WANI,6.9,8.1,4.507,2.368,1.706,736.106,Unsafe
+1897,Yavatmal,Maharashtra,WANI,6.4,8.3,2.76,0.722,41.952,147.731,Safe
+1898,Yavatmal,Maharashtra,WANI,6.2,8.0,20.018,2.283,36.374,274.361,Unsafe
+1899,Chandrapur,Maharashtra,CHANDRAPUR,7.0,8.3,8.852,0.266,10.239,429.327,Unsafe
+1900,Chandrapur,Maharashtra,CHANDRAPUR,7.0,8.2,5.042,0.681,26.423,108.593,Safe
+1901,Chandrapur,Maharashtra,CHANDRAPUR,7.0,8.02,8.18,0.406,46.168,178.364,Safe
+1902,Chandrapur,Maharashtra,CHANDRAPUR,7.5,8.1,2.161,0.376,27.503,52.842,Safe
+1903,Chandrapur,Maharashtra,CHANDRAPUR,7.3,8.0,6.13,0.774,42.737,22.305,Safe
+1904,Chandrapur,Maharashtra,CHANDRAPUR,7.2,8.3,6.068,0.48,139.968,756.457,Unsafe
+1905,Chandrapur,Maharashtra,CHANDRAPUR,6.9,8.0,0.315,0.775,45.845,229.267,Safe
+1906,Chandrapur,Maharashtra,CHANDRAPUR,6.8,8.44,0.684,0.471,1.173,62.201,Safe
+1907,Chandrapur,Maharashtra,CHANDRAPUR,5.0,8.0,6.987,2.045,27.263,205.59,Unsafe
+1908,Chandrapur,Maharashtra,CHANDRAPUR,5.8,7.9,6.701,0.779,20.68,155.663,Safe
+1909,Chandrapur,Maharashtra,CHANDRAPUR,6.2,8.3,8.431,0.065,45.612,212.12,Safe
+1910,Chandrapur,Maharashtra,CHANDRAPUR,5.8,8.1,21.077,0.905,44.872,126.46,Unsafe
+1911,Chandrapur,Maharashtra,CHANDRAPUR,7.1,8.4,7.312,0.548,26.831,190.439,Safe
+1912,Chandrapur,Maharashtra,CHANDRAPUR,7.4,8.4,4.059,2.426,40.647,369.228,Unsafe
+1913,Chandrapur,Maharashtra,CHANDRAPUR,7.2,7.8,5.21,0.08,11.2,55.43,Safe
+1914,Chandrapur,Maharashtra,CHANDRAPUR,7.0,8.0,1.976,1.102,41.811,76.508,Unsafe
+1915,Chandrapur,Maharashtra,CHANDRAPUR,6.9,8.5,3.566,0.78,124.0,69.594,Unsafe
+1916,Chandrapur,Maharashtra,CHANDRAPUR,7.0,8.7,7.241,0.095,13.688,200.297,Safe
+1917,Chandrapur,Maharashtra,CHANDRAPUR,6.8,8.0,1.113,2.912,43.334,767.629,Unsafe
+1918,Chandrapur,Maharashtra,CHANDRAPUR,6.9,8.59,1.466,0.318,35.067,817.403,Unsafe
+1919,Chandrapur,Maharashtra,CHANDRAPUR,5.0,8.0,2.054,0.718,19.553,206.21,Safe
+1920,Chandrapur,Maharashtra,CHANDRAPUR,6.1,8.1,6.547,0.476,4.332,243.154,Safe
+1921,Chandrapur,Maharashtra,CHANDRAPUR,6.2,8.3,3.605,0.168,45.099,235.906,Safe
+1922,Chandrapur,Maharashtra,CHANDRAPUR,6.0,8.7,2.794,0.734,7.134,127.664,Safe
+1923,Wardha,Maharashtra,HINGANGHAT,7.2,8.3,4.426,0.184,21.565,164.311,Safe
+1924,Wardha,Maharashtra,HINGANGHAT,7.2,8.0,3.845,0.557,9.657,120.117,Safe
+1925,Wardha,Maharashtra,HINGANGHAT,7.0,8.0,2.855,0.959,9.089,235.363,Safe
+1926,Wardha,Maharashtra,HINGANGHAT,6.8,8.0,12.941,2.642,24.032,88.763,Unsafe
+1927,Wardha,Maharashtra,HINGANGHAT,6.8,8.16,5.748,0.635,18.806,256.105,Safe
+1928,Wardha,Maharashtra,HINGANGHAT,6.8,8.68,13.776,1.807,28.814,196.972,Unsafe
+1929,Wardha,Maharashtra,HINGANGHAT,5.3,7.8,12.597,0.951,83.602,240.954,Unsafe
+1930,Wardha,Maharashtra,HINGANGHAT,6.2,8.3,5.986,0.046,17.98,282.365,Safe
+1931,Wardha,Maharashtra,HINGANGHAT,6.0,8.4,9.795,0.04,23.644,44.852,Safe
+1932,Wardha,Maharashtra,HINGANGHAT,5.7,8.2,1.389,0.067,11.963,817.42,Unsafe
+1933,Wardha,Maharashtra,HINGANGHAT,7.6,8.1,8.568,0.322,16.159,75.293,Safe
+1934,Wardha,Maharashtra,HINGANGHAT,7.2,8.0,7.112,0.292,26.515,121.029,Safe
+1935,Wardha,Maharashtra,HINGANGHAT,7.5,8.0,29.892,0.168,89.049,82.147,Unsafe
+1936,Wardha,Maharashtra,HINGANGHAT,7.2,8.0,1.881,0.818,6.941,184.224,Safe
+1937,Wardha,Maharashtra,HINGANGHAT,7.0,8.1,9.486,0.975,23.296,196.531,Safe
+1938,Wardha,Maharashtra,HINGANGHAT,7.0,8.6,7.346,0.704,30.157,168.149,Safe
+1939,Wardha,Maharashtra,HINGANGHAT,5.5,7.8,6.388,0.823,15.891,6.992,Safe
+1940,Wardha,Maharashtra,HINGANGHAT,6.4,8.3,2.549,0.411,3.358,111.729,Safe
+1941,Wardha,Maharashtra,HINGANGHAT,6.2,8.3,1.877,0.959,4.886,196.153,Safe
+1942,Wardha,Maharashtra,HINGANGHAT,6.3,8.2,7.368,1.386,92.5,287.471,Unsafe
