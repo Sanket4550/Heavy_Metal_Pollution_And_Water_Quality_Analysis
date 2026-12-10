@@ -57,7 +57,6 @@ The project demonstrates how machine learning and data visualisation can be comb
 **Sanket Divate**
 
 - GitHub Profile: [Sanket4550](https://github.com/Sanket4550)
-- Project Repository: 
 - LinkedIn: [Sanket Divate](https://www.linkedin.com/in/sanket-divate-2510b2347/)
 
 Developed as a Machine Learning and Data Science academic project.
